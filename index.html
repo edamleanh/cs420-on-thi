@@ -205,7 +205,7 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 <div class="tbl"><table>
 <thead>
 <tr>
-  <th>#</th>
+  <th>Topic (đề cương)</th>
   <th>Chủ đề</th>
   <th>Kiểu câu hỏi</th>
   <th>Mức ưu tiên</th>
@@ -3359,7 +3359,7 @@ N. □                                   M, K    {y/G(Jack)}
 <h2 id="buoi-5"><span class="num">Buổi 5</span>Bayesian network &amp; ID3</h2>
 <blockquote>
 <p><strong>Trong đề:</strong> BN – tính xác suất từ CPT; ID3 – dựng cây với nhiều lớp, thuộc tính rời rạc (categorical).</p>
-<p><strong>Phân bổ (~3,5 giờ):</strong> 5.1 BN lý thuyết + 3 quiz (75') · 5.2 Câu 8 (25') · 5.3 ID3 lý thuyết + Weather + Quiz virus (60') · 5.4 Câu 1 (40').</p>
+<p><strong>Phân bổ (~4 giờ):</strong> 5.1 BN lý thuyết + 3 quiz (75') · 5.2 Câu 8 (25') · 5.3 ID3 lý thuyết + Weather + Quiz virus (60') · 5.4 Câu 1 (40') · 5.5 ID3 nhiều lớp + 2 trường hợp đặc biệt (30').</p>
 <p><strong>Học xong phải:</strong> viết joint = tích CPT; tính bằng enumeration và Bayes; nhận ra 3 mẫu độc lập (chain, fork, v-structure); trình bày ID3 theo bảng H – AE – IG; xử lý 2 trường hợp đặc biệt (PLURALITY-VALUE của cha / của mẫu còn lại).</p>
 </blockquote>
 <h3 id="m5-1">5.1. Bayesian network: lý thuyết, suy diễn, dựng mạng, các quiz trên slide</h3>
@@ -4559,6 +4559,239 @@ P(F, T, A, S, L, R) = P(F)·P(T | F)·P(A | F, T)·P(S | F, T, A)·P(L | F, T, A
 <p><strong>Cây hoàn chỉnh:</strong></p>
 <figure><img src="img/v-id3-cau1.svg" width="620" height="290" alt="Cây ID3 của Câu 1 (mình vẽ): Green ở gốc; nhánh Y chia theo Legs, nhánh N chia theo Smelly; mỗi lá ghi các mẫu rơi vào" loading="lazy"><figcaption>Cây ID3 của Câu 1 (mình vẽ): Green ở gốc; nhánh Y chia theo Legs, nhánh N chia theo Smelly; mỗi lá ghi các mẫu rơi vào</figcaption></figure>
 <p>Kiểm tra lại bằng tay: mẫu 6 (Green Y, Legs 2) → H ✓; mẫu 5 (Green N, Smelly Y) → M ✓. Cả 10 mẫu đều được phân loại đúng (cây <strong>consistent</strong> với training set).</p>
+<h3 id="m5-5">5.5. Bài luyện ID3 nhiều lớp (đúng dạng đề cương Topic 4)</h3>
+<blockquote>
+<p>Đề cương nói rõ: thuộc tính <strong>categorical</strong>, có thể <strong>nhiều giá trị</strong>; nhãn lớp <strong>có thể hơn 2 lớp</strong>; phải xử lý <strong>2 trường hợp đặc biệt</strong>. Các bài 5.3–5.4 đều 2 lớp, nên bài này (mình tự soạn, đã kiểm tra bằng code) luyện đúng các điểm đó.</p>
+</blockquote>
+<p><strong>Đề:</strong> chọn phương tiện đi học (<strong>Walk</strong>, <strong>Cycle</strong>, <strong>Bus</strong>) theo Weather (Sunny/Rainy/Cloudy), Distance (Near/Medium/Far), Bike (có xe đạp: Yes/No). Dựng cây ID3.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Weather</th>
+  <th>Distance</th>
+  <th>Bike</th>
+  <th>Class</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Sunny</td>
+  <td>Near</td>
+  <td>Yes</td>
+  <td>Walk</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Sunny</td>
+  <td>Near</td>
+  <td>No</td>
+  <td>Walk</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>Sunny</td>
+  <td>Medium</td>
+  <td>Yes</td>
+  <td>Cycle</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>Sunny</td>
+  <td>Medium</td>
+  <td>Yes</td>
+  <td>Cycle</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>Sunny</td>
+  <td>Far</td>
+  <td>Yes</td>
+  <td>Cycle</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>Sunny</td>
+  <td>Far</td>
+  <td>No</td>
+  <td>Cycle</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>Rainy</td>
+  <td>Near</td>
+  <td>No</td>
+  <td>Walk</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>Rainy</td>
+  <td>Medium</td>
+  <td>No</td>
+  <td>Bus</td>
+</tr>
+<tr>
+  <td>9</td>
+  <td>Rainy</td>
+  <td>Far</td>
+  <td>Yes</td>
+  <td>Bus</td>
+</tr>
+<tr>
+  <td>10</td>
+  <td>Rainy</td>
+  <td>Far</td>
+  <td>No</td>
+  <td>Bus</td>
+</tr>
+<tr>
+  <td>11</td>
+  <td>Rainy</td>
+  <td>Far</td>
+  <td>No</td>
+  <td>Bus</td>
+</tr>
+<tr>
+  <td>12</td>
+  <td>Cloudy</td>
+  <td>Near</td>
+  <td>Yes</td>
+  <td>Walk</td>
+</tr>
+<tr>
+  <td>13</td>
+  <td>Cloudy</td>
+  <td>Medium</td>
+  <td>Yes</td>
+  <td>Cycle</td>
+</tr>
+<tr>
+  <td>14</td>
+  <td>Cloudy</td>
+  <td>Medium</td>
+  <td>Yes</td>
+  <td>Walk</td>
+</tr>
+<tr>
+  <td>15</td>
+  <td>Cloudy</td>
+  <td>Medium</td>
+  <td>Yes</td>
+  <td>Walk</td>
+</tr>
+<tr>
+  <td>16</td>
+  <td>Cloudy</td>
+  <td>Medium</td>
+  <td>No</td>
+  <td>Bus</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Bước 1: entropy gốc.</strong> 16 mẫu: Walk 6, Cycle 5, Bus 5 (3 lớp nên H tối đa là log₂3 = 1.585).<br />
+H = −(6/16)log₂(6/16) − 2·(5/16)log₂(5/16) = 0.5306 + 2·0.5244 = <strong>1.5794</strong>.</p>
+<p><strong>Bước 2: AE và IG từng thuộc tính ở gốc.</strong></p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Thuộc tính</th>
+  <th>Giá trị: [Walk, Cycle, Bus] → H</th>
+  <th>AE</th>
+  <th>IG</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Weather</td>
+  <td>Sunny (6): [2, 4, 0] → 0.918; Rainy (5): [1, 0, 4] → 0.722; Cloudy (5): [3, 1, 1] → 1.371</td>
+  <td>(6·0.918 + 5·0.722 + 5·1.371)/16 = 0.998</td>
+  <td>0.581</td>
+</tr>
+<tr>
+  <td><strong>Distance</strong></td>
+  <td>Near (4): [4, 0, 0] → 0; Medium (7): [2, 3, 2] → 1.557; Far (5): [0, 2, 3] → 0.971</td>
+  <td>(4·0 + 7·1.557 + 5·0.971)/16 = 0.985</td>
+  <td><strong>0.595</strong></td>
+</tr>
+<tr>
+  <td>Bike</td>
+  <td>Yes (9): [4, 4, 1] → 1.392; No (7): [2, 1, 4] → 1.379</td>
+  <td>(9·1.392 + 7·1.379)/16 = 1.386</td>
+  <td>0.193</td>
+</tr>
+</tbody>
+</table></div>
+<p>Chọn <strong>Distance</strong> (0.595 &gt; 0.581: rất sát, nên giữ ít nhất 3 chữ số thập phân). Cách tính một ô 3 lớp: H(Cloudy) = H(3/5, 1/5, 1/5) = 0.6·log₂(5/3) + 2·0.2·log₂5 = 0.442 + 0.929 = 1.371.</p>
+<p><strong>Bước 3: đệ quy từng nhánh.</strong></p>
+<ul>
+<li><strong>Near</strong> (mẫu 1, 2, 7, 12): toàn Walk → lá <strong>Walk</strong>.</li>
+<li><strong>Medium</strong> (mẫu 3, 4, 8, 13, 14, 15, 16; [W2, C3, B2], H = 1.557), còn Weather và Bike:</li>
+</ul>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Thuộc tính</th>
+  <th>Giá trị → H</th>
+  <th>AE</th>
+  <th>IG</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Weather</td>
+  <td>Sunny {3, 4}: [0, 2, 0] → 0; Rainy {8}: [0, 0, 1] → 0; Cloudy {13–16}: [2, 1, 1] → 1.5</td>
+  <td>4/7·1.5 = 0.857</td>
+  <td>0.700</td>
+</tr>
+<tr>
+  <td><strong>Bike</strong></td>
+  <td>Yes {3, 4, 13, 14, 15}: [2, 3, 0] → 0.971; No {8, 16}: [0, 0, 2] → 0</td>
+  <td>5/7·0.971 = 0.694</td>
+  <td><strong>0.863</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Chọn <strong>Bike</strong>. Nhánh No → lá <strong>Bus</strong>. Nhánh Yes ([W2, C3], H = 0.971) chỉ còn <strong>Weather</strong> (IG = 0.971 − 3/5·0.918 = 0.420):</p>
+<ul>
+<li>Sunny {3, 4}: toàn Cycle → lá <strong>Cycle</strong>.</li>
+<li>Rainy: <strong>không còn mẫu nào</strong> (không có mẫu Medium, Bike = Yes, Rainy) → trường hợp đặc biệt 1: lá = <strong>PLURALITY-VALUE(parent_examples)</strong> = lớp đa số của node cha {3, 4, 13, 14, 15} = <strong>Cycle</strong> (3 so với 2).</li>
+<li>Cloudy {13, 14, 15}: [Walk 2, Cycle 1] vẫn lẫn lớp nhưng <strong>hết thuộc tính</strong> (Distance, Bike, Weather đã dùng) → trường hợp đặc biệt 2: lá = <strong>PLURALITY-VALUE(examples)</strong> = <strong>Walk</strong> (2 so với 1). Mẫu 13 và 14 giống hệt thuộc tính nhưng khác lớp: dữ liệu nhiễu.</li>
+<li><strong>Far</strong> (mẫu 5, 6, 9, 10, 11; [C2, B3], H = 0.971):</li>
+</ul>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Thuộc tính</th>
+  <th>Giá trị → H</th>
+  <th>AE</th>
+  <th>IG</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Weather</strong></td>
+  <td>Sunny {5, 6}: Cycle → 0; Rainy {9, 10, 11}: Bus → 0; Cloudy: rỗng</td>
+  <td>0</td>
+  <td><strong>0.971</strong></td>
+</tr>
+<tr>
+  <td>Bike</td>
+  <td>Yes {5, 9}: [C1, B1] → 1; No {6, 10, 11}: [C1, B2] → 0.918</td>
+  <td>2/5·1 + 3/5·0.918 = 0.951</td>
+  <td>0.020</td>
+</tr>
+</tbody>
+</table></div>
+<p>Chọn <strong>Weather</strong>: Sunny → <strong>Cycle</strong>, Rainy → <strong>Bus</strong>, Cloudy <strong>không còn mẫu</strong> → lớp đa số của cha {5, 6, 9, 10, 11} = <strong>Bus</strong> (3 so với 2).</p>
+<figure><img src="img/v-id3-multiclass.svg" width="900" height="420" alt="Cây ID3 nhiều lớp (mình vẽ): lá nét đứt là 2 trường hợp đặc biệt" loading="lazy"><figcaption>Cây ID3 nhiều lớp (mình vẽ): lá nét đứt là 2 trường hợp đặc biệt</figcaption></figure>
+<p><span class="flag warn">Chú ý</span> Hay sai:</p>
+<ul>
+<li>Nhánh <strong>rỗng vẫn phải vẽ</strong> (đủ mọi giá trị của thuộc tính) và gán lớp đa số <strong>của cha</strong>, không bỏ nhánh.</li>
+<li>Trường hợp hết thuộc tính lấy đa số của <strong>chính các mẫu ở node đó</strong>, không phải của cha.</li>
+<li>Khi tính H nhiều lớp, ô nào có p = 0 thì bỏ (0·log 0 = 0).</li>
+</ul>
+<p><strong>Tự kiểm tra:</strong> cây phân loại mẫu mới (Rainy, Medium, Yes) và (Cloudy, Far, No) ra lớp gì?<details class="ans"><summary>Đáp án</summary>(Rainy, Medium, Yes): Distance = Medium → Bike = Yes → Weather = Rainy → <strong>Cycle</strong> (lá lấy theo đa số của cha). (Cloudy, Far, No): Distance = Far → Weather = Cloudy → <strong>Bus</strong>.</details></p>
 <h3 class="todo" id="tu-lam-5">Tự làm cuối buổi 5</h3>
 <ol>
 <li>Che lời giải, làm lại Quiz Mayan (6 câu) và Quiz Snuffles (chọn mạng, giải thích 3 mạng sai) ở mục 5.1.</li>
@@ -5304,12 +5537,101 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 <li><strong>Transfer learning:</strong> huấn luyện từ đầu trên ImageNet mất nhiều ngày/tuần, trong khi có sẵn mô hình <strong>pretrained</strong>: dùng trọng số có sẵn, <strong>bỏ các tầng cuối</strong> để lấy đặc trưng.</li>
 <li><strong>Fine-tuning:</strong> (1) cắt tầng cuối của mạng pretrained; (2) <strong>đóng băng</strong> trọng số các tầng còn lại; (3) thêm bộ phân lớp (tuyến tính) lên trên, huấn luyện vài epoch; (4) rồi fine-tune cả mạng hoặc vài tầng sâu nhất (nếu đủ dữ liệu), dùng <strong>learning rate nhỏ hơn</strong>.</li>
 </ul>
-<h4>g) Ảnh hưởng của siêu tham số (câu hỏi lý thuyết hay gặp)</h4>
+<h4>g) Ảnh hưởng của kernel size, stride, padding, số filter (đề cương Topic 6 hỏi trực tiếp)</h4>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Siêu tham số</th>
+  <th>Tăng lên thì kích thước output</th>
+  <th>Số tham số</th>
+  <th>Khối lượng tính</th>
+  <th>Ý nghĩa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Kernel size F</strong></td>
+  <td>Nhỏ đi (nếu không bù padding)</td>
+  <td>Tăng theo <strong>F²</strong></td>
+  <td>Tăng theo F²</td>
+  <td>Mỗi neuron &quot;nhìn&quot; vùng lớn hơn (receptive field lớn), bắt được mẫu lớn hơn</td>
+</tr>
+<tr>
+  <td><strong>Stride S</strong></td>
+  <td>Giảm khoảng <strong>S lần mỗi chiều</strong></td>
+  <td><strong>Không đổi</strong></td>
+  <td>Giảm khoảng <strong>S²</strong> lần</td>
+  <td>Downsampling (thay cho pooling), mất chi tiết; thường S &lt; F với conv</td>
+</tr>
+<tr>
+  <td><strong>Padding P</strong></td>
+  <td>Tăng (P = (F − 1)/2 với S = 1 thì giữ nguyên)</td>
+  <td><strong>Không đổi</strong></td>
+  <td>Tăng nhẹ</td>
+  <td>Giữ kích thước để xếp được nhiều tầng; pixel ở biên được dùng nhiều hơn</td>
+</tr>
+<tr>
+  <td><strong>Số filter K</strong></td>
+  <td>Số <strong>kênh</strong> output = K (H, W không đổi)</td>
+  <td>Tăng <strong>tuyến tính</strong> theo K</td>
+  <td>Tăng tuyến tính</td>
+  <td>Học được nhiều đặc trưng hơn (dễ overfit hơn); tầng sau có C = K</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ví dụ so sánh</strong>, input 32×32×3, mỗi lần chỉ đổi một siêu tham số so với dòng gốc:</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Cấu hình</th>
+  <th>Output</th>
+  <th>Tham số (F·F·C + 1)·K</th>
+  <th>Số phép nhân O·O·F·F·C·K</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td><strong>Gốc:</strong> F = 3, S = 1, P = 1, K = 16</td>
+  <td>32×32×16</td>
+  <td>448</td>
+  <td>442 368</td>
+</tr>
+<tr>
+  <td>F = <strong>5</strong>, P = 2 (vẫn same)</td>
+  <td>32×32×16</td>
+  <td><strong>1 216</strong></td>
+  <td>1 228 800</td>
+</tr>
+<tr>
+  <td>F = <strong>5</strong>, P = <strong>0</strong></td>
+  <td><strong>28×28×16</strong></td>
+  <td>1 216</td>
+  <td>940 800</td>
+</tr>
+<tr>
+  <td>S = <strong>2</strong></td>
+  <td><strong>16×16×16</strong></td>
+  <td>448</td>
+  <td><strong>110 592</strong> (giảm 4 lần)</td>
+</tr>
+<tr>
+  <td>P = <strong>0</strong></td>
+  <td><strong>30×30×16</strong></td>
+  <td>448</td>
+  <td>388 800</td>
+</tr>
+<tr>
+  <td>K = <strong>32</strong></td>
+  <td>32×32×<strong>32</strong></td>
+  <td><strong>896</strong></td>
+  <td>884 736</td>
+</tr>
+</tbody>
+</table></div>
 <ul>
-<li><strong>Kernel lớn</strong> → receptive field lớn, nhiều tham số hơn.</li>
-<li><strong>Stride lớn</strong> → output nhỏ (downsampling); thường S &lt; F với conv, S = F với pooling.</li>
-<li><strong>Padding</strong> → giữ kích thước, giữ thông tin ở biên.</li>
-<li><strong>Số filter K</strong> = số kênh output = số đặc trưng học được; lựa chọn phổ biến <strong>K = 2C</strong>.</li>
+<li>Số tham số <strong>không phụ thuộc</strong> stride, padding hay kích thước H×W của input; chỉ phụ thuộc <strong>F, C, K</strong>.</li>
+<li><strong>Hai conv 3×3 thay cho một conv 5×5</strong> (ý tưởng VGG): cùng receptive field 5×5, nhưng với C = K = 64 chỉ cần 2·(9·64 + 1)·64 = <strong>73 856</strong> tham số thay vì (25·64 + 1)·64 = <strong>102 464</strong>, lại thêm một lần phi tuyến (ReLU).</li>
+<li><strong>Pooling</strong> giảm H, W nhưng <strong>giữ số kênh</strong> và <strong>không có tham số</strong>; <strong>flatten</strong> chỉ sắp lại thành vector H·W·C, cũng không có tham số.</li>
 </ul>
 <h3 id="m6-7">6.7. CNN: công thức kích thước, tham số, receptive field</h3>
 <h4>a) Kích thước output</h4>
