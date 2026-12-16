@@ -197,7 +197,7 @@ footer{color:var(--muted);font-size:14px;padding-bottom:40px;border-top:1px soli
   </aside>
   <main id="content">
 <blockquote>
-<p>Soạn dựa trên: <em>2627-CS420-24TT-RevisionTopics.pdf</em>, slide bài giảng trong <code>2026-CS420-24TT/</code>, và <em>2021-CSC14003-ReviewExercisesForFinal-2.pdf</em>.<br />
+<p>Soạn dựa trên: <em>2627-CS420-24TT-RevisionTopics.pdf</em>, slide bài giảng trong <code>2026-CS420-24TT/</code>, <em>2021-CSC14003-ReviewExercisesForFinal-2.pdf</em>, và bài về nhà <em>HW01–HW03</em> có đáp án của lớp 20TT (mục 1.8, 2.6, 3.6, 4.6, 5.6).<br />
 Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguyễn Hải Minh).<br />
 Đề thi viết bằng tiếng Anh → các thuật ngữ quan trọng giữ nguyên tiếng Anh.</p>
 </blockquote>
@@ -310,31 +310,31 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 <tr>
   <td>1</td>
   <td>Search lý thuyết, heuristic, local search, adversarial (minimax, α-β, expectimax, MCTS). <strong>Không thi chạy tay</strong></td>
-  <td>1.1 → 1.7</td>
+  <td>1.1 → 1.8</td>
   <td>Viết lại được bảng 1.1; chứng minh &quot;consistent ⇒ admissible&quot;; giải thích bằng lời α-β, expectimax, 4 bước MCTS + UCB1</td>
 </tr>
 <tr>
   <td>2</td>
   <td>CSP (thiên về tư duy)</td>
-  <td>2.1 → 2.5</td>
+  <td>2.1 → 2.6</td>
   <td>Làm lại <strong>bài CSP cô cho trên lớp</strong> (nếu có), Quiz 01→04, bài 2.3, 2.4 <strong>không nhìn lời giải</strong>; trả lời được các câu 2.5 bằng lập luận</td>
 </tr>
 <tr>
   <td>3</td>
   <td>Logic mệnh đề: CNF, Resolution, FC, BC, DPLL</td>
-  <td>3.1 → 3.5</td>
+  <td>3.1 → 3.6</td>
   <td>Làm lại Câu 2 (Heads/Tails) + 2 ví dụ DPLL</td>
 </tr>
 <tr>
   <td>4</td>
   <td>FOL: biểu diễn, CNF + Skolem, Unification/MGU, FC/BC/Resolution FOL</td>
-  <td>4.1 → 4.5</td>
+  <td>4.1 → 4.6</td>
   <td>Làm lại <strong>bài Logic cô cho trên lớp</strong>; làm lại Câu 3, 4, 5 trong file 2021</td>
 </tr>
 <tr>
   <td>5</td>
   <td>Bayesian Network + ID3</td>
-  <td>5.1 → 5.5</td>
+  <td>5.1 → 5.6</td>
   <td>Làm lại <strong>bài BN và bài ID3 cô cho trên lớp</strong>; tính lại P(C|E), P(E|C); dựng lại toàn bộ cây ID3 câu 1 và cây 5.5</td>
 </tr>
 <tr>
@@ -364,7 +364,7 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 <h2 id="buoi-1"><span class="num">Buổi 1</span>Search &amp; adversarial search</h2>
 <blockquote>
 <p><strong>Trong đề:</strong> chỉ hỏi lý thuyết: tính chất thuật toán, so sánh, chứng minh, giải thích. Cô đã xác nhận <strong>không có câu hỏi chạy tay</strong> cho các giải thuật search (revision notes cũng ghi vậy). Bài tập 1.5–1.7 chỉ để hiểu bản chất (vì sao A* tối ưu, α-β cắt ở đâu, expectimax khác minimax chỗ nào), <strong>không cần luyện chạy tay hay luyện tốc độ</strong>.</p>
-<p><strong>Phân bổ (~2,5 giờ):</strong> 1.1–1.2 (60') · 1.3 (20') · 1.4 (50') · 1.5–1.6 đọc lời giải để hiểu (20') · 1.7 bỏ qua nếu thiếu thời gian.</p>
+<p><strong>Phân bổ (~3 giờ):</strong> 1.1–1.2 (60') · 1.3 (20') · 1.4 (50') · 1.5–1.6 đọc lời giải để hiểu (20') · 1.7 bỏ qua nếu thiếu thời gian · 1.8 a–d câu lý thuyết (30'), e–f đọc lướt (10').</p>
 <p><strong>Học xong phải:</strong> viết lại được bảng 1.1; chứng minh consistent ⇒ admissible và cho phản ví dụ; nói được điều kiện optimal của A* (tree vs graph); giải thích α-β, expectimax, 4 bước MCTS và UCB1.</p>
 </blockquote>
 <h3 id="m1-1">1.1. Bài toán tìm kiếm &amp; các chiến lược tìm kiếm (PHẢI THUỘC bảng tính chất)</h3>
@@ -1348,6 +1348,194 @@ MIN₁ → MAXa [MIN(3,17), MIN(2,12)], MAXb [MIN(15), MIN(25,0)]; MIN₂ → MA
 </tr>
 </tbody>
 </table></div>
+<h3 id="m1-8">1.8. Bài tập HW01–HW02 (lớp 20TT): local search, heuristic, cắt tỉa khi có chance node, các chiến lược search</h3>
+<blockquote>
+<p><strong>Nguồn:</strong> <em>2122-CSC14003-20TT-HW01-solution.pdf</em> và <em>HW02-Solution.pdf</em>: bài về nhà lớp 20TT (HK I 2022–2023), có đáp án. Đây <strong>không phải</strong> bài cô cho lớp 24TT làm trên lớp. Vì đề không hỏi chạy tay search, mục này xếp <strong>câu lý thuyết trước</strong> (a–d, nên làm kỹ), <strong>bài chạy tay sau</strong> (e–f, đọc để hiểu).</p>
+<p>HW01 bài 1–4 (khái niệm AI/ML/DL/Data Science, ứng dụng, PEAS, tính chất môi trường của Dota 2) không có trong đề cương cuối kỳ nên bỏ qua.</p>
+</blockquote>
+<h4>a) HW02 bài 1 – Local search: câu hỏi ngắn</h4>
+<ol>
+<li>State space và goal của local search tổng quát cho CSP là gì?<details class="ans"><summary>Đáp án</summary>State space = tập các <strong>phép gán đầy đủ</strong> (complete configurations: biến nào cũng có giá trị, có thể đang vi phạm ràng buộc). Goal = một phép gán thoả <strong>mọi</strong> ràng buộc.</details></li>
+<li>Ridge trong local search là gì?<details class="ans"><summary>Đáp án</summary>Một <strong>dãy các local maximum</strong> nằm sát nhau, giống sống núi chạy chéo. Mỗi bước chỉ đổi một chút theo một chiều nên thuật toán tham lam rất khó đi dọc sống núi đó.</details></li>
+<li>Greedy descent dùng hàm heuristic cho CSP nhằm mục tiêu gì?<details class="ans"><summary>Đáp án</summary><strong>Giảm</strong> giá trị heuristic, thường là số ràng buộc bị vi phạm (số conflict), tới khi được một phép gán đầy đủ có <strong>0 conflict</strong>.</details></li>
+<li>Tabu search cải thiện local search thế nào?<details class="ans"><summary>Đáp án</summary>Giữ một danh sách <strong>tabu</strong> các thay đổi vừa làm (VD biến vừa đổi giá trị) và <strong>cấm đổi lại</strong> trong một số bước, để không đi vòng tròn (cycling) và dễ thoát plateau, local optimum hơn.</details></li>
+</ol>
+<h4>b) HW02 bài 2 – Biến thể local search giống chiến lược nào?</h4>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Biến thể</th>
+  <th>Giống chiến lược</th>
+  <th>Giải thích</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Local beam search, k = 1</td>
+  <td>Hill climbing</td>
+  <td>Chỉ giữ 1 trạng thái, mỗi bước sang successor tốt nhất.</td>
+</tr>
+<tr>
+  <td>Local beam search, k = ∞ (1 trạng thái đầu, không giới hạn số trạng thái giữ lại)</td>
+  <td>BFS</td>
+  <td>Giữ mọi successor nên mỗi bước sinh trọn một tầng rồi mới sang tầng sau.</td>
+</tr>
+<tr>
+  <td>Simulated annealing, T = 0 mọi lúc (bỏ điều kiện dừng)</td>
+  <td>First-choice hill climbing</td>
+  <td>Bước xấu đi có ΔE &lt; 0 nên e^(ΔE/T) → 0: luôn bị từ chối. Chỉ nhận successor ngẫu nhiên nếu nó tốt hơn.</td>
+</tr>
+<tr>
+  <td>Simulated annealing, T = ∞ mọi lúc</td>
+  <td>Random walk (sách AIMA nói thêm: xấp xỉ DFS)</td>
+  <td>e^(ΔE/T) = 1 nên mọi successor ngẫu nhiên đều được nhận.</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="flag warn">Chú ý</span> Đáp án gốc ghi &quot;Fepth-first search&quot; ở dòng cuối (gõ nhầm &quot;Depth&quot;). Nói chính xác thì đó là <strong>random walk</strong>; ý &quot;xấp xỉ DFS&quot; là nhận xét thêm của sách AIMA.</p>
+<h4>c) HW02 bài 5 – Chứng minh admissible cho 8-puzzle</h4>
+<p>Goal cố định:</p>
+<pre><code>1 2 3
+8 _ 4
+7 6 5
+</code></pre>
+<ul>
+<li>hA(n) = số ô sai hàng + số ô sai cột.</li>
+<li>hB(n) = P(n) + 3·S(n) (<strong>Nilsson sequence score</strong>). P = tổng khoảng cách Manhattan. S: đi một vòng theo chiều kim đồng hồ quanh 8 ô biên; mỗi ô số <strong>không</strong> được theo sau bởi số kế tiếp đúng (1→2→…→8→1) cộng 2; ô giữa có số thì cộng 1.</li>
+</ul>
+<figure><img src="img/hw-nilsson-example.png" width="1050" height="190" alt="Ví dụ trong đề HW02: hA = 2, hB = 17" loading="lazy"><figcaption>Ví dụ trong đề HW02: hA = 2, hB = 17</figcaption></figure>
+<p><span class="flag warn">Chú ý</span> Ví dụ trong đề cộng S = 1 + 2 + 0 + … + 2 nhưng ghi tổng <strong>= 7</strong>: gõ nhầm. Đúng là S = 2 (ô 1 theo sau là 3) + 2 (ô 8 theo sau là ô trống) + 1 (ô 2 nằm giữa) = <strong>5</strong>, khớp với hB = 2 + 3·5 = 17 mà đề ghi.</p>
+<ol>
+<li>hA có admissible không? Chứng minh.<details class="ans"><summary>Đáp án</summary><strong>Có.</strong> Mỗi bước chỉ dời <strong>một</strong> ô đi <strong>một</strong> ô theo <strong>một</strong> chiều (ngang hoặc dọc). Ô sai cột cần ít nhất 1 bước ngang, ô sai hàng cần ít nhất 1 bước dọc, ô sai cả hai cần ít nhất 2 bước. Các bước của những ô khác nhau là khác nhau, nên tổng số bước thật ≥ hA. Thực ra hA ≤ h Manhattan ≤ số bước tối ưu. Mình đã kiểm tra bằng code trên cả 181 440 trạng thái.</details></li>
+<li>hB có admissible không?<details class="ans"><summary>Đáp án</summary><strong>Không.</strong> Phản ví dụ: trạng thái <code>1 2 3 / _ 8 4 / 7 6 5</code> chỉ cách goal <strong>1</strong> bước (kéo 8 sang trái), nhưng P = 1, S = 2 (ô 7 theo sau là ô trống) + 1 (8 nằm giữa) = 3, nên hB = 1 + 3·3 = <strong>10 &gt; 1</strong>. Một phản ví dụ là đủ để bác bỏ. Heuristic không admissible có thể làm tìm kiếm trả về đường không tối ưu, đổi lại thường tìm nhanh hơn nhiều; thực nghiệm cho thấy Nilsson score giải 8-puzzle nhanh hơn các heuristic admissible.</details></li>
+</ol>
+<h4>d) HW02 bài 6 – Cây có chance node: nhánh nào có thể bị cắt?</h4>
+<p>Đề: cây gồm MAX (△), MIN (▽), chance (○) và lá (□), duyệt con từ trái sang phải. (a) Đánh dấu ✕ mọi nhánh có thể bị cắt với <strong>ít nhất một</strong> cách gán giá trị cho lá; nếu không có thì ghi &quot;not possible&quot;. (b) Giải thích.</p>
+<figure><img src="img/hw-gametree-chance.png" width="970" height="635" alt="Đề HW02 bài 6" loading="lazy"><figcaption>Đề HW02 bài 6</figcaption></figure>
+<p><strong>Quy tắc để lập luận:</strong></p>
+<ul>
+<li>Muốn cắt phải có <strong>cận</strong> từ tổ tiên: α (MAX đã bảo đảm được ít nhất) hoặc β (MIN đã bảo đảm được nhiều nhất).</li>
+<li>Con <strong>trực tiếp</strong> của chance node <strong>không bao giờ</strong> cắt được (lá không bị chặn giá trị): giá trị chance là kỳ vọng nên phải biết hết các con.</li>
+<li>Cận α, β <strong>không truyền qua</strong> chance node có từ hai con trở lên. Chance node chỉ có <strong>một</strong> con thì coi như không có (giá trị bằng con đó).</li>
+<li>Con đầu tiên (trái nhất) của một node không bao giờ bị cắt.</li>
+</ul>
+<figure><img src="img/v-hw-gametree-chance.svg" width="1075" height="500" alt="Lời giải: đánh số node theo thứ tự duyệt; 5 nhánh có thể cắt là nét đứt đỏ" loading="lazy"><figcaption>Lời giải: đánh số node theo thứ tự duyệt; 5 nhánh có thể cắt là nét đứt đỏ</figcaption></figure>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Nhánh</th>
+  <th>Cắt được khi</th>
+  <th>Vì sao</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>7 → 11</td>
+  <td>v(8) &gt; v(3)</td>
+  <td>MIN 2 đã có v(3). MAX 7 ≥ v(8) &gt; v(3), mà chance 6 chỉ có một con nên v(6) = v(7) &gt; v(3) → MIN 2 chắc chắn không chọn 6.</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>26 → 28</td>
+  <td>v(27) &lt; v(23)</td>
+  <td>MAX 22 đã có v(23). MIN 26 ≤ v(27) &lt; v(23) → MAX 22 không chọn 26.</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>29 → 33</td>
+  <td>cận trên của chance 14 &lt; v(2)</td>
+  <td>Đã biết v(15), v(22); khi biết v(30) thì MIN 29 ≤ v(30), nên v(14) ≤ p₁₅·v(15) + p₂₂·v(22) + p₂₉·v(30). Nếu cận này nhỏ hơn giá trị root đã có (v(2)) thì root không chọn 14.</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>33 → 35</td>
+  <td>v(34) &gt; v(30)</td>
+  <td>MIN 29 đã có v(30). MAX 33 ≥ v(34) &gt; v(30) → MIN 29 không chọn 33.</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>36 → 45</td>
+  <td>v(37) &lt; giá trị root đã có</td>
+  <td>Root đã có α = max(v(2), v(14)). MIN 36 ≤ v(37) &lt; α → root không chọn 36.</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Nhánh 4 nằm <strong>dưới</strong> nhánh 3. Vẫn phải đánh dấu, vì có những cách gán lá mà nhánh 3 không cắt được nhưng nhánh 4 cắt được (đáp án gốc ghi rubric không trừ điểm nếu thiếu nhánh 4 khi đã đánh nhánh 3).</li>
+<li>Các nhánh khác không cắt được, vì: là con đầu tiên (2 → 3, 7 → 8…); là con của chance node (14 → 15, 38 → 42…); hoặc nằm dưới một chance node nhiều con nên không nhận được cận từ trên (VD 15 → 19, 39 → 41).</li>
+<li>Đáp án gốc tham khảo CS188 (Berkeley) Summer 2016 Midterm 1, câu Q1d. Số thứ tự node trong lời giải gốc không có trên hình đề; hình của mình đánh số theo đúng các số được nhắc trong lời giải (3, 8, 11, 22, 23, 27, 28, 30, 33, 34, 35, 37, 45).</li>
+</ul>
+<h4>e) HW01 bài 5 – A* graph search cho 8-puzzle với h1, h2 (đọc để hiểu)</h4>
+<figure><img src="img/hw-8puzzle-de.png" width="715" height="110" alt="Trạng thái đầu (i) và goal (ii)" loading="lazy"><figcaption>Trạng thái đầu (i) và goal (ii)</figcaption></figure>
+<ul>
+<li>h1 = số ô sai chỗ = <strong>4</strong> (ô 2, 8, 1, 6). h2 = tổng Manhattan = 1 + 2 + 1 + 1 = <strong>5</strong>.</li>
+<li>Lời giải tối ưu 5 bước: ô trống đi lên, lên, trái, xuống, phải.</li>
+</ul>
+<figure><img src="img/hw-8puzzle-h1.png" width="1010" height="740" alt="Cây A* với h1 (đáp án gốc); đường đỏ là lời giải" loading="lazy"><figcaption>Cây A* với h1 (đáp án gốc); đường đỏ là lời giải</figcaption></figure>
+<figure><img src="img/hw-8puzzle-h2.png" width="760" height="795" alt="Cây A* với h2 (đáp án gốc)" loading="lazy"><figcaption>Cây A* với h2 (đáp án gốc)</figcaption></figure>
+<p>Nhận xét (mình đã chạy lại bằng code):</p>
+<ul>
+<li>Cả hai đều ra lời giải 5 bước, đúng vì h1, h2 đều admissible.</li>
+<li>h2 <strong>dominate</strong> h1 (h2 ≥ h1 ở mọi trạng thái), nên f sát chi phí thật hơn. Ở bài này, với h2 node <code>2 8 3 / _ 1 4 / 7 6 5</code> có f = 7 nên không phải mở rộng; với h1 nó có f = 5, hoà với node khác và bị mở rộng. Kết quả: h1 sinh 13 node, h2 chỉ sinh 11 node.</li>
+<li><span class="flag warn">Chú ý</span> Cả hai cây trong đáp án gốc <strong>thiếu một node</strong>: khi mở rộng <code>1 2 3 / _ 8 4 / 7 6 5</code>, ngoài goal còn sinh <code>1 2 3 / 7 8 4 / _ 6 5</code> (g = 5, h = 2, f = 7). Node này không được mở rộng nên không đổi kết quả, nhưng đề yêu cầu vẽ <strong>mọi</strong> trạng thái được sinh.</li>
+</ul>
+<h4>f) HW01 bài 6 – Các chiến lược search trên bản đồ (đọc để hiểu)</h4>
+<figure><img src="img/hw-graph-cities.png" width="800" height="520" alt="Đề HW01 bài 6: đồ thị, độ dài cạnh và toạ độ các thành phố" loading="lazy"><figcaption>Đề HW01 bài 6: đồ thị, độ dài cạnh và toạ độ các thành phố</figcaption></figure>
+<p>Quy ước đề: hoà thì mở rộng theo thứ tự chữ cái; DFS là tree search, kiểm tra trùng với các node trên đường đi từ gốc; DFS, BFS và GBFS <strong>kiểm tra goal khi sinh node</strong>; h(n) = khoảng cách city block tới S(100, 100).</p>
+<p>h: A 200 · B 170 · C 120 · D 150 · E 110 · F 80 · G 130 · H 80 · M 40 · N 90 · P 60 · S 0.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Thuật toán</th>
+  <th>Thứ tự mở rộng</th>
+  <th>Đường trả về</th>
+  <th>Chi phí</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>DFS</td>
+  <td>A B C E D G H P N N P H F M</td>
+  <td>A B C F M S</td>
+  <td>185</td>
+</tr>
+<tr>
+  <td>BFS</td>
+  <td>A B D C E G F H N M</td>
+  <td>A B C F M S</td>
+  <td>185</td>
+</tr>
+<tr>
+  <td>UCS</td>
+  <td>A B D C E F G M S</td>
+  <td>A B C F M S</td>
+  <td>185</td>
+</tr>
+<tr>
+  <td>IDS</td>
+  <td>L0: A · L1: A B D · L2: A B C E D E G</td>
+  <td>A B C F M S</td>
+  <td>185</td>
+</tr>
+<tr>
+  <td>GBFS</td>
+  <td>A D E C F M</td>
+  <td>A D E C F M S</td>
+  <td>345</td>
+</tr>
+<tr>
+  <td>A*</td>
+  <td>A B C F M S</td>
+  <td>A B C F M S</td>
+  <td>185</td>
+</tr>
+</tbody>
+</table></div>
+<p>Mình đã chạy lại cả 6 thuật toán bằng code: khớp đáp án gốc.</p>
+<p><span class="flag warn">Chú ý</span> <strong>Điểm lý thuyết đáng giá nhất của bài này:</strong> h ở đây <strong>không admissible</strong>. Đường ngắn nhất thật từ B tới S là B → C → F → M → S = 40 + 30 + 40 + 25 = <strong>135</strong>, nhưng h(B) = 170 &gt; 135. Tương tự ở A (200 &gt; 185), C (120 &gt; 95), F (80 &gt; 65), M (40 &gt; 25). Nguyên nhân: độ dài cạnh trên hình <strong>ngắn hơn</strong> khoảng cách toạ độ (VD cạnh M–S dài 25, còn city block từ M tới S là 40). h cũng <strong>không consistent</strong>: h(B) = 170 &gt; c(B, C) + h(C) = 40 + 120 = 160. A* vẫn ra đường tối ưu 185 là <strong>do may</strong>, không có gì bảo đảm.</p>
+<p><span class="flag tip">Mẹo</span> Nếu đề hỏi &quot;khoảng cách city block có admissible không?&quot;: chỉ chắc chắn khi <strong>mọi cạnh dài ít nhất bằng khoảng cách city block giữa hai đầu</strong>. Khi đó h consistent (theo bất đẳng thức tam giác), nên cũng admissible.</p>
 <h3 class="todo" id="tu-lam-1">Tự làm cuối buổi 1</h3>
 <ol>
 <li>Viết lại bảng 1.1 ra giấy, không nhìn.</li>
@@ -1358,7 +1546,7 @@ MIN₁ → MAXa [MIN(3,17), MIN(2,12)], MAXb [MIN(15), MIN(25,0)]; MIN₂ → MA
 <h2 id="buoi-2"><span class="num">Buổi 2</span>Constraint satisfaction (CSP)</h2>
 <blockquote>
 <p><strong>Trong đề:</strong> lý thuyết + bài tập, nhưng cô nhấn mạnh <strong>CSP đòi hỏi tư duy hơn là chạy tay</strong>: mô hình hoá bài toán thành CSP (biến, miền, ràng buộc, constraint graph), lập luận chọn biến và giá trị (MRV, Degree, LCV) rồi giải thích vì sao, so sánh FC với AC-3/MAC, nhận ra cấu trúc bài toán (cây, cutset, bài toán con độc lập, symmetry).</p>
-<p><strong>Phân bổ (~3 giờ):</strong> 2.1 (60') · 2.2 (40') · 2.3–2.4 (45') · 2.5 câu hỏi tư duy (35').</p>
+<p><strong>Phân bổ (~3,5 giờ):</strong> 2.1 (60') · 2.2 (40') · 2.3–2.4 (45') · 2.5 câu hỏi tư duy (35') · 2.6 HW02 tô màu, xếp lịch (25').</p>
 <p><strong>Học xong phải:</strong> tự mô hình hoá một bài mới thành CSP (chọn biến sao cho nhiều ràng buộc tự thoả, viết đủ ràng buộc, vẽ constraint graph); giải thích bằng lời vì sao MRV, Degree, LCV chọn như vậy (Degree chỉ đếm biến <strong>chưa gán</strong>); nói được FC bỏ sót mâu thuẫn nào mà AC-3/MAC bắt được, và vì sao AC-3 xong vẫn chưa chắc có nghiệm; biết tree-structured CSP giải trong O(nd²) và dùng cutset để đưa về cây. AC-3 và FC vẫn nên chạy tay được trên bài nhỏ, để kiểm tra lập luận của mình.</p>
 </blockquote>
 <h3 id="m2-1">2.1. Lý thuyết CSP (chi tiết theo slide Lecture3)</h3>
@@ -1871,6 +2059,84 @@ Bậc: KG 5, HG 4, BL 4, CT 3, AG 2, ST 2, CM 2. Thứ tự giá trị R → G �
 </ol>
 <p><strong>Bài D – Chọn biến thế nào cho khéo? (4-queens)</strong> Cách 1: mỗi ô bàn cờ là một biến, miền {0, 1} (có hậu hay không). Cách 2: biến Q₁, …, Q₄, với Qᵢ là hàng của hậu ở cột i, miền {1, 2, 3, 4}. So sánh kích thước không gian và các ràng buộc phải viết.<details class="ans"><summary>Đáp án</summary>Cách 1: 16 biến → 2¹⁶ = 65 536 phép gán đầy đủ; phải viết thêm ràng buộc &quot;đúng 4 hậu&quot;, không cùng hàng, cột, chéo. Cách 2: 4 biến → 4⁴ = 256 phép gán; &quot;mỗi cột một hậu&quot; <strong>tự thoả</strong> nhờ cách đặt biến; chỉ cần với mọi i &lt; j: Qᵢ ≠ Qⱼ (khác hàng) và |Qᵢ − Qⱼ| ≠ j − i (khác đường chéo). Bài học: chọn biến sao cho nhiều ràng buộc tự thoả thì không gian nhỏ đi rất nhiều.</details></p>
 <p><strong>Bài E – Vì sao backtracking chỉ gán một biến mỗi tầng?</strong> CSP có n biến, miền d. Nếu ở mỗi tầng được chọn bất kỳ biến chưa gán nào với bất kỳ giá trị nào, cây search có bao nhiêu lá? Backtracking giảm còn bao nhiêu, nhờ tính chất gì?<details class="ans"><summary>Đáp án</summary>Tầng 1 có n·d nhánh, tầng 2 có (n−1)·d, … → <strong>n!·dⁿ lá</strong>, dù chỉ có dⁿ phép gán đầy đủ khác nhau. Nhờ <strong>commutativity</strong> (thứ tự gán không ảnh hưởng kết quả), mỗi tầng chỉ cần xét <strong>một</strong> biến → còn <strong>dⁿ</strong> lá.</details></p>
+<h3 id="m2-6">2.6. Bài tập HW02 (lớp 20TT): tô màu bản đồ 13 vùng, xếp lịch đá bóng</h3>
+<blockquote>
+<p><strong>Nguồn:</strong> HW02 bài 3, 4 (lớp 20TT, có đáp án). Hai bài này đúng kiểu &quot;tư duy hơn chạy tay&quot;: đọc quan hệ kề từ hình, lập luận số màu tối thiểu, mô hình hoá lịch thi đấu thành bài tô màu đồ thị.</p>
+</blockquote>
+<p><strong>Bài 3 – Tô màu bản đồ 13 vùng (A → M).</strong></p>
+<figure><img src="img/hw-map13.png" width="709" height="407" alt="Đề HW02 bài 3: bản đồ 13 vùng" loading="lazy"><figcaption>Đề HW02 bài 3: bản đồ 13 vùng</figcaption></figure>
+<p><strong>Đọc quan hệ kề từ hình</strong> (bước dễ sai nhất): hai vùng chỉ <strong>chạm nhau tại một điểm</strong> thì <strong>không</strong> kề. Trên hình, các cặp chỉ chạm tại một điểm: A–D, B–F, C–E, D–F, D–H, E–J, F–I, F–K, G–J, H–K, J–L.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Vùng</th>
+  <th>Kề với</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>A</td>
+  <td>B, C</td>
+</tr>
+<tr>
+  <td>B</td>
+  <td>A, C, E</td>
+</tr>
+<tr>
+  <td>C</td>
+  <td>A, B, D, F</td>
+</tr>
+<tr>
+  <td>D</td>
+  <td>C, G</td>
+</tr>
+<tr>
+  <td>E</td>
+  <td>B, F, I</td>
+</tr>
+<tr>
+  <td>F</td>
+  <td>C, E, G, J</td>
+</tr>
+<tr>
+  <td>G</td>
+  <td>D, F, H, K</td>
+</tr>
+<tr>
+  <td>H</td>
+  <td>G</td>
+</tr>
+<tr>
+  <td>I</td>
+  <td>E, J</td>
+</tr>
+<tr>
+  <td>J</td>
+  <td>F, I, K</td>
+</tr>
+<tr>
+  <td>K</td>
+  <td>G, J, L</td>
+</tr>
+<tr>
+  <td>L</td>
+  <td>K</td>
+</tr>
+<tr>
+  <td>M</td>
+  <td>không kề vùng nào (đảo)</td>
+</tr>
+</tbody>
+</table></div>
+<figure><img src="img/v-hw-map13-graph.svg" width="720" height="448" alt="Constraint graph của 13 vùng, tô theo nghiệm của đáp án" loading="lazy"><figcaption>Constraint graph của 13 vùng, tô theo nghiệm của đáp án</figcaption></figure>
+<p>(a) Cần tối thiểu bao nhiêu màu? Cho một nghiệm.<details class="ans"><summary>Đáp án</summary><strong>3 màu.</strong> Cần ít nhất 3 vì A, B, C đôi một kề nhau (tam giác). 3 màu là đủ, VD nghiệm của đáp án: A = 1, B = 2, C = 3, D = 1, E = 3, F = 1, G = 2, H = 1, I = 1, J = 2, K = 1, L = 2, M = 1 (mình đã kiểm tra: không cặp kề nào trùng màu). Thêm một ý tư duy: bỏ vùng A đi thì phần còn lại tô được bằng 2 màu (mọi chu trình đều có độ dài chẵn), nên chính tam giác A–B–C buộc phải dùng màu thứ 3.</details></p>
+<p>(b) Miền mỗi vùng là {red, green, blue}. Gán F = green rồi chạy forward checking. Miền sau đó?<details class="ans"><summary>Đáp án</summary>FC chỉ xoá green khỏi miền các láng giềng <strong>chưa gán</strong> của F: C, E, G, J còn {R, B}. Mọi vùng khác giữ {R, G, B}. FC không lan truyền tiếp.</details></p>
+<p>(c) Gán F = green và A = red rồi chạy AC-3. Miền sau đó?<details class="ans"><summary>Đáp án</summary>A = {R}, F = {G}. C kề A và F → C = {B}. B kề A (bỏ R) và C (bỏ B) → B = {G}. D kề C → bỏ B → D = {R, G}. E kề F (và B) → bỏ G → E = {R, B}. G kề F → G = {R, B}. J kề F → J = {R, B}. H, I, K, L, M vẫn {R, G, B}, vì mỗi giá trị của chúng vẫn có giá trị hỗ trợ ở láng giềng (láng giềng còn ít nhất 2 giá trị). Khác với FC: AC-3 <strong>lan truyền</strong>, thu hẹp C kéo theo thu hẹp B và D.</details></p>
+<p><strong>Bài 4 – Xếp lịch đá bóng.</strong> 4 đội A, B, C, D; mỗi cặp đội đấu với nhau một trận; mỗi đội đá tối đa một trận mỗi ngày. Dùng constraint graph và tô màu để tìm số ngày ít nhất.</p>
+<p>(a) Node của constraint graph là gì? Khi nào nối hai node?<details class="ans"><summary>Đáp án</summary>Mỗi node là một <strong>trận</strong>: AB, AC, AD, BC, BD, CD (6 node). Nối hai trận nếu chúng <strong>có chung một đội</strong> (không thể đá cùng ngày). Mỗi màu là một ngày.</details></p>
+<p>(b) Cần ít nhất bao nhiêu ngày?<details class="ans"><summary>Đáp án</summary><strong>3 ngày.</strong> Cận dưới: AB, AC, AD đều có đội A nên đôi một kề → cần ít nhất 3 màu (hiểu đơn giản: đội A phải đá 3 trận, mỗi ngày tối đa 1). 3 là đủ: ngày 1 AB và CD, ngày 2 AC và BD, ngày 3 AD và BC. Mỗi trận kề 4 trận khác (trừ trận &quot;đối diện&quot; không chung đội), tổng cộng 12 cạnh.</details></p>
+<figure><img src="img/v-hw-football.svg" width="560" height="330" alt="Lời giải đúng: 6 trận, 12 cạnh, tô 3 màu" loading="lazy"><figcaption>Lời giải đúng: 6 trận, 12 cạnh, tô 3 màu</figcaption></figure>
+<p><span class="flag warn">Chú ý</span> Hình tô màu trong đáp án gốc <strong>sai</strong>, dù đáp số 3 ngày đúng: AC và AD cùng màu (chung đội A); BC, BD, CD cùng một màu (BC–BD chung B, BC–CD chung C, BD–CD chung D). Hình đó còn vẽ thiếu nhiều cạnh. Khi thi, vẽ <strong>đủ 12 cạnh</strong> rồi mới tô.</p>
 <h3 class="todo" id="tu-lam-2">Tự làm cuối buổi 2</h3>
 <ol>
 <li>Che lời giải, làm lại Quiz 01→04 (mục 2.2).</li>
@@ -1882,7 +2148,7 @@ Bậc: KG 5, HG 4, BL 4, CT 3, AG 2, ST 2, CM 2. Thứ tự giá trị R → G �
 <h2 id="buoi-3"><span class="num">Buổi 3</span>Logic mệnh đề</h2>
 <blockquote>
 <p><strong>Trong đề:</strong> bài tập từng bước: chuyển CNF, resolution, FC/BC, DPLL.</p>
-<p><strong>Phân bổ (~2.5 giờ):</strong> 3.1–3.2 (40') · 3.3 (40') · 3.4 (35') · 3.5 (35').</p>
+<p><strong>Phân bổ (~3 giờ):</strong> 3.1–3.2 (40') · 3.3 (40') · 3.4 (35') · 3.5 (35') · 3.6 HW03 (30').</p>
 <p><strong>Học xong phải:</strong> chuyển CNF đủ 4 bước; resolution có đánh số và ghi nguồn từng resolvent; chạy FC (agenda, count) và BC (tránh lặp); chạy DPLL theo thứ tự pure symbol → unit clause → branch.</p>
 </blockquote>
 <h3 id="m3-1">3.1. Knowledge-based agent &amp; logic mệnh đề (Propositional Logic – PL)</h3>
@@ -2422,6 +2688,35 @@ function DPLL(clauses, symbols, model) returns true or false
 <li>Hàm đánh giá: <strong>min-conflict</strong>, tức tối thiểu hoá số clause chưa thoả. Cân bằng giữa <strong>tham lam</strong> (lật biến tốt nhất) và <strong>ngẫu nhiên</strong> (lật biến ngẫu nhiên với xác suất p).</li>
 <li>Trả về model → câu <strong>satisfiable</strong>. Trả về failure → <strong>chưa chắc</strong> unsatisfiable (có thể chỉ cần thêm thời gian). Vì vậy WalkSAT <strong>không complete</strong>, không chứng minh được UNSAT, nên <strong>không dùng để chứng minh KB ⊨ α</strong> (VD không dùng để chứng minh một ô an toàn trong Wumpus). Hữu ích khi biết chắc có lời giải.</li>
 </ul>
+<h3 id="m3-6">3.6. Bài tập HW03 (lớp 20TT): valid, PL-resolution, CNF cho bài quân hậu</h3>
+<blockquote>
+<p><strong>Nguồn:</strong> HW03 bài 1, 2, 4 (lớp 20TT, có đáp án).</p>
+</blockquote>
+<p><strong>Bài 1.</strong> Xét câu S: [(Food ⇒ Party) ∨ (Drinks ⇒ Party)] ⇒ [(Food ∧ Drinks) ⇒ Party].</p>
+<p>(a) Dùng bảng chân trị kiểm tra S có valid không.<details class="ans"><summary>Đáp án</summary><strong>Valid</strong>: cả 8 dòng (Food, Drinks, Party) đều cho S = True. Lý do nhanh: S chỉ có thể sai khi vế phải sai, tức Food = Drinks = True và Party = False; khi đó vế trái là (T ⇒ F) ∨ (T ⇒ F) = False, nên S vẫn True.</details></p>
+<p>(b) Chuyển hai vế của phép kéo theo chính sang CNF, giải thích vì sao khớp với (a).<details class="ans"><summary>Đáp án</summary>Vế trái: (¬Food ∨ Party) ∨ (¬Drinks ∨ Party) ≡ ¬Food ∨ ¬Drinks ∨ Party. Vế phải: ¬(Food ∧ Drinks) ∨ Party ≡ ¬Food ∨ ¬Drinks ∨ Party. Hai vế <strong>giống hệt nhau</strong>, nên S có dạng P ⇒ P, luôn đúng.</details></p>
+<p><span class="flag warn">Chú ý</span> Đáp án gốc ghi vế phải là &quot;-Food ∨ Drinks ∨ Party&quot;: <strong>thiếu dấu ¬ trước Drinks</strong>. Theo De Morgan, ¬(Food ∧ Drinks) ≡ ¬Food ∨ ¬Drinks.</p>
+<p>(c) Chứng minh (a) bằng refutation resolution.<details class="ans"><summary>Đáp án</summary>Phủ định S: ¬(L ⇒ R) ≡ L ∧ ¬R. Từ L: (1) ¬Food ∨ ¬Drinks ∨ Party. Từ ¬R ≡ Food ∧ Drinks ∧ ¬Party: (2) Food, (3) Drinks, (4) ¬Party. Resolve (1), (2): (5) ¬Drinks ∨ Party. Resolve (5), (3): (6) Party. Resolve (6), (4): (7) clause rỗng. Vậy ¬S unsatisfiable, tức S valid.</details></p>
+<p><strong>Bài 2.</strong> KB: P ∨ Q, Q ⇒ (R ∧ S), (P ∨ R) ⇒ U. Dùng PL-resolution kiểm tra: (a) KB ⊨ U? (b) KB ⊨ ¬U?</p>
+<p>CNF của KB: (1) P ∨ Q. Q ⇒ (R ∧ S) ≡ (2) ¬Q ∨ R, (3) ¬Q ∨ S. (P ∨ R) ⇒ U ≡ (¬P ∧ ¬R) ∨ U ≡ (4) ¬P ∨ U, (5) ¬R ∨ U.</p>
+<p>(a) KB ⊨ U?<details class="ans"><summary>Đáp án</summary><strong>Có.</strong> Thêm phủ định của query: (6) ¬U. Resolve (4), (6): (7) ¬P. Resolve (5), (6): (8) ¬R. Resolve (1), (7): (9) Q. Resolve (2), (9): (10) R. Resolve (8), (10): (11) clause rỗng ⇒ KB ⊨ U. Đáp án gốc chỉ liệt kê các clause sinh ra thành bảng (P ∨ R, P ∨ S, Q ∨ U, ¬Q ∨ U, ¬P, ¬R, R); khi thi nên trình bày như trên: đánh số và ghi rõ resolve từ hai câu nào.</details></p>
+<p>(b) KB ⊨ ¬U?<details class="ans"><summary>Đáp án</summary><strong>Không.</strong> Thêm phủ định của ¬U, tức (6) U. Resolution chạy tới khi không sinh thêm clause mới (đáp án gốc liệt kê: P ∨ R, P ∨ S, Q ∨ U, ¬Q ∨ U, P ∨ U, R ∨ U, S ∨ U) mà <strong>không</strong> ra clause rỗng, nên không entail. Kiểm tra nhanh bằng model: P = U = True, Q = R = S = False thoả KB mà U đúng, nên KB không thể entail ¬U.</details></p>
+<p><strong>Bài 4.</strong> Bàn cờ 4×4, mỗi ô là một biến Boolean (đúng = có hậu):</p>
+<pre><code> 1  2  3  4
+ 5  6  7  8
+ 9 10 11 12
+13 14 15 16
+</code></pre>
+<p>Viết CNF cho từng câu (đặt hậu ở ô 6):</p>
+<ol>
+<li>Có hậu ở ô 6 ⇔ không có hậu nào khác cùng hàng: 6 ⇔ ¬5 ∧ ¬7 ∧ ¬8.</li>
+<li>… cùng cột: 6 ⇔ ¬2 ∧ ¬10 ∧ ¬14.</li>
+<li>… cùng đường chéo chính: 6 ⇔ ¬1 ∧ ¬11 ∧ ¬16.</li>
+<li>… cùng đường chéo phụ: 6 ⇔ ¬3 ∧ ¬9.</li>
+</ol>
+<p><details class="ans"><summary>Đáp án</summary>Dạng chung A ⇔ (¬x ∧ ¬y ∧ ¬z), tách hai chiều. Chiều ⇒: ¬A ∨ (¬x ∧ ¬y ∧ ¬z) ≡ (¬A ∨ ¬x) ∧ (¬A ∨ ¬y) ∧ (¬A ∨ ¬z). Chiều ⇐: (¬x ∧ ¬y ∧ ¬z) ⇒ A ≡ x ∨ y ∨ z ∨ A. Áp dụng: (1) hàng: (¬6 ∨ ¬5) ∧ (¬6 ∨ ¬7) ∧ (¬6 ∨ ¬8) ∧ (5 ∨ 6 ∨ 7 ∨ 8). (2) cột: (¬6 ∨ ¬2) ∧ (¬6 ∨ ¬10) ∧ (¬6 ∨ ¬14) ∧ (2 ∨ 6 ∨ 10 ∨ 14). (3) chéo chính: (¬6 ∨ ¬1) ∧ (¬6 ∨ ¬11) ∧ (¬6 ∨ ¬16) ∧ (1 ∨ 6 ∨ 11 ∨ 16). (4) chéo phụ: (¬6 ∨ ¬3) ∧ (¬6 ∨ ¬9) ∧ (3 ∨ 6 ∨ 9).</details></p>
+<p><span class="flag warn">Chú ý</span> Đáp án gốc chỉ chép lại câu ⇔ rồi ghi &quot;Convert into CNF clauses&quot;, <strong>không</strong> có CNF. Phần CNF ở trên do mình bổ sung.</p>
+<p><span class="flag tip">Mẹo</span> Đọc nghĩa từng clause để tự kiểm tra: (¬6 ∨ ¬5) là &quot;không thể có hậu ở cả 6 lẫn 5&quot;; (5 ∨ 6 ∨ 7 ∨ 8) là &quot;hàng 2 phải có ít nhất một hậu&quot;.</p>
 <h3 class="todo" id="tu-lam-3">Tự làm cuối buổi 3</h3>
 <ol>
 <li>Che lời giải, làm lại Câu 2 (Heads/Tails) ở 3.3 đủ các ý a → d.</li>
@@ -2431,7 +2726,7 @@ function DPLL(clauses, symbols, model) returns true or false
 <h2 id="buoi-4"><span class="num">Buổi 4</span>First-order logic</h2>
 <blockquote>
 <p><strong>Trong đề:</strong> biểu diễn câu tiếng Anh sang FOL, CNF + Skolem, unification, FC/BC/resolution FOL.</p>
-<p><strong>Phân bổ (~3,5 giờ):</strong> 4.1 viết câu FOL (45') · 4.2 unification/MGU (30') · 4.3 GMP, FC/BC (45') · 4.4 Câu 3 (20') · 4.5 CNF + resolution (60').</p>
+<p><strong>Phân bổ (~3,5 giờ):</strong> 4.1 viết câu FOL (45') · 4.2 unification/MGU (30') · 4.3 GMP, FC/BC (45') · 4.4 Câu 3 (20') · 4.5 CNF + resolution (60') · 4.6 HW03 dịch FOL, Hoofers Club (30').</p>
 <p><strong>Học xong phải:</strong> tránh 2 lỗi kinh điển (∀ đi với ⇒, ∃ đi với ∧); Skolem hoá đúng (constant hay function); tìm MGU có occurs check; trình bày FC/BC/resolution FOL có ghi luật + unifier.</p>
 </blockquote>
 <h3 id="m4-1">4.1. First-Order Logic: cú pháp, ngữ nghĩa, viết câu FOL</h3>
@@ -3395,6 +3690,137 @@ N. □                                   M, K    {y/G(Jack)}
 <li>&quot;Anyone who loves Santa will love any reindeer&quot;: ∀ lồng ∀, không có ∃ nên <strong>không cần Skolem</strong>.</li>
 </ul>
 <figure><img src="img/v-resolution-scrooge.svg" width="690" height="569" alt="Chuỗi resolution của Câu 4: cột trái là clause của KB, cột phải là resolvent; mỗi bước ghi phép thế" loading="lazy"><figcaption>Chuỗi resolution của Câu 4: cột trái là clause của KB, cột phải là resolvent; mỗi bước ghi phép thế</figcaption></figure>
+<h3 id="m4-6">4.6. Bài tập HW03 (lớp 20TT): dịch FOL sang tiếng Anh, Hoofers Club</h3>
+<blockquote>
+<p><strong>Nguồn:</strong> HW03 bài 3, 6 (lớp 20TT, có đáp án). Bài 6 là bài kinh điển trong sách (Hoofers Club), đúng dạng &quot;dựng KB, chuyển CNF, resolution có ghi phép thế&quot;.</p>
+</blockquote>
+<p><strong>Bài 3 – Dịch FOL sang tiếng Anh.</strong> Từ vựng: O(p, o) – Occupation: người p làm nghề o; C(p₁, p₂) – Customer: p₁ là khách hàng của p₂; B(p₁, p₂) – Boss: p₁ là sếp của p₂; hằng chỉ nghề D, S, L, A (Doctor, Surgeon, Lawyer, Actor); hằng chỉ người E, J (Emily, Joe).</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>FOL</th>
+  <th>Tiếng Anh (đáp án)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>O(E, S) ∨ O(E, L)</td>
+  <td>Emily is either a surgeon or a lawyer.</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>O(J, A) ∧ ∃p (p ≠ A ∧ O(J, p))</td>
+  <td>Joe is an actor, but he also holds another job.</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>∀p O(p, S) ⇒ O(p, D)</td>
+  <td>All surgeons are doctors.</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>¬∃p C(J, p) ∧ O(p, L)</td>
+  <td>Joe does not have a lawyer (is not a customer of any lawyer).</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>∃p B(p, E) ∧ O(p, L)</td>
+  <td>Emily has a boss who is a lawyer.</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>∃p O(p, L) ∧ ∀q (C(q, p) ⇒ O(q, D))</td>
+  <td>There exists a lawyer all of whose customers are doctors.</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>∀p O(p, S) ⇒ ∃q (O(q, L) ∧ C(p, q))</td>
+  <td>Every surgeon has a lawyer.</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="flag tip">Mẹo</span> Che cột tiếng Anh rồi tự dịch. Mẹo đọc: ∀ thường đi với ⇒ (câu 3, 7), ∃ đi với ∧ (câu 5, 6); &quot;¬∃p (… ∧ …)&quot; đọc là &quot;không có ai vừa … vừa …&quot; (câu 4). Đây là chiều ngược của dạng viết câu FOL ở 4.1, nên luyện cả hai chiều.</p>
+<p><strong>Bài 6 – Hoofers Club.</strong> <em>Tony, Shi-Kuo and Ellen belong to the Hoofers Club. Every member of the Hoofers Club is either a skier or a mountain climber or both. No mountain climber likes rain, and all skiers like snow. Ellen dislikes whatever Tony likes and likes whatever Tony dislikes. Tony likes rain and snow.</em> Dùng S(x): x là skier, M(x): x là mountain climber, L(x, y): x thích y. Miền của x là các thành viên câu lạc bộ, y ∈ {Snow, Rain}.</p>
+<p>(a) Dựng KB bằng FOL, chỉ dùng các predicate đã cho.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>FOL</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>∀x S(x) ∨ M(x)</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>∀x M(x) ⇒ ¬L(x, Rain)</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>∀x S(x) ⇒ L(x, Snow)</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>∀x L(Ellen, x) ⇔ ¬L(Tony, x)</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>L(Tony, Rain)</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>L(Tony, Snow)</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="flag warn">Chú ý</span> Đáp án gốc ghi câu 4 là &quot;∀x. L(Ellen, <strong>y</strong>) ⇔ ¬L(Tony, x)&quot;: y là biến tự do, phải là x.</p>
+<p>(b) Chuyển KB sang CNF (mỗi clause một tên biến riêng).</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Clause</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>S(x₁) ∨ M(x₁)</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>¬M(x₂) ∨ ¬L(x₂, Rain)</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>¬S(x₃) ∨ L(x₃, Snow)</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>¬L(Ellen, x₄) ∨ ¬L(Tony, x₄)</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>L(Ellen, x₅) ∨ L(Tony, x₅)</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>L(Tony, Rain)</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>L(Tony, Snow)</td>
+</tr>
+</tbody>
+</table></div>
+<p>Câu 4 (⇔) tách hai chiều: L(Ellen, x) ⇒ ¬L(Tony, x) cho clause 4; ¬L(Tony, x) ⇒ L(Ellen, x) cho clause 5.</p>
+<p><span class="flag warn">Chú ý</span> Đáp án gốc ghi clause 5 là &quot;¬L(Ellen, x5) ∨ ¬L(Tony, x5)&quot;, tức chép lại clause 4. Đúng phải là <strong>L(Ellen, x₅) ∨ L(Tony, x₅)</strong>. Phần (c) không dùng clause 5 nên kết luận vẫn đúng.</p>
+<p>(c) Dùng resolution tìm một thành viên là mountain climber nhưng không phải skier.<details class="ans"><summary>Đáp án</summary>Query ∃y M(y) ∧ ¬S(y), phủ định thành ∀y ¬M(y) ∨ S(y): (8) ¬M(y) ∨ S(y). (9) S(x₁): resolve 1, 8 với θ = {y/x₁} (ra S(x₁) ∨ S(x₁), gộp lại). (10) L(x₁, Snow): resolve 3, 9 với {x₃/x₁}. (11) ¬L(Tony, Snow): resolve 4, 10 với {x₁/Ellen, x₄/Snow}. (12) clause rỗng: resolve 7, 11. Lần ngược phép thế: y = x₁ = <strong>Ellen</strong>. Ý nghĩa: Tony thích tuyết nên Ellen không thích tuyết, nên Ellen không thể là skier; mọi thành viên là skier hoặc climber, nên Ellen là climber.</details></p>
 <h3 class="todo" id="tu-lam-4">Tự làm cuối buổi 4</h3>
 <ol>
 <li>Che lời giải, làm lại Quiz 01 và Câu 5 (viết câu FOL, mục 4.1).</li>
@@ -3406,7 +3832,7 @@ N. □                                   M, K    {y/G(Jack)}
 <h2 id="buoi-5"><span class="num">Buổi 5</span>Bayesian network &amp; ID3</h2>
 <blockquote>
 <p><strong>Trong đề:</strong> BN – tính xác suất từ CPT; ID3 – dựng cây với nhiều lớp, thuộc tính rời rạc (categorical). Mỗi chủ đề có một bài lấy từ đề thi mà cô đã cho làm trên lớp → <strong>làm lại hai bài đó trước tiên</strong>. <strong>Công thức ID3 có sẵn ở trang cuối đề</strong>, nên không cần học thuộc, nhưng phải tính nhanh, đúng và trình bày đủ bảng.</p>
-<p><strong>Phân bổ (~4 giờ):</strong> 5.1 BN lý thuyết + 3 quiz (75') · 5.2 Câu 8 (25') · 5.3 ID3 lý thuyết + Weather + Quiz virus (60') · 5.4 Câu 1 (40') · 5.5 ID3 nhiều lớp + 2 trường hợp đặc biệt (30').</p>
+<p><strong>Phân bổ (~4 giờ):</strong> 5.1 BN lý thuyết + 3 quiz (75') · 5.2 Câu 8 (25') · 5.3 ID3 lý thuyết + Weather + Quiz virus (60') · 5.4 Câu 1 (40') · 5.5 ID3 nhiều lớp + 2 trường hợp đặc biệt (30') · 5.6 BN nhà máy hạt nhân (20').</p>
 <p><strong>Học xong phải:</strong> viết joint = tích CPT; tính bằng enumeration và Bayes; nhận ra 3 mẫu độc lập (chain, fork, v-structure); trình bày ID3 theo bảng H – AE – IG; xử lý 2 trường hợp đặc biệt (PLURALITY-VALUE của cha / của mẫu còn lại).</p>
 </blockquote>
 <h3 id="m5-1">5.1. Bayesian network: lý thuyết, suy diễn, dựng mạng, các quiz trên slide</h3>
@@ -4840,6 +5266,70 @@ H = −(6/16)log₂(6/16) − 2·(5/16)log₂(5/16) = 0.5306 + 2·0.5244 = <stro
 <li>Khi tính H nhiều lớp, ô nào có p = 0 thì bỏ (0·log 0 = 0).</li>
 </ul>
 <p><strong>Tự kiểm tra:</strong> cây phân loại mẫu mới (Rainy, Medium, Yes) và (Cloudy, Far, No) ra lớp gì?<details class="ans"><summary>Đáp án</summary>(Rainy, Medium, Yes): Distance = Medium → Bike = Yes → Weather = Rainy → <strong>Cycle</strong> (lá lấy theo đa số của cha). (Cloudy, Far, No): Distance = Far → Weather = Cloudy → <strong>Bus</strong>.</details></p>
+<h3 id="m5-6">5.6. Bài tập HW03 (lớp 20TT): Bayesian network còi báo động nhà máy điện hạt nhân</h3>
+<blockquote>
+<p><strong>Nguồn:</strong> HW03 bài 5 (lớp 20TT, có đáp án; gốc là bài tập trong sách AIMA, đáp án tham khảo Stanford CS221). Câu (d) do mình thêm để luyện suy diễn.</p>
+</blockquote>
+<p><em>In your local nuclear power station, there is an alarm that senses when a temperature gauge exceeds a given threshold. The gauge measures the temperature of the core.</em> Biến Boolean: <strong>A</strong> (còi kêu: 1/0), <strong>Fa</strong> (còi hỏng), <strong>Fg</strong> (đồng hồ hỏng). Biến nhiều giá trị: <strong>G</strong> (số đo của đồng hồ) và <strong>T</strong> (nhiệt độ thật của lõi), cùng miền {low, normal, high}. Nhiệt độ lõi cao làm đồng hồ dễ hỏng hơn; đồng hồ hỏng làm số đo kém chính xác.</p>
+<p>(a) Vẽ Bayesian network.<details class="ans"><summary>Đáp án</summary>Các cạnh: T → Fg (nhiệt cao làm đồng hồ dễ hỏng); T → G và Fg → G (số đo phụ thuộc nhiệt thật và tình trạng đồng hồ); G → A và Fa → A (còi phụ thuộc số đo và tình trạng còi). T và Fa là node gốc. Xem hình ngay dưới.</details></p>
+<figure><img src="img/hw-bn-nuclear.png" width="250" height="355" alt="Lời giải (a) theo đáp án gốc: T → Fg, T → G, Fg → G, G → A, Fa → A" loading="lazy"><figcaption>Lời giải (a) theo đáp án gốc: T → Fg, T → G, Fg → G, G → A, Fa → A</figcaption></figure>
+<p>(b) Giả sử T và G chỉ còn 2 giá trị normal và high. Đồng hồ cho đúng nhiệt độ với xác suất x khi hoạt động bình thường, y khi hỏng. Lập CPT của G.<details class="ans"><summary>Đáp án</summary>Đồng hồ bình thường (Fg = false): số đo G đúng bằng T với xác suất x, sai với xác suất 1 − x. Đồng hồ hỏng (Fg = true): G đúng bằng T với xác suất y, sai với xác suất 1 − y. Viết thành bảng 4 cột cha (Fg, T) như bên dưới.</details></p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>P(G | Fg, T)</th>
+  <th>Fg = true, T = high</th>
+  <th>Fg = true, T = normal</th>
+  <th>Fg = false, T = high</th>
+  <th>Fg = false, T = normal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>G = high</td>
+  <td>y</td>
+  <td>1 − y</td>
+  <td>x</td>
+  <td>1 − x</td>
+</tr>
+<tr>
+  <td>G = normal</td>
+  <td>1 − y</td>
+  <td>y</td>
+  <td>1 − x</td>
+  <td>x</td>
+</tr>
+</tbody>
+</table></div>
+<p>(c) Còi hoạt động đúng trừ khi bị hỏng; khi hỏng thì không bao giờ kêu. Lập CPT của A.<details class="ans"><summary>Đáp án</summary>Còi không hỏng thì kêu <strong>khi và chỉ khi</strong> G = high; còi hỏng thì không bao giờ kêu. Nên P(A = 1) = 1 chỉ ở cột (G = high, Fa = false), các cột khác bằng 0. Đây là CPT <strong>tất định</strong> (deterministic node).</details></p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>P(A | G, Fa)</th>
+  <th>G = normal, Fa = true</th>
+  <th>G = normal, Fa = false</th>
+  <th>G = high, Fa = true</th>
+  <th>G = high, Fa = false</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>A = 1</td>
+  <td>0</td>
+  <td>0</td>
+  <td>0</td>
+  <td>1</td>
+</tr>
+<tr>
+  <td>A = 0</td>
+  <td>1</td>
+  <td>1</td>
+  <td>1</td>
+  <td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>(d) <em>(Mình thêm.)</em> Biết còi và đồng hồ đều <strong>không</strong> hỏng, và còi đang kêu. Viết biểu thức P(T = high | A = 1, Fa = false, Fg = false) theo các xác suất trong mạng.<details class="ans"><summary>Đáp án</summary>Còi không hỏng mà kêu thì chắc chắn G = high (CPT tất định ở câu c), nên điều kiện tương đương G = high, Fg = false. Theo Bayes và joint = tích CPT: P(T = h | G = h, Fg = f) = P(T = h)·P(Fg = f | T = h)·x / [P(T = h)·P(Fg = f | T = h)·x + P(T = n)·P(Fg = f | T = n)·(1 − x)], với h = high, n = normal, f = false. Thừa số P(Fa = f) và P(A = 1 | G = h, Fa = f) = 1 giống nhau ở tử và mẫu nên triệt tiêu.</details></p>
 <h3 class="todo" id="tu-lam-5">Tự làm cuối buổi 5</h3>
 <ol>
 <li>Che lời giải, làm lại Quiz Mayan (6 câu) và Quiz Snuffles (chọn mạng, giải thích 3 mạng sai) ở mục 5.1.</li>
@@ -6946,6 +7436,7 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Bandit: ⟨𝒜, ℛ⟩, θ*, regret; 3 nhóm chiến lược; ε-greedy (Q̂ = trung bình reward); UCB, Hoeffding → UCB1 √(2 ln t / N); Bayesian UCB (μ + cσ)</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Làm lại <strong>các bài cô cho trên lớp</strong> (CSP, Logic, BN, ID3, MLP) không nhìn lời giải</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Trong phòng thi: lật <strong>trang cuối đề</strong> xem công thức ID3, MLP và ký hiệu trước khi tính</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>HW01–HW03 (20TT): làm lại 1.8 a–d, 2.6, 3.6, 4.6, 5.6 không nhìn đáp án; nhớ 6 chỗ đáp án gốc sai (đánh dấu Chú ý)</li>
 </ul>
 
   </main>
