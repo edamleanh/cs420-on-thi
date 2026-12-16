@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="380" viewBox="0 0 660 380" role="img" aria-label="Bayesian network Rainy city: C nhiều mây là cha của U mang ô và R mưa chiều; U và R là cha của W bị ướt; kèm các bảng CPT.">
+<rect width="660" height="380" fill="#ffffff"/>
+
+<line x1="309.9" y1="76.5" x2="217.5" y2="152.4" stroke="#0b0b10" stroke-width="1.8"/>
+<polygon points="210.9,157.9 215.2,148.1 221.3,155.5" fill="#0b0b10"/>
+<line x1="350.1" y1="76.5" x2="442.5" y2="152.4" stroke="#0b0b10" stroke-width="1.8"/>
+<polygon points="449.1,157.9 438.7,155.5 444.8,148.1" fill="#0b0b10"/>
+<line x1="210.1" y1="191.5" x2="302.5" y2="267.4" stroke="#0b0b10" stroke-width="1.8"/>
+<polygon points="309.1,272.9 298.7,270.5 304.8,263.1" fill="#0b0b10"/>
+<line x1="449.9" y1="191.5" x2="357.5" y2="267.4" stroke="#0b0b10" stroke-width="1.8"/>
+<polygon points="350.9,272.9 355.2,263.1 361.3,270.5" fill="#0b0b10"/>
+<circle cx="330.0" cy="60.0" r="26" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="330.0" y="66.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#0b0b10">C</text>
+<circle cx="190.0" cy="175.0" r="26" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="190.0" y="180.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#0b0b10">U</text>
+<circle cx="470.0" cy="175.0" r="26" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="470.0" y="180.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#0b0b10">R</text>
+<circle cx="330.0" cy="290.0" r="26" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="330.0" y="295.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="17" text-anchor="middle" font-weight="bold" fill="#0b0b10">W</text>
+<text x="294.0" y="64.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#5b6270">nhiều mây (sáng)</text>
+<text x="190.0" y="220.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mang ô</text>
+<text x="470.0" y="220.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mưa (chiều)</text>
+<text x="330.0" y="335.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">bị ướt</text>
+<rect x="372.0" y="30.0" width="60.0" height="20.0" rx="0" fill="#eef0f3" stroke="#0b0b10" stroke-width="1"/>
+<text x="402.0" y="44.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">P(c)</text>
+<rect x="372.0" y="50.0" width="60.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="402.0" y="64.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">0.6</text>
+<rect x="30.0" y="140.0" width="34.0" height="20.0" rx="0" fill="#eef0f3" stroke="#0b0b10" stroke-width="1"/>
+<text x="47.0" y="154.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">C</text>
+<rect x="64.0" y="140.0" width="80.0" height="20.0" rx="0" fill="#eef0f3" stroke="#0b0b10" stroke-width="1"/>
+<text x="104.0" y="154.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">P(u | C)</text>
+<rect x="30.0" y="160.0" width="34.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="47.0" y="174.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">T</text>
+<rect x="64.0" y="160.0" width="80.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="104.0" y="174.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">0.8</text>
+<rect x="30.0" y="180.0" width="34.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="47.0" y="194.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">F</text>
+<rect x="64.0" y="180.0" width="80.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="104.0" y="194.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">0.1</text>
+<rect x="530.0" y="140.0" width="34.0" height="20.0" rx="0" fill="#eef0f3" stroke="#0b0b10" stroke-width="1"/>
+<text x="547.0" y="154.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">C</text>
+<rect x="564.0" y="140.0" width="80.0" height="20.0" rx="0" fill="#eef0f3" stroke="#0b0b10" stroke-width="1"/>
+<text x="604.0" y="154.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">P(r | C)</text>
+<rect x="530.0" y="160.0" width="34.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="547.0" y="174.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">T</text>
+<rect x="564.0" y="160.0" width="80.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="604.0" y="174.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">0.7</text>
+<rect x="530.0" y="180.0" width="34.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="547.0" y="194.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">F</text>
+<rect x="564.0" y="180.0" width="80.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="604.0" y="194.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">0.3</text>
+<rect x="400.0" y="255.0" width="30.0" height="20.0" rx="0" fill="#eef0f3" stroke="#0b0b10" stroke-width="1"/>
+<text x="415.0" y="269.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">R</text>
+<rect x="430.0" y="255.0" width="30.0" height="20.0" rx="0" fill="#eef0f3" stroke="#0b0b10" stroke-width="1"/>
+<text x="445.0" y="269.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">U</text>
+<rect x="460.0" y="255.0" width="96.0" height="20.0" rx="0" fill="#eef0f3" stroke="#0b0b10" stroke-width="1"/>
+<text x="508.0" y="269.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">P(w | R, U)</text>
+<rect x="400.0" y="275.0" width="30.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="415.0" y="289.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">T</text>
+<rect x="430.0" y="275.0" width="30.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="445.0" y="289.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">T</text>
+<rect x="460.0" y="275.0" width="96.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="508.0" y="289.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">0.2</text>
+<rect x="400.0" y="295.0" width="30.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="415.0" y="309.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">T</text>
+<rect x="430.0" y="295.0" width="30.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="445.0" y="309.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">F</text>
+<rect x="460.0" y="295.0" width="96.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="508.0" y="309.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">1.0</text>
+<rect x="400.0" y="315.0" width="30.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="415.0" y="329.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">F</text>
+<rect x="430.0" y="315.0" width="30.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="445.0" y="329.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">T</text>
+<rect x="460.0" y="315.0" width="96.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="508.0" y="329.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">0.1</text>
+<rect x="400.0" y="335.0" width="30.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="415.0" y="349.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">F</text>
+<rect x="430.0" y="335.0" width="30.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="445.0" y="349.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">F</text>
+<rect x="460.0" y="335.0" width="96.0" height="20.0" rx="0" fill="#ffffff" stroke="#0b0b10" stroke-width="1"/>
+<text x="508.0" y="349.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">0.1</text>
+<text x="20.0" y="370.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#0b0b10">P(C, U, R, W) = P(C)·P(U | C)·P(R | C)·P(W | R, U): 1 + 2 + 2 + 4 = 9 số</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Ví dụ pooling 2 nhân 2 stride 2 trên feature map 4 nhân 4: max pooling cho 6, 5, 3, 4; average pooling cho 3.5, 2, 1.5, 2.5.">
+<rect width="600" height="250" fill="#ffffff"/>
+
+<text x="88.0" y="28.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#0b0b10">Feature map 4×4</text>
+<rect x="20.0" y="45.0" width="34.0" height="34.0" rx="0" fill="#e8f0fc" stroke="#9aa1ad" stroke-width="1"/>
+<text x="37.0" y="67.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">1</text>
+<rect x="54.0" y="45.0" width="34.0" height="34.0" rx="0" fill="#e8f0fc" stroke="#9aa1ad" stroke-width="1"/>
+<text x="71.0" y="67.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">3</text>
+<rect x="88.0" y="45.0" width="34.0" height="34.0" rx="0" fill="#fdecea" stroke="#9aa1ad" stroke-width="1"/>
+<text x="105.0" y="67.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">2</text>
+<rect x="122.0" y="45.0" width="34.0" height="34.0" rx="0" fill="#fdecea" stroke="#9aa1ad" stroke-width="1"/>
+<text x="139.0" y="67.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">1</text>
+<rect x="20.0" y="79.0" width="34.0" height="34.0" rx="0" fill="#e8f0fc" stroke="#9aa1ad" stroke-width="1"/>
+<text x="37.0" y="101.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">4</text>
+<rect x="54.0" y="79.0" width="34.0" height="34.0" rx="0" fill="#e8f0fc" stroke="#9aa1ad" stroke-width="1"/>
+<text x="71.0" y="101.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">6</text>
+<rect x="88.0" y="79.0" width="34.0" height="34.0" rx="0" fill="#fdecea" stroke="#9aa1ad" stroke-width="1"/>
+<text x="105.0" y="101.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">5</text>
+<rect x="122.0" y="79.0" width="34.0" height="34.0" rx="0" fill="#fdecea" stroke="#9aa1ad" stroke-width="1"/>
+<text x="139.0" y="101.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">0</text>
+<rect x="20.0" y="113.0" width="34.0" height="34.0" rx="0" fill="#e3f6ec" stroke="#9aa1ad" stroke-width="1"/>
+<text x="37.0" y="135.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">3</text>
+<rect x="54.0" y="113.0" width="34.0" height="34.0" rx="0" fill="#e3f6ec" stroke="#9aa1ad" stroke-width="1"/>
+<text x="71.0" y="135.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">1</text>
+<rect x="88.0" y="113.0" width="34.0" height="34.0" rx="0" fill="#fff6e0" stroke="#9aa1ad" stroke-width="1"/>
+<text x="105.0" y="135.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">1</text>
+<rect x="122.0" y="113.0" width="34.0" height="34.0" rx="0" fill="#fff6e0" stroke="#9aa1ad" stroke-width="1"/>
+<text x="139.0" y="135.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">2</text>
+<rect x="20.0" y="147.0" width="34.0" height="34.0" rx="0" fill="#e3f6ec" stroke="#9aa1ad" stroke-width="1"/>
+<text x="37.0" y="169.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">0</text>
+<rect x="54.0" y="147.0" width="34.0" height="34.0" rx="0" fill="#e3f6ec" stroke="#9aa1ad" stroke-width="1"/>
+<text x="71.0" y="169.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">2</text>
+<rect x="88.0" y="147.0" width="34.0" height="34.0" rx="0" fill="#fff6e0" stroke="#9aa1ad" stroke-width="1"/>
+<text x="105.0" y="169.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">4</text>
+<rect x="122.0" y="147.0" width="34.0" height="34.0" rx="0" fill="#fff6e0" stroke="#9aa1ad" stroke-width="1"/>
+<text x="139.0" y="169.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">3</text>
+<text x="330.0" y="28.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#0b0b10">Max pool 2×2, S=2</text>
+<rect x="296.0" y="79.0" width="34.0" height="34.0" rx="0" fill="#e8f0fc" stroke="#9aa1ad" stroke-width="1"/>
+<text x="313.0" y="101.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">6</text>
+<rect x="330.0" y="79.0" width="34.0" height="34.0" rx="0" fill="#fdecea" stroke="#9aa1ad" stroke-width="1"/>
+<text x="347.0" y="101.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">5</text>
+<rect x="296.0" y="113.0" width="34.0" height="34.0" rx="0" fill="#e3f6ec" stroke="#9aa1ad" stroke-width="1"/>
+<text x="313.0" y="135.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">3</text>
+<rect x="330.0" y="113.0" width="34.0" height="34.0" rx="0" fill="#fff6e0" stroke="#9aa1ad" stroke-width="1"/>
+<text x="347.0" y="135.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">4</text>
+<text x="500.0" y="28.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#0b0b10">Avg pool 2×2, S=2</text>
+<rect x="466.0" y="79.0" width="34.0" height="34.0" rx="0" fill="#e8f0fc" stroke="#9aa1ad" stroke-width="1"/>
+<text x="483.0" y="101.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">3.5</text>
+<rect x="500.0" y="79.0" width="34.0" height="34.0" rx="0" fill="#fdecea" stroke="#9aa1ad" stroke-width="1"/>
+<text x="517.0" y="101.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">2</text>
+<rect x="466.0" y="113.0" width="34.0" height="34.0" rx="0" fill="#e3f6ec" stroke="#9aa1ad" stroke-width="1"/>
+<text x="483.0" y="135.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">1.5</text>
+<rect x="500.0" y="113.0" width="34.0" height="34.0" rx="0" fill="#fff6e0" stroke="#9aa1ad" stroke-width="1"/>
+<text x="517.0" y="135.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">2.5</text>
+<line x1="170.0" y1="113.0" x2="276.8" y2="113.0" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="285.0,113.0 275.8,117.6 275.8,108.4" fill="#0b0b10"/>
+<text x="20.0" y="215.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#0b0b10">Mỗi khối màu 2×2 cho một ô output. Max: lấy số lớn nhất; average: lấy trung bình.</text>
+<text x="20.0" y="237.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6270">Pooling không có tham số học và giữ nguyên số kênh.</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="300" viewBox="0 0 470 300" role="img" aria-label="Constraint graph bản đồ 6 vùng: hàng trên A B C, hàng dưới D E F; 9 cạnh A-B, A-D, B-C, B-D, B-E, C-E, C-F, D-E, E-F; B và E có bậc 4.">
+<rect width="470" height="300" fill="#ffffff"/>
+
+<line x1="109.0" y1="80.0" x2="211.0" y2="80.0" stroke="#0b0b10" stroke-width="1.8"/>
+<line x1="85.0" y1="104.0" x2="85.0" y2="196.0" stroke="#0b0b10" stroke-width="1.8"/>
+<line x1="259.0" y1="80.0" x2="361.0" y2="80.0" stroke="#0b0b10" stroke-width="1.8"/>
+<line x1="217.5" y1="96.4" x2="102.5" y2="203.6" stroke="#0b0b10" stroke-width="1.8"/>
+<line x1="235.0" y1="104.0" x2="235.0" y2="196.0" stroke="#0b0b10" stroke-width="1.8"/>
+<line x1="367.5" y1="96.4" x2="252.5" y2="203.6" stroke="#0b0b10" stroke-width="1.8"/>
+<line x1="385.0" y1="104.0" x2="385.0" y2="196.0" stroke="#0b0b10" stroke-width="1.8"/>
+<line x1="109.0" y1="220.0" x2="211.0" y2="220.0" stroke="#0b0b10" stroke-width="1.8"/>
+<line x1="259.0" y1="220.0" x2="361.0" y2="220.0" stroke="#0b0b10" stroke-width="1.8"/>
+<circle cx="85.0" cy="80.0" r="24" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="85.0" y="85.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b0b10">A</text>
+<circle cx="235.0" cy="80.0" r="24" fill="#e3f6ec" stroke="#00804a" stroke-width="1.6"/>
+<text x="235.0" y="85.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b0b10">B</text>
+<circle cx="385.0" cy="80.0" r="24" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="385.0" y="85.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b0b10">C</text>
+<circle cx="85.0" cy="220.0" r="24" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="85.0" y="225.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b0b10">D</text>
+<circle cx="235.0" cy="220.0" r="24" fill="#e3f6ec" stroke="#00804a" stroke-width="1.6"/>
+<text x="235.0" y="225.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b0b10">E</text>
+<circle cx="385.0" cy="220.0" r="24" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="385.0" y="225.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b0b10">F</text>
+<text x="235.0" y="40.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#00804a">bậc 4</text>
+<text x="235.0" y="270.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#00804a">bậc 4</text>
+<text x="85.0" y="46.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">bậc 2</text>
+<text x="385.0" y="46.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">bậc 3</text>
+<text x="85.0" y="264.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">bậc 3</text>
+<text x="385.0" y="264.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">bậc 2</text>
+<text x="235.0" y="292.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">MRV hoà ở bước đầu ⇒ DH chọn B hoặc E (bậc cao nhất)</text>
+</svg>

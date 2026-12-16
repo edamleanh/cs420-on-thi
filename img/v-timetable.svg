@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="380" viewBox="0 0 540 380" role="img" aria-label="Constraint graph 5 lớp C1 đến C5, cạnh nối hai lớp trùng giờ; dưới mỗi đỉnh là giờ học, miền sau ràng buộc một ngôi và miền sau arc consistency.">
+<rect width="540" height="380" fill="#ffffff"/>
+
+<line x1="93.0" y1="175.0" x2="177.0" y2="175.0" stroke="#0b0b10" stroke-width="1.8"/>
+<rect x="126.3" y="165.7" width="17.5" height="18.2" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="135.0" y="179.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#5b6270">≠</text>
+<line x1="219.6" y1="162.9" x2="310.4" y2="107.1" stroke="#0b0b10" stroke-width="1.8"/>
+<rect x="256.3" y="125.7" width="17.5" height="18.2" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="265.0" y="139.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#5b6270">≠</text>
+<line x1="219.6" y1="187.1" x2="310.4" y2="242.9" stroke="#0b0b10" stroke-width="1.8"/>
+<rect x="256.3" y="205.7" width="17.5" height="18.2" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="265.0" y="219.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#5b6270">≠</text>
+<line x1="330.0" y1="118.0" x2="330.0" y2="232.0" stroke="#0b0b10" stroke-width="1.8"/>
+<rect x="321.3" y="165.7" width="17.5" height="18.2" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="330.0" y="179.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#5b6270">≠</text>
+<line x1="349.6" y1="107.1" x2="440.4" y2="162.9" stroke="#0b0b10" stroke-width="1.8"/>
+<rect x="386.3" y="125.7" width="17.5" height="18.2" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="395.0" y="139.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#5b6270">≠</text>
+<line x1="349.6" y1="242.9" x2="440.4" y2="187.1" stroke="#0b0b10" stroke-width="1.8"/>
+<rect x="386.3" y="205.7" width="17.5" height="18.2" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="395.0" y="219.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#5b6270">≠</text>
+<circle cx="70.0" cy="175.0" r="23" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="70.0" y="179.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">C1</text>
+<text x="70.0" y="217.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">8:00–9:00</text>
+<text x="70.0" y="233.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">D = {C}</text>
+<text x="70.0" y="249.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#00804a">AC: {C}</text>
+<circle cx="200.0" cy="175.0" r="23" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="200.0" y="179.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">C2</text>
+<text x="200.0" y="217.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">8:30–9:30</text>
+<text x="200.0" y="233.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">D = {B, C}</text>
+<text x="200.0" y="249.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#00804a">AC: {B}</text>
+<circle cx="330.0" cy="95.0" r="23" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="330.0" y="99.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">C3</text>
+<text x="330.0" y="31.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">9:00–10:00</text>
+<text x="330.0" y="47.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">D = {A, B, C}</text>
+<text x="330.0" y="63.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#00804a">AC: {A, C}</text>
+<circle cx="330.0" cy="255.0" r="23" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="330.0" y="259.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">C4</text>
+<text x="330.0" y="297.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">9:00–10:00</text>
+<text x="330.0" y="313.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">D = {A, B, C}</text>
+<text x="330.0" y="329.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#00804a">AC: {A, C}</text>
+<circle cx="460.0" cy="175.0" r="23" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<text x="460.0" y="179.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">C5</text>
+<text x="460.0" y="217.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">9:30–10:30</text>
+<text x="460.0" y="233.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#0b0b10">D = {B, C}</text>
+<text x="460.0" y="249.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#00804a">AC: {B, C}</text>
+<text x="20.0" y="370.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#0b0b10">Cạnh = hai lớp trùng giờ ⇒ phải khác giáo sư. Xám: giờ · đen: miền ban đầu · xanh: sau AC-3</text>
+</svg>

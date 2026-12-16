@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-label="Kiến trúc bài mẫu CNN: input 32 nhân 32 nhân 3, conv 5 nhân 5 sáu filter, max pool, conv 3 nhân 3 mười sáu filter, max pool, flatten 784, FC 128, FC 10.">
+<rect width="720" height="300" fill="#ffffff"/>
+
+<path d="M20,80 L28,72 L98,72 L90,80 Z" stroke="#0b0b10" stroke-width="1.2" fill="#f4f5f7"/>
+<path d="M90,80 L98,72 L98,142.0 L90,150.0 Z" stroke="#0b0b10" stroke-width="1.2" fill="#f4f5f7"/>
+<rect x="20.0" y="80.0" width="70.0" height="70.0" rx="0" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.2"/>
+<text x="59.0" y="172.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">32×32×3</text>
+<text x="59.0" y="188.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">input</text>
+<path d="M130,90 L144,76 L204,76 L190,90 Z" stroke="#0b0b10" stroke-width="1.2" fill="#e8f0fc"/>
+<path d="M190,90 L204,76 L204,136.0 L190,150.0 Z" stroke="#0b0b10" stroke-width="1.2" fill="#e8f0fc"/>
+<rect x="130.0" y="90.0" width="60.0" height="60.0" rx="0" fill="#e8f0fc" stroke="#0b0b10" stroke-width="1.2"/>
+<text x="167.0" y="172.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">28×28×6</text>
+<text x="167.0" y="188.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">conv 5×5, 6</text>
+<path d="M240,116 L254,102 L288,102 L274,116 Z" stroke="#0b0b10" stroke-width="1.2" fill="#e3f6ec"/>
+<path d="M274,116 L288,102 L288,136.0 L274,150.0 Z" stroke="#0b0b10" stroke-width="1.2" fill="#e3f6ec"/>
+<rect x="240.0" y="116.0" width="34.0" height="34.0" rx="0" fill="#e3f6ec" stroke="#0b0b10" stroke-width="1.2"/>
+<text x="264.0" y="172.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">14×14×6</text>
+<text x="264.0" y="188.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">max pool 2×2</text>
+<path d="M340,116 L366,90 L400,90 L374,116 Z" stroke="#0b0b10" stroke-width="1.2" fill="#e8f0fc"/>
+<path d="M374,116 L400,90 L400,124.0 L374,150.0 Z" stroke="#0b0b10" stroke-width="1.2" fill="#e8f0fc"/>
+<rect x="340.0" y="116.0" width="34.0" height="34.0" rx="0" fill="#e8f0fc" stroke="#0b0b10" stroke-width="1.2"/>
+<text x="370.0" y="172.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">14×14×16</text>
+<text x="370.0" y="188.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">conv 3×3, 16, P=1</text>
+<path d="M460,132 L486,106 L504,106 L478,132 Z" stroke="#0b0b10" stroke-width="1.2" fill="#e3f6ec"/>
+<path d="M478,132 L504,106 L504,124.0 L478,150.0 Z" stroke="#0b0b10" stroke-width="1.2" fill="#e3f6ec"/>
+<rect x="460.0" y="132.0" width="18.0" height="18.0" rx="0" fill="#e3f6ec" stroke="#0b0b10" stroke-width="1.2"/>
+<text x="482.0" y="172.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">7×7×16</text>
+<text x="482.0" y="188.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">max pool 2×2</text>
+<line x1="104.0" y1="140.0" x2="116.2" y2="140.0" stroke="#0b0b10" stroke-width="1.4"/>
+<polygon points="124.0,140.0 115.2,144.4 115.2,135.6" fill="#0b0b10"/>
+<line x1="210.0" y1="140.0" x2="226.2" y2="140.0" stroke="#0b0b10" stroke-width="1.4"/>
+<polygon points="234.0,140.0 225.2,144.4 225.2,135.6" fill="#0b0b10"/>
+<line x1="294.0" y1="140.0" x2="326.2" y2="140.0" stroke="#0b0b10" stroke-width="1.4"/>
+<polygon points="334.0,140.0 325.2,144.4 325.2,135.6" fill="#0b0b10"/>
+<line x1="406.0" y1="140.0" x2="446.2" y2="140.0" stroke="#0b0b10" stroke-width="1.4"/>
+<polygon points="454.0,140.0 445.2,144.4 445.2,135.6" fill="#0b0b10"/>
+<line x1="510.0" y1="140.0" x2="538.2" y2="140.0" stroke="#0b0b10" stroke-width="1.4"/>
+<polygon points="546.0,140.0 537.2,144.4 537.2,135.6" fill="#0b0b10"/>
+<circle cx="560.0" cy="84.0" r="5" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="560.0" cy="98.0" r="5" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="560.0" cy="112.0" r="5" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="560.0" cy="126.0" r="5" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="560.0" cy="140.0" r="5" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="560.0" cy="154.0" r="5" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="560.0" cy="168.0" r="5" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="560.0" cy="182.0" r="5" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="560.0" cy="196.0" r="5" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.1"/>
+<text x="560.0" y="222.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">784</text>
+<text x="560.0" y="238.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">flatten</text>
+<circle cx="620.0" cy="98.0" r="5" fill="#fff6e0" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="620.0" cy="112.0" r="5" fill="#fff6e0" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="620.0" cy="126.0" r="5" fill="#fff6e0" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="620.0" cy="140.0" r="5" fill="#fff6e0" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="620.0" cy="154.0" r="5" fill="#fff6e0" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="620.0" cy="168.0" r="5" fill="#fff6e0" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="620.0" cy="182.0" r="5" fill="#fff6e0" stroke="#0b0b10" stroke-width="1.1"/>
+<text x="620.0" y="222.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">FC 128</text>
+<text x="620.0" y="238.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">ReLU</text>
+<circle cx="675.0" cy="119.0" r="5" fill="#fff6e0" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="675.0" cy="133.0" r="5" fill="#fff6e0" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="675.0" cy="147.0" r="5" fill="#fff6e0" stroke="#0b0b10" stroke-width="1.1"/>
+<circle cx="675.0" cy="161.0" r="5" fill="#fff6e0" stroke="#0b0b10" stroke-width="1.1"/>
+<text x="675.0" y="222.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#0b0b10">FC 10</text>
+<text x="675.0" y="238.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">softmax</text>
+<line x1="570.0" y1="140.0" x2="598.6" y2="140.0" stroke="#0b0b10" stroke-width="1.2"/>
+<polygon points="606.0,140.0 597.6,144.2 597.6,135.8" fill="#0b0b10"/>
+<line x1="630.0" y1="140.0" x2="655.6" y2="140.0" stroke="#0b0b10" stroke-width="1.2"/>
+<polygon points="663.0,140.0 654.6,144.2 654.6,135.8" fill="#0b0b10"/>
+<text x="20.0" y="270.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#0b0b10">Tham số: conv1 456 · conv2 880 · FC128 100 480 · FC10 1 290 · pooling 0 → tổng 103 106</text>
+<text x="20.0" y="290.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#5b6270">Xanh dương: convolution (+ReLU) · xanh lá: pooling (giữ số kênh) · vàng: fully connected</text>
+</svg>

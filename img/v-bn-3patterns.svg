@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="300" viewBox="0 0 730 300" role="img" aria-label="Ba mẫu kết nối trong Bayesian network: chain Burglary → Alarm → JohnCalls, common cause JohnCalls ← Alarm → MaryCalls, v-structure Burglary → Alarm ← Earthquake.">
+<rect width="730" height="300" fill="#ffffff"/>
+
+<text x="125.0" y="24.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Chain: X → Y → Z</text>
+<text x="365.0" y="24.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Common cause: X ← Y → Z</text>
+<text x="610.0" y="24.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">V-structure: X → Y ← Z</text>
+<line x1="245.0" y1="40.0" x2="245.0" y2="290.0" stroke="#9aa1ad" stroke-width="1" stroke-dasharray="4 4"/>
+<line x1="487.0" y1="40.0" x2="487.0" y2="290.0" stroke="#9aa1ad" stroke-width="1" stroke-dasharray="4 4"/>
+<rect x="87.0" y="51.2" width="75.9" height="27.6" rx="14" fill="#ffffff" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="125.0" y="68.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">Burglary</text>
+<rect x="97.2" y="116.2" width="55.6" height="27.6" rx="14" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.5"/>
+<text x="125.0" y="133.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#0b0b10">Alarm</text>
+<rect x="82.8" y="181.2" width="84.5" height="27.6" rx="14" fill="#ffffff" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="125.0" y="198.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">JohnCalls</text>
+<line x1="125.0" y1="78.8" x2="125.0" y2="108.0" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="125.0,116.2 120.4,107.0 129.6,107.0" fill="#0b0b10"/>
+<line x1="125.0" y1="143.8" x2="125.0" y2="173.0" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="125.0,181.2 120.4,172.0 129.6,172.0" fill="#0b0b10"/>
+<text x="172.9" y="70.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6270" font-style="italic">X</text>
+<text x="162.8" y="135.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6270" font-style="italic">Y</text>
+<text x="177.2" y="200.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6270" font-style="italic">Z</text>
+<rect x="337.2" y="61.2" width="55.6" height="27.6" rx="14" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.5"/>
+<text x="365.0" y="78.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#0b0b10">Alarm</text>
+<rect x="257.8" y="171.2" width="84.5" height="27.6" rx="14" fill="#ffffff" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="300.0" y="188.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">JohnCalls</text>
+<rect x="389.8" y="171.2" width="84.5" height="27.6" rx="14" fill="#ffffff" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="432.0" y="188.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">MaryCalls</text>
+<line x1="356.9" y1="88.8" x2="312.3" y2="164.2" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="308.1,171.2 308.9,161.0 316.8,165.6" fill="#0b0b10"/>
+<line x1="373.4" y1="88.8" x2="419.3" y2="164.2" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="423.6,171.2 414.9,165.8 422.8,161.0" fill="#0b0b10"/>
+<text x="402.8" y="80.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6270" font-style="italic">Y</text>
+<text x="300.0" y="218.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6270" font-style="italic">X</text>
+<text x="432.0" y="218.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6270" font-style="italic">Z</text>
+<rect x="512.0" y="61.2" width="75.9" height="27.6" rx="14" fill="#ffffff" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="550.0" y="78.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">Burglary</text>
+<rect x="627.3" y="61.2" width="89.4" height="27.6" rx="14" fill="#ffffff" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="672.0" y="78.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">Earthquake</text>
+<rect x="582.2" y="171.2" width="55.6" height="27.6" rx="14" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.5"/>
+<text x="610.0" y="188.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#0b0b10">Alarm</text>
+<line x1="557.5" y1="88.8" x2="598.6" y2="164.0" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="602.5,171.2 594.0,165.4 602.1,160.9" fill="#0b0b10"/>
+<line x1="664.2" y1="88.8" x2="621.8" y2="164.1" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="617.8,171.2 618.3,161.0 626.3,165.5" fill="#0b0b10"/>
+<text x="550.0" y="52.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6270" font-style="italic">X</text>
+<text x="672.0" y="52.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6270" font-style="italic">Z</text>
+<text x="647.8" y="190.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#5b6270" font-style="italic">Y</text>
+<text x="125.0" y="250.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#c0392b">Không biết Y: X, Z phụ thuộc</text>
+<text x="125.0" y="270.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#00804a">Biết Y: X ⊥ Z | Y</text>
+<text x="365.0" y="250.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#c0392b">Không biết Y: X, Z phụ thuộc</text>
+<text x="365.0" y="270.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#00804a">Biết Y: X ⊥ Z | Y</text>
+<text x="610.0" y="250.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#00804a">Không biết Y: X ⊥ Z</text>
+<text x="610.0" y="270.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#c0392b">Biết Y (hoặc con của Y): phụ thuộc</text>
+<text x="610.0" y="288.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">(explaining away)</text>
+</svg>

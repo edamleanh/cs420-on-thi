@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290" role="img" aria-label="Cây quyết định Quiz 01: Updated bằng Yes thì Infected; Updated bằng No thì xét Size: Small Infected, Med Clean, Large Clean.">
+<rect width="600" height="290" fill="#ffffff"/>
+
+<rect x="230.6" y="15.4" width="138.8" height="45.1" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="300.0" y="34.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Updated?</text>
+<text x="300.0" y="51.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">IG = 0.459 (lớn nhất)</text>
+<rect x="99.9" y="122.4" width="80.2" height="45.1" rx="14" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="140.0" y="141.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Infected</text>
+<text x="140.0" y="158.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 2, 3</text>
+<rect x="336.1" y="122.4" width="167.8" height="45.1" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="420.0" y="141.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Size?</text>
+<text x="420.0" y="158.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 1, 4, 5, 6 · IG = 0.811</text>
+<rect x="249.9" y="227.4" width="80.2" height="45.1" rx="14" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="290.0" y="246.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Infected</text>
+<text x="290.0" y="263.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 1</text>
+<rect x="390.8" y="227.4" width="58.4" height="45.1" rx="14" fill="#e3f6ec" stroke="#00804a" stroke-width="1.5"/>
+<text x="420.0" y="246.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Clean</text>
+<text x="420.0" y="263.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 4</text>
+<rect x="508.6" y="227.4" width="62.7" height="45.1" rx="14" fill="#e3f6ec" stroke="#00804a" stroke-width="1.5"/>
+<text x="540.0" y="246.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Clean</text>
+<text x="540.0" y="263.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 5, 6</text>
+<line x1="300.0" y1="60.6" x2="147.5" y2="119.6" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="140.0,122.4 146.8,115.0 150.0,123.4" fill="#0b0b10"/>
+<rect x="205.9" y="83.2" width="28.1" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="220.0" y="95.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Yes</text>
+<line x1="300.0" y1="60.6" x2="412.9" y2="118.8" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="420.0,122.4 409.9,122.3 414.1,114.3" fill="#0b0b10"/>
+<rect x="349.3" y="83.2" width="21.3" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="360.0" y="95.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">No</text>
+<line x1="420.0" y1="167.6" x2="297.3" y2="224.1" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="290.0,227.4 296.3,219.6 300.1,227.8" fill="#0b0b10"/>
+<rect x="334.2" y="189.2" width="41.6" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="355.0" y="201.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Small</text>
+<line x1="420.0" y1="167.6" x2="420.0" y2="219.4" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="420.0,227.4 415.5,218.4 424.5,218.4" fill="#0b0b10"/>
+<rect x="405.9" y="189.2" width="28.1" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="420.0" y="201.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Med</text>
+<line x1="420.0" y1="167.6" x2="532.8" y2="223.9" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="540.0,227.4 529.9,227.5 534.0,219.4" fill="#0b0b10"/>
+<rect x="459.2" y="189.2" width="41.6" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="480.0" y="201.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Large</text>
+</svg>

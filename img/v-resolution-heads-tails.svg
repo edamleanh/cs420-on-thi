@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="360" viewBox="0 0 710 360" role="img" aria-label="Cây resolution của bài Heads/Tails: từ 5 clause ban đầu suy ra ¬Head, ¬YouLose, ¬Tail, Tail rồi clause rỗng.">
+<rect width="710" height="360" fill="#ffffff"/>
+
+<rect x="26.6" y="31.2" width="110.7" height="27.6" rx="6" fill="#ffffff" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="82.0" y="48.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">3. Head ∨ Tail</text>
+<rect x="163.4" y="31.2" width="123.2" height="27.6" rx="6" fill="#ffffff" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="225.0" y="48.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">1. ¬Head ∨ IWin</text>
+<rect x="311.6" y="23.8" width="80.7" height="42.4" rx="6" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="352.0" y="41.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">5. ¬IWin</text>
+<text x="352.0" y="57.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">phủ định KL</text>
+<rect x="410.3" y="31.2" width="145.3" height="27.6" rx="6" fill="#ffffff" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="483.0" y="48.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">4. ¬YouLose ∨ IWin</text>
+<rect x="558.2" y="31.2" width="143.5" height="27.6" rx="6" fill="#ffffff" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="630.0" y="48.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">2. ¬Tail ∨ YouLose</text>
+<rect x="250.7" y="113.8" width="74.6" height="42.4" rx="6" fill="#ffffff" stroke="#00804a" stroke-width="1.5"/>
+<text x="288.0" y="131.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">6. ¬Head</text>
+<text x="288.0" y="147.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">từ 1, 5</text>
+<rect x="369.6" y="113.8" width="96.7" height="42.4" rx="6" fill="#ffffff" stroke="#00804a" stroke-width="1.5"/>
+<text x="418.0" y="131.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">7. ¬YouLose</text>
+<text x="418.0" y="147.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">từ 4, 5</text>
+<rect x="153.0" y="203.8" width="63.9" height="42.4" rx="6" fill="#ffffff" stroke="#00804a" stroke-width="1.5"/>
+<text x="185.0" y="221.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">9. Tail</text>
+<text x="185.0" y="237.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">từ 3, 6</text>
+<rect x="487.7" y="203.8" width="74.6" height="42.4" rx="6" fill="#ffffff" stroke="#00804a" stroke-width="1.5"/>
+<text x="525.0" y="221.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#0b0b10">8. ¬Tail</text>
+<text x="525.0" y="237.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#5b6270">từ 2, 7</text>
+<rect x="325.2" y="281.1" width="59.5" height="47.8" rx="6" fill="#e3f6ec" stroke="#00804a" stroke-width="1.5"/>
+<text x="355.0" y="300.7" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#0b0b10">10. □</text>
+<text x="355.0" y="319.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6270">từ 8, 9</text>
+<line x1="225.0" y1="58.8" x2="288.0" y2="113.8" stroke="#0b0b10" stroke-width="1.4"/>
+<line x1="352.0" y1="66.2" x2="288.0" y2="113.8" stroke="#0b0b10" stroke-width="1.4"/>
+<line x1="483.0" y1="58.8" x2="418.0" y2="113.8" stroke="#0b0b10" stroke-width="1.4"/>
+<line x1="352.0" y1="66.2" x2="418.0" y2="113.8" stroke="#0b0b10" stroke-width="1.4"/>
+<line x1="82.0" y1="58.8" x2="185.0" y2="203.8" stroke="#0b0b10" stroke-width="1.4"/>
+<line x1="288.0" y1="156.2" x2="185.0" y2="203.8" stroke="#0b0b10" stroke-width="1.4"/>
+<line x1="630.0" y1="58.8" x2="525.0" y2="203.8" stroke="#0b0b10" stroke-width="1.4"/>
+<line x1="418.0" y1="156.2" x2="525.0" y2="203.8" stroke="#0b0b10" stroke-width="1.4"/>
+<line x1="525.0" y1="246.2" x2="355.0" y2="281.1" stroke="#0b0b10" stroke-width="1.4"/>
+<line x1="185.0" y1="246.2" x2="355.0" y2="281.1" stroke="#0b0b10" stroke-width="1.4"/>
+<rect x="20.0" y="342.0" width="18.0" height="12.0" rx="2" fill="#ffffff" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="44.0" y="352.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#0b0b10">clause của KB</text>
+<rect x="140.7" y="342.0" width="18.0" height="12.0" rx="2" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="164.7" y="352.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#0b0b10">phủ định kết luận</text>
+<rect x="280.2" y="342.0" width="18.0" height="12.0" rx="2" fill="#ffffff" stroke="#00804a" stroke-width="1.5"/>
+<text x="304.2" y="352.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#0b0b10">resolvent</text>
+</svg>
