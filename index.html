@@ -170,9 +170,10 @@ footer{color:var(--muted);font-size:14px;padding-bottom:40px;border-top:1px soli
     <h1>Ôn thi cuối kỳ</h1>
     <p class="lede">Chia theo 7 buổi, mỗi buổi gồm mục tiêu và phân bổ thời gian, lý thuyết, bài tập có lời giải và phần tự làm cuối buổi. Đáp án các file review đã được tính lại; chỗ đáp án gốc sai hoặc tài liệu mâu thuẫn được đánh dấu <span class="flag warn">Chú ý</span>. Bấm <b>Đánh dấu đã học</b> cạnh mỗi mục để theo dõi tiến độ (lưu trên máy này).</p>
     <ul class="chips">
-      <li><b>Rất cao</b> Logic · ID3 · MLP</li>
-      <li><b>Cao</b> CSP · Bayesian net</li>
-      <li><b>Trung bình</b> Search · CNN</li>
+      <li><b>Số 1</b> làm lại bài cô cho trên lớp</li>
+      <li><b>Rất cao</b> Logic · Bayesian net · ID3 · MLP</li>
+      <li><b>Cao</b> CSP (tư duy)</li>
+      <li><b>Trung bình</b> Search · CNN (lý thuyết)</li>
       <li><b>Thấp</b> GNN · RL</li>
     </ul>
   </div>
@@ -216,15 +217,15 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 <tr>
   <td>1</td>
   <td>Search (global, local, adversarial, heuristic)</td>
-  <td><strong>Chỉ lý thuyết</strong></td>
+  <td><strong>Chỉ lý thuyết</strong>, không có câu chạy tay</td>
   <td>Trung bình</td>
   <td>Buổi 1</td>
 </tr>
 <tr>
   <td>1</td>
   <td><strong>CSP</strong></td>
-  <td>Lý thuyết <strong>+ bài tập</strong></td>
-  <td><strong>Cao</strong></td>
+  <td>Lý thuyết + bài tập <strong>thiên về tư duy</strong> (mô hình hoá, lập luận), ít chạy tay</td>
+  <td><strong>Cao</strong> (coi như Rất cao nếu trên lớp đã có bài CSP)</td>
   <td>Buổi 2</td>
 </tr>
 <tr>
@@ -238,27 +239,27 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
   <td>3</td>
   <td><strong>Bayesian Network</strong></td>
   <td>Bài tập tính xác suất</td>
-  <td><strong>Cao</strong></td>
+  <td><strong>Rất cao</strong></td>
   <td>Buổi 5</td>
 </tr>
 <tr>
   <td>4</td>
   <td><strong>Decision Tree – ID3</strong></td>
-  <td>Bài tập dựng cây</td>
-  <td><strong>Rất cao</strong> (chắc chắn có, dễ ăn điểm)</td>
+  <td>Bài tập dựng cây; công thức cho ở trang cuối đề</td>
+  <td><strong>Rất cao</strong> (dễ ăn điểm)</td>
   <td>Buổi 5</td>
 </tr>
 <tr>
   <td>5</td>
   <td><strong>MLP</strong> (forward + backprop)</td>
-  <td>Bài tập tính số</td>
-  <td><strong>Rất cao</strong> (chắc chắn có)</td>
+  <td>Bài tập tính số; công thức cho ở trang cuối đề</td>
+  <td><strong>Rất cao</strong></td>
   <td>Buổi 6</td>
 </tr>
 <tr>
   <td>6</td>
   <td>CNN</td>
-  <td>Lý thuyết + tính kích thước/số tham số</td>
+  <td>Cô xếp vào nhóm lý thuyết; đề cương vẫn ghi tính kích thước, số tham số</td>
   <td>Trung bình</td>
   <td>Buổi 6</td>
 </tr>
@@ -278,7 +279,23 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 </tr>
 </tbody>
 </table></div>
-<p>Cô nói: <em>sau mỗi chủ đề (trừ CNN, GNN, RL) đều có một bài tập lấy từ đề thi</em> → đề thi sẽ gồm các <strong>bài tập kiểu như trong slide/quiz</strong> của các chủ đề 1(CSP)–5, cộng câu hỏi lý thuyết cho phần còn lại.</p>
+<p><strong>Cô đã xác nhận thêm (trả lời lớp, 12/2026):</strong></p>
+<ul>
+<li>Hình thức thi và đề thi đã nộp phòng Khảo thí nên <strong>không thay đổi</strong>; trong đề cũng có ghi chú các điểm dưới đây.</li>
+<li>Các giải thuật search <strong>không có câu hỏi chạy tay</strong> (revision notes đã ghi).</li>
+<li>CSP <strong>đòi hỏi tư duy hơn là chạy tay</strong>.</li>
+<li><strong>Công thức của ID3 và MLP có sẵn ở trang cuối đề.</strong></li>
+<li>Sau mỗi chủ đề (trừ phần mang tính lý thuyết như CNN, GNN, RL), cô đã cho lớp làm <strong>một bài tập lấy từ đề thi</strong>. Cô <strong>không phát đề full</strong>.</li>
+</ul>
+<p><strong>Vì vậy khi ôn:</strong></p>
+<ol>
+<li><strong>Ưu tiên số 1 là các bài cô cho làm trên lớp</strong> (CSP, Logic, BN, ID3, MLP). Làm lại từng bài, không nhìn lời giải, tới khi trình bày trọn vẹn được: đó là bài lấy từ đề thật.</li>
+<li><strong>Search:</strong> học để trả lời lý thuyết (tính chất, so sánh, chứng minh, giải thích). Bài tập 1.5–1.7 chỉ để hiểu, không cần luyện chạy tay.</li>
+<li><strong>CSP:</strong> tập trung mô hình hoá và lập luận: chọn biến, miền, ràng buộc; giải thích vì sao MRV, Degree, LCV chọn như vậy; FC bỏ sót mâu thuẫn nào mà AC-3/MAC bắt được; khi nào dùng được thuật toán cho cây. Xem mục <strong>2.5</strong>.</li>
+<li><strong>ID3, MLP:</strong> không cần học thuộc công thức. Cần đọc đúng ký hiệu của đề, áp dụng đúng dấu, tính nhanh bằng máy tính và trình bày đủ các bước.</li>
+<li><strong>CNN, GNN, RL:</strong> học để trả lời lý thuyết. Với CNN vẫn nên thuộc 2 công thức kích thước và số tham số (mục 6.7) vì đề cương có ghi, mà cô chỉ nói đề cho sẵn công thức của ID3 và MLP.</li>
+<li>Đề 7.3 là đề <strong>mình tự soạn</strong> theo đề cương, không phải đề của cô.</li>
+</ol>
 <h3 id="m0-2">0.2. Lịch 7 buổi (mỗi buổi 2–3 giờ)</h3>
 <div class="tbl"><table>
 <thead>
@@ -292,15 +309,15 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 <tbody>
 <tr>
   <td>1</td>
-  <td>Search lý thuyết, heuristic, local search, adversarial (minimax, α-β, expectimax, MCTS)</td>
+  <td>Search lý thuyết, heuristic, local search, adversarial (minimax, α-β, expectimax, MCTS). <strong>Không thi chạy tay</strong></td>
   <td>1.1 → 1.7</td>
-  <td>Viết lại được bảng 1.1; chứng minh &quot;consistent ⇒ admissible&quot;; tự làm lại 1.5, 1.6 và MCTS Quiz 01/02</td>
+  <td>Viết lại được bảng 1.1; chứng minh &quot;consistent ⇒ admissible&quot;; giải thích bằng lời α-β, expectimax, 4 bước MCTS + UCB1</td>
 </tr>
 <tr>
   <td>2</td>
-  <td>CSP</td>
-  <td>2.1 → 2.4</td>
-  <td>Tự làm lại Quiz 01→04, bài 2.3, 2.4 <strong>không nhìn lời giải</strong></td>
+  <td>CSP (thiên về tư duy)</td>
+  <td>2.1 → 2.5</td>
+  <td>Làm lại <strong>bài CSP cô cho trên lớp</strong> (nếu có), Quiz 01→04, bài 2.3, 2.4 <strong>không nhìn lời giải</strong>; trả lời được các câu 2.5 bằng lập luận</td>
 </tr>
 <tr>
   <td>3</td>
@@ -312,40 +329,42 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
   <td>4</td>
   <td>FOL: biểu diễn, CNF + Skolem, Unification/MGU, FC/BC/Resolution FOL</td>
   <td>4.1 → 4.5</td>
-  <td>Làm lại Câu 3, 4, 5 trong file 2021</td>
+  <td>Làm lại <strong>bài Logic cô cho trên lớp</strong>; làm lại Câu 3, 4, 5 trong file 2021</td>
 </tr>
 <tr>
   <td>5</td>
   <td>Bayesian Network + ID3</td>
-  <td>5.1 → 5.4</td>
-  <td>Tính lại P(C|E), P(E|C); dựng lại toàn bộ cây ID3 câu 1</td>
+  <td>5.1 → 5.5</td>
+  <td>Làm lại <strong>bài BN và bài ID3 cô cho trên lớp</strong>; tính lại P(C|E), P(E|C); dựng lại toàn bộ cây ID3 câu 1 và cây 5.5</td>
 </tr>
 <tr>
   <td>6</td>
   <td>MLP + CNN</td>
   <td>6.1 → 6.8</td>
-  <td>Tính lại Problem 06 bằng máy tính; làm bài 6.4 và bài CNN tự luyện</td>
+  <td>Làm lại <strong>bài MLP cô cho trên lớp</strong>; tính lại Problem 06 bằng máy tính; làm bài 6.4 và bài CNN tự luyện</td>
 </tr>
 <tr>
   <td>7</td>
-  <td>GNN + RL + đề tổng</td>
+  <td>GNN + RL + đề tự luyện</td>
   <td>7.1 → 7.4</td>
   <td>Làm đề 7.3 có tính giờ; tick hết checklist 7.4</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Nếu ít thời gian:</strong> gộp 7.1–7.2 (GNN, RL – chỉ lý thuyết) vào cuối buổi 6; ở buổi 1 chỉ học 1.1, 1.2, 1.4.</p>
+<p><strong>Nếu ít thời gian:</strong> gộp 7.1–7.2 (GNN, RL – chỉ lý thuyết) vào cuối buổi 6; ở buổi 1 chỉ học 1.1, 1.2, 1.4 và đọc lướt lời giải 1.5–1.7. <strong>Không bao giờ bỏ</strong> các bài cô cho trên lớp.</p>
 <p><strong>Cách học mỗi buổi:</strong> đọc khung <em>mục tiêu</em> đầu buổi → học lý thuyết → với mỗi bài tập, <strong>che lời giải và làm thử trước</strong>, rồi mới so → cuối buổi làm phần <em>Tự làm</em>. Chưa xong phần <em>Tự làm</em> thì chưa sang buổi sau.</p>
 <p><strong>Mẹo chung khi làm bài:</strong></p>
 <ul>
 <li>Bài số: làm tròn <strong>3–4 chữ số thập phân</strong>, giữ đủ số lẻ trong các bước trung gian rồi mới làm tròn.</li>
 <li>Bài logic: <strong>đánh số mọi câu</strong> và ghi rõ &quot;từ câu nào + câu nào, phép thế (unifier) gì&quot; – đề 2021 chấm đúng kiểu đó.</li>
 <li>ID3: luôn trình bày theo bảng <strong>H – AE – IG</strong> như đáp án mẫu.</li>
+<li>ID3, MLP: công thức có ở <strong>trang cuối đề</strong> → lật ra đối chiếu ký hiệu (δ, η, chiều của w, dấu khi cập nhật) <strong>trước khi</strong> bắt đầu tính, rồi làm đúng theo ký hiệu của đề.</li>
+<li>CSP: viết <strong>lý do</strong> cho mỗi lựa chọn (vì sao chọn biến này, giá trị này, vì sao xoá giá trị kia). Đề CSP thiên về tư duy nên phần lập luận quan trọng không kém đáp số.</li>
 </ul>
 <h2 id="buoi-1"><span class="num">Buổi 1</span>Search &amp; adversarial search</h2>
 <blockquote>
-<p><strong>Trong đề:</strong> chỉ hỏi lý thuyết: tính chất thuật toán, so sánh, chứng minh, giải thích. Bài tập ở buổi này để hiểu bản chất, không cần luyện tốc độ.</p>
-<p><strong>Phân bổ (~3 giờ):</strong> 1.1–1.2 (60') · 1.3 (20') · 1.4 (50') · 1.5–1.6 (40') · 1.7 nếu còn thời gian.</p>
+<p><strong>Trong đề:</strong> chỉ hỏi lý thuyết: tính chất thuật toán, so sánh, chứng minh, giải thích. Cô đã xác nhận <strong>không có câu hỏi chạy tay</strong> cho các giải thuật search (revision notes cũng ghi vậy). Bài tập 1.5–1.7 chỉ để hiểu bản chất (vì sao A* tối ưu, α-β cắt ở đâu, expectimax khác minimax chỗ nào), <strong>không cần luyện chạy tay hay luyện tốc độ</strong>.</p>
+<p><strong>Phân bổ (~2,5 giờ):</strong> 1.1–1.2 (60') · 1.3 (20') · 1.4 (50') · 1.5–1.6 đọc lời giải để hiểu (20') · 1.7 bỏ qua nếu thiếu thời gian.</p>
 <p><strong>Học xong phải:</strong> viết lại được bảng 1.1; chứng minh consistent ⇒ admissible và cho phản ví dụ; nói được điều kiện optimal của A* (tree vs graph); giải thích α-β, expectimax, 4 bước MCTS và UCB1.</p>
 </blockquote>
 <h3 id="m1-1">1.1. Bài toán tìm kiếm &amp; các chiến lược tìm kiếm (PHẢI THUỘC bảng tính chất)</h3>
@@ -1129,6 +1148,9 @@ def exp_value(state):
 <figure><img src="img/s-mcts-quiz2.png" width="936" height="702" alt="Quiz 02 MCTS trong slide (Lecture2-P2, slide 39)" loading="lazy"><figcaption>Quiz 02 MCTS trong slide (Lecture2-P2, slide 39)</figcaption></figure>
 <p><strong>Quiz 02 (slide 39):</strong> B đã chọn là lá, n_B = 2 ≠ 0 → <strong>expand</strong> thành 2 con B₁, B₂ (t = 0, n = 0) → current = B₁ (trái trước) → rollout ra 5 → backprop: <strong>B₁: t = 5, n = 1; B: t = 6, n = 3; cha: n = 11, t tăng thêm 5</strong>; A, C không đổi.</p>
 <h3 id="m1-5">1.5. Bài tập: Review Exercise 01 – Search for single agents</h3>
+<blockquote>
+<p><strong>Lưu ý theo lời cô:</strong> đề <strong>không có câu chạy tay</strong> search. Các bài 1.5–1.7 dùng để hiểu bản chất thuật toán (vì sao A* tối ưu khi h admissible/consistent, α-β cắt ở đâu và vì sao không đổi kết quả). Đọc lời giải, tự giải thích lại bằng lời là đủ; đừng tốn thời gian luyện trace.</p>
+</blockquote>
 <p><em>Nguồn: <code>2025-ReviewExercise01-…-Solution.docx</code> (đề + đáp án của GV, đã kiểm tra lại).</em></p>
 <p><strong>Q1. Missionaries &amp; Cannibals</strong> (state = các phần tử ở hai bờ, VD Side1{M,M,C,C}, Side2{M,C,B}).</p>
 <ul>
@@ -1335,9 +1357,9 @@ MIN₁ → MAXa [MIN(3,17), MIN(2,12)], MAXb [MIN(15), MIN(25,0)]; MIN₂ → MA
 </ol>
 <h2 id="buoi-2"><span class="num">Buổi 2</span>Constraint satisfaction (CSP)</h2>
 <blockquote>
-<p><strong>Trong đề:</strong> lý thuyết + <strong>có thể ra bài tập</strong>: formulation, constraint graph, AC-3, FC, MRV/Degree/LCV, backtracking.</p>
-<p><strong>Phân bổ (~3 giờ):</strong> 2.1 (60') · 2.2 (50') · 2.3–2.4 (60').</p>
-<p><strong>Học xong phải:</strong> chạy tay AC-3 và FC, ghi miền sau mỗi bước; phân biệt FC với AC/MAC; dùng MRV → Degree → LCV đúng thứ tự (Degree chỉ đếm biến <strong>chưa gán</strong>); biết tree-structured CSP giải trong O(nd²).</p>
+<p><strong>Trong đề:</strong> lý thuyết + bài tập, nhưng cô nhấn mạnh <strong>CSP đòi hỏi tư duy hơn là chạy tay</strong>: mô hình hoá bài toán thành CSP (biến, miền, ràng buộc, constraint graph), lập luận chọn biến và giá trị (MRV, Degree, LCV) rồi giải thích vì sao, so sánh FC với AC-3/MAC, nhận ra cấu trúc bài toán (cây, cutset, bài toán con độc lập, symmetry).</p>
+<p><strong>Phân bổ (~3 giờ):</strong> 2.1 (60') · 2.2 (40') · 2.3–2.4 (45') · 2.5 câu hỏi tư duy (35').</p>
+<p><strong>Học xong phải:</strong> tự mô hình hoá một bài mới thành CSP (chọn biến sao cho nhiều ràng buộc tự thoả, viết đủ ràng buộc, vẽ constraint graph); giải thích bằng lời vì sao MRV, Degree, LCV chọn như vậy (Degree chỉ đếm biến <strong>chưa gán</strong>); nói được FC bỏ sót mâu thuẫn nào mà AC-3/MAC bắt được, và vì sao AC-3 xong vẫn chưa chắc có nghiệm; biết tree-structured CSP giải trong O(nd²) và dùng cutset để đưa về cây. AC-3 và FC vẫn nên chạy tay được trên bài nhỏ, để kiểm tra lập luận của mình.</p>
 </blockquote>
 <h3 id="m2-1">2.1. Lý thuyết CSP (chi tiết theo slide Lecture3)</h3>
 <h4>a) Vì sao biểu diễn bài toán dạng CSP?</h4>
@@ -1826,11 +1848,36 @@ Bậc: KG 5, HG 4, BL 4, CT 3, AG 2, ST 2, CM 2. Thứ tự giá trị R → G �
 <li>Chọn H = hat rồi chạy AC: B mất jumper → <strong>B{shirt, blouse}</strong>; L mất leggings → <strong>L{skirt, trousers}</strong>; B chỉ còn shirt/blouse nên A mất scarf → <strong>A{tie, cravat}</strong>.</li>
 </ul>
 <figure><img src="img/mid-clothes-graph.png" width="172" height="121" alt="Đáp án file 2023: constraint graph L — H — B — A (A = phụ kiện)" loading="lazy"><figcaption>Đáp án file 2023: constraint graph L — H — B — A (A = phụ kiện)</figcaption></figure>
+<h3 id="m2-5">2.5. Câu hỏi tư duy CSP (đúng kiểu &quot;tư duy hơn chạy tay&quot;)</h3>
+<p>Cô nói phần CSP trong đề <strong>đòi hỏi tư duy hơn là chạy tay</strong>. Các câu dưới đây luyện đúng kiểu đó: mô hình hoá, giải thích vì sao chọn biến hay giá trị, nhận ra khi nào một kỹ thuật phát hiện (hoặc bỏ sót) mâu thuẫn. Cách làm: che đáp án, tự viết 2–4 câu lập luận rồi mới mở.</p>
+<p><strong>Bài A – Xếp lịch thi.</strong> Có 5 môn A, B, C, D, E và 3 ca thi 1, 2, 3. Hai môn có chung sinh viên thì không được thi cùng ca: A–B, A–C, B–C, C–D, D–E.</p>
+<p>(a) Mô hình hoá thành CSP và mô tả constraint graph.<details class="ans"><summary>Đáp án</summary>Biến X = {A, B, C, D, E}; miền mỗi biến {1, 2, 3}; ràng buộc nhị phân A ≠ B, A ≠ C, B ≠ C, C ≠ D, D ≠ E. Constraint graph: mỗi môn là một node, mỗi ràng buộc là một cạnh, ra tam giác A–B–C nối với đường C–D–E. Bài này chính là tô màu đồ thị bằng 3 màu.</details></p>
+<p>(b) Chưa gán biến nào. MRV có chọn được biến không? Phá hoà bằng gì, chọn biến nào?<details class="ans"><summary>Đáp án</summary>Mọi miền đều còn 3 giá trị nên MRV hoà hết. Phá hoà bằng <strong>Degree heuristic</strong>: bậc A = 2, B = 2, C = 3, D = 2, E = 1 → chọn <strong>C</strong>. C ràng buộc nhiều biến chưa gán nhất, gán trước sẽ cắt miền của nhiều biến nhất.</details></p>
+<p>(c) Gán C = 1 rồi chạy forward checking. Miền còn lại thế nào? Biến tiếp theo chọn ra sao?<details class="ans"><summary>Đáp án</summary>FC xoá 1 khỏi miền các láng giềng của C: A = {2, 3}, B = {2, 3}, D = {2, 3}; E vẫn {1, 2, 3} vì không kề C. MRV: A, B, D cùng còn 2 giá trị → hoà. Degree chỉ đếm láng giềng <strong>chưa gán</strong>: A còn B, B còn A, D còn E, đều bằng 1 → vẫn hoà, chọn tuỳ ý (VD theo thứ tự chữ cái → A).</details></p>
+<p>(d) Constraint graph có phải cây không? Nếu không, làm sao vẫn dùng được thuật toán O(nd²) cho cây?<details class="ans"><summary>Đáp án</summary>Không phải cây vì có chu trình A–B–C. Bỏ <strong>một</strong> biến bất kỳ trong A, B, C là hết chu trình, nên cycle cutset nhỏ nhất chỉ có 1 biến; chọn <strong>C</strong> thì phần còn lại tách thành hai mảnh A–B và D–E. Cutset conditioning: lần lượt thử từng giá trị của C, xoá giá trị đó khỏi miền các láng giềng, rồi giải phần còn lại bằng thuật toán tree-structured. Chi phí O(dᶜ·(n−c)·d²) với c = 1.</details></p>
+<p>(e) Bài có bao nhiêu nghiệm? Nếu chỉ quan tâm môn nào thi chung ca với môn nào (đổi tên ca không tính là nghiệm mới) thì còn bao nhiêu?<details class="ans"><summary>Đáp án</summary>A, B, C đôi một khác nhau nên dùng đủ 3 ca: 3! = 6 cách. D ≠ C: 2 cách; E ≠ D: 2 cách → 6·2·2 = <strong>24 nghiệm</strong>. Mỗi cách hoán đổi tên 3 ca (3! = 6 cách) biến một nghiệm thành một nghiệm khác tương đương (symmetry) → còn 24/6 = <strong>4</strong> nghiệm thực sự khác nhau. Symmetry-breaking: cố định A = 1, B = 2 thì C = 3, D ∈ {1, 2}, E ≠ D → đúng 4 nghiệm.</details></p>
+<p><strong>Bài B – AC-3 xong rồi, đã chắc có nghiệm chưa?</strong> Ba biến X, Y, Z, miền đều {1, 2}, ràng buộc X ≠ Y, Y ≠ Z, X ≠ Z.</p>
+<p>(a) Chạy AC-3 thì miền thay đổi gì? Bài có nghiệm không? Rút ra điều gì?<details class="ans"><summary>Đáp án</summary>AC-3 <strong>không xoá gì</strong>: với arc bất kỳ, VD (X, Y), giá trị X = 1 có Y = 2 hỗ trợ, X = 2 có Y = 1 hỗ trợ; mọi arc đều vậy. Nhưng bài <strong>vô nghiệm</strong>: 3 biến đôi một khác nhau mà chỉ có 2 giá trị. Kết luận: arc consistency chỉ là <strong>điều kiện cần</strong>. AC-3 báo &quot;không có miền rỗng&quot; chưa có nghĩa là có nghiệm, vẫn phải search (hoặc dùng mức consistency mạnh hơn, xét 3 biến cùng lúc như path consistency trong sách AIMA).</details></p>
+<p>(b) Viết lại thành một ràng buộc Alldiff(X, Y, Z). Có cách nào thấy vô nghiệm ngay mà không search?<details class="ans"><summary>Đáp án</summary>Có. Với Alldiff, nếu có m biến mà <strong>hợp các miền</strong> của chúng có ít hơn m giá trị thì chắc chắn vô nghiệm. Ở đây m = 3 nhưng hợp miền {1, 2} chỉ có 2 giá trị → fail ngay. Đây là lợi ích của việc giữ ràng buộc toàn cục (global constraint) thay vì tách thành các ràng buộc ≠ nhị phân.</details></p>
+<p><strong>Bài C – Đúng hay sai? Giải thích bằng một, hai câu.</strong></p>
+<ol>
+<li>&quot;MRV và LCV đều ưu tiên cái khó nhất trước.&quot;<details class="ans"><summary>Đáp án</summary><strong>Sai.</strong> MRV chọn <strong>biến</strong> khó nhất (ít giá trị nhất, fail-first); LCV chọn <strong>giá trị</strong> dễ nhất (loại ít lựa chọn của láng giềng nhất, fail-last). Biến nào cũng phải gán nên gặp cái khó sớm để cắt tỉa sớm; còn giá trị chỉ cần một cái đúng nên thử cái dễ thành công trước.</details></li>
+<li>&quot;Khi cần tìm <strong>tất cả</strong> nghiệm, hoặc khi bài vô nghiệm, LCV không giúp giảm số node phải duyệt.&quot;<details class="ans"><summary>Đáp án</summary><strong>Đúng.</strong> Khi đó mọi giá trị của mỗi biến đều phải thử hết, nên thứ tự thử giá trị không làm thay đổi tổng số node. Thứ tự <strong>biến</strong> (MRV, Degree) thì vẫn có ích.</details></li>
+<li>&quot;Forward checking phát hiện được mọi mâu thuẫn mà AC-3 phát hiện được.&quot;<details class="ans"><summary>Đáp án</summary><strong>Sai.</strong> FC chỉ sửa miền các láng giềng chưa gán của biến <strong>vừa gán</strong>, không xét ràng buộc giữa hai biến <strong>cùng chưa gán</strong>. VD bản đồ Úc sau WA = red, Q = green: NT = {blue}, SA = {blue} mà NT kề SA. FC không thấy mâu thuẫn này, AC-3/MAC thấy ngay (xem ví dụ FC ở mục 2.1).</details></li>
+<li>&quot;Degree heuristic đếm tất cả láng giềng của biến trên constraint graph.&quot;<details class="ans"><summary>Đáp án</summary><strong>Sai.</strong> Chỉ đếm số ràng buộc với các biến <strong>chưa gán</strong>. Ràng buộc với biến đã gán không còn làm tăng branching factor về sau.</details></li>
+<li>&quot;Constraint graph là cây thì sau khi làm directed arc consistency, gán từ gốc xuống không bao giờ phải quay lui.&quot;<details class="ans"><summary>Đáp án</summary><strong>Đúng.</strong> Bước đi ngược từ lá về gốc bảo đảm mỗi giá trị còn lại của cha đều có ít nhất một giá trị tương thích ở con, nên khi gán từ gốc xuống luôn chọn được giá trị cho con. Tổng O(nd²), so với O(dⁿ) cho CSP tổng quát.</details></li>
+<li>&quot;Tách CSP thành các bài con độc lập luôn đưa độ phức tạp về tuyến tính theo n.&quot;<details class="ans"><summary>Đáp án</summary><strong>Sai (không phải luôn).</strong> Chỉ tuyến tính khi mỗi bài con có tối đa c biến với c cố định: O(dᶜ·n/c). Nếu một bài con vẫn chứa gần hết các biến thì vẫn là hàm mũ.</details></li>
+<li>&quot;Min-conflicts (local search) chắc chắn tìm ra nghiệm nếu bài có nghiệm.&quot;<details class="ans"><summary>Đáp án</summary><strong>Sai.</strong> Min-conflicts không complete: có thể kẹt ở plateau hoặc cực tiểu địa phương (vì vậy mới có plateau search, tabu search, constraint weighting và giới hạn max_steps). Dù vậy trên thực tế nó rất nhanh, VD 1 triệu hậu khoảng 50 bước.</details></li>
+</ol>
+<p><strong>Bài D – Chọn biến thế nào cho khéo? (4-queens)</strong> Cách 1: mỗi ô bàn cờ là một biến, miền {0, 1} (có hậu hay không). Cách 2: biến Q₁, …, Q₄, với Qᵢ là hàng của hậu ở cột i, miền {1, 2, 3, 4}. So sánh kích thước không gian và các ràng buộc phải viết.<details class="ans"><summary>Đáp án</summary>Cách 1: 16 biến → 2¹⁶ = 65 536 phép gán đầy đủ; phải viết thêm ràng buộc &quot;đúng 4 hậu&quot;, không cùng hàng, cột, chéo. Cách 2: 4 biến → 4⁴ = 256 phép gán; &quot;mỗi cột một hậu&quot; <strong>tự thoả</strong> nhờ cách đặt biến; chỉ cần với mọi i &lt; j: Qᵢ ≠ Qⱼ (khác hàng) và |Qᵢ − Qⱼ| ≠ j − i (khác đường chéo). Bài học: chọn biến sao cho nhiều ràng buộc tự thoả thì không gian nhỏ đi rất nhiều.</details></p>
+<p><strong>Bài E – Vì sao backtracking chỉ gán một biến mỗi tầng?</strong> CSP có n biến, miền d. Nếu ở mỗi tầng được chọn bất kỳ biến chưa gán nào với bất kỳ giá trị nào, cây search có bao nhiêu lá? Backtracking giảm còn bao nhiêu, nhờ tính chất gì?<details class="ans"><summary>Đáp án</summary>Tầng 1 có n·d nhánh, tầng 2 có (n−1)·d, … → <strong>n!·dⁿ lá</strong>, dù chỉ có dⁿ phép gán đầy đủ khác nhau. Nhờ <strong>commutativity</strong> (thứ tự gán không ảnh hưởng kết quả), mỗi tầng chỉ cần xét <strong>một</strong> biến → còn <strong>dⁿ</strong> lá.</details></p>
 <h3 class="todo" id="tu-lam-2">Tự làm cuối buổi 2</h3>
 <ol>
 <li>Che lời giải, làm lại Quiz 01→04 (mục 2.2).</li>
 <li>Làm lại 2.3 (Q1 thực đơn, Q2 bản đồ miền Tây) và 2.4 – Q6 đủ 5 ý (a)–(e).</li>
 <li>Tự trace Quiz 03 (bản đồ 8 vùng) bằng backtracking + FC + MRV/Degree.</li>
+<li>Làm hết mục 2.5: với mỗi câu, viết lập luận 2–4 câu <strong>trước khi</strong> mở đáp án.</li>
+<li>Nếu trên lớp cô đã cho bài CSP: làm lại bài đó không nhìn lời giải, viết rõ lý do cho mỗi bước.</li>
 </ol>
 <h2 id="buoi-3"><span class="num">Buổi 3</span>Logic mệnh đề</h2>
 <blockquote>
@@ -3358,7 +3405,7 @@ N. □                                   M, K    {y/G(Jack)}
 </ol>
 <h2 id="buoi-5"><span class="num">Buổi 5</span>Bayesian network &amp; ID3</h2>
 <blockquote>
-<p><strong>Trong đề:</strong> BN – tính xác suất từ CPT; ID3 – dựng cây với nhiều lớp, thuộc tính rời rạc (categorical).</p>
+<p><strong>Trong đề:</strong> BN – tính xác suất từ CPT; ID3 – dựng cây với nhiều lớp, thuộc tính rời rạc (categorical). Mỗi chủ đề có một bài lấy từ đề thi mà cô đã cho làm trên lớp → <strong>làm lại hai bài đó trước tiên</strong>. <strong>Công thức ID3 có sẵn ở trang cuối đề</strong>, nên không cần học thuộc, nhưng phải tính nhanh, đúng và trình bày đủ bảng.</p>
 <p><strong>Phân bổ (~4 giờ):</strong> 5.1 BN lý thuyết + 3 quiz (75') · 5.2 Câu 8 (25') · 5.3 ID3 lý thuyết + Weather + Quiz virus (60') · 5.4 Câu 1 (40') · 5.5 ID3 nhiều lớp + 2 trường hợp đặc biệt (30').</p>
 <p><strong>Học xong phải:</strong> viết joint = tích CPT; tính bằng enumeration và Bayes; nhận ra 3 mẫu độc lập (chain, fork, v-structure); trình bày ID3 theo bảng H – AE – IG; xử lý 2 trường hợp đặc biệt (PLURALITY-VALUE của cha / của mẫu còn lại).</p>
 </blockquote>
@@ -3866,6 +3913,7 @@ P(F, T, A, S, L, R) = P(F)·P(T | F)·P(A | F, T)·P(S | F, T, A)·P(L | F, T, A
 <p><strong>(d) Các quan hệ độc lập trong mạng này:</strong> S ⊥ J | E (common cause); C ⊥ E | {S, J} (E chỉ ảnh hưởng C qua S và J); S và J <strong>không</strong> độc lập khi biết C (v-structure tại C, explaining away).</p>
 <p><span class="flag tip">Mẹo</span> Trình bày bài BN trong đề: (1) viết joint thành tích CPT; (2) viết biểu thức cần tính thành tổng trên biến ẩn; (3) lập bảng từng số hạng như trên; (4) chuẩn hoá hoặc chia cho P(evidence).</p>
 <h3 id="m5-3">5.3. Decision tree ID3: lý thuyết, ví dụ Restaurant và Weather, Quiz 01</h3>
+<p><span class="flag tip">Mẹo</span> <strong>Công thức ID3 (entropy, average entropy, information gain) có sẵn ở trang cuối đề</strong> (cô xác nhận). Không cần học thuộc, nhưng phải hiểu ý nghĩa để tự kiểm tra kết quả: H = 0 khi node thuần một lớp; H lớn nhất bằng log₂k khi k lớp chia đều; IG luôn ≥ 0. Luyện bấm máy tính cho nhanh.</p>
 <h4>a) Học có giám sát (supervised learning)</h4>
 <ul>
 <li><strong>Training set</strong> gồm N ví dụ có nhãn (x₁, y₁), …, (x_N, y_N), mỗi yⱼ sinh ra từ một hàm <strong>chưa biết</strong> y = f(x). yⱼ gọi là <strong>ground truth</strong> (đáp án thật mà mô hình phải đoán). Huấn luyện là tìm <strong>hypothesis h ≈ f</strong>.</li>
@@ -4802,7 +4850,7 @@ H = −(6/16)log₂(6/16) − 2·(5/16)log₂(5/16) = 0.5306 + 2·0.5244 = <stro
 </ol>
 <h2 id="buoi-6"><span class="num">Buổi 6</span>MLP &amp; CNN</h2>
 <blockquote>
-<p><strong>Trong đề:</strong> MLP – tính forward + backprop một vòng (đề cho sẵn công thức sigmoid, SSE); CNN – lý thuyết + kích thước output, số tham số.</p>
+<p><strong>Trong đề:</strong> MLP – tính forward + backprop một vòng; <strong>công thức có sẵn ở trang cuối đề</strong> (các công thức liên quan sigmoid và SSE) → đọc đúng ký hiệu của đề, áp dụng đúng dấu; làm lại <strong>bài MLP cô cho trên lớp</strong> trước tiên. CNN – cô xếp vào nhóm <strong>lý thuyết</strong> (không có bài trên lớp lấy từ đề), nhưng đề cương vẫn ghi phải tính kích thước feature map và số tham số → thuộc 2 công thức ở 6.7.</p>
 <p><strong>Phân bổ (~4 giờ):</strong> 6.1 perceptron, MLP, GD (40') · 6.2 dẫn backprop + Quiz 01–03 (40') · 6.3–6.5 Problem 06, bài có bias, mạng ngưỡng (70') · 6.6–6.8 CNN (70').</p>
 <p><strong>Học xong phải:</strong> tính δ output, δ hidden (dùng w cũ), cập nhật w và b đúng dấu theo công thức đề; dùng O = ⌊(W−K+2P)/S⌋+1 và params = (K·K·C_in+1)·C_out.</p>
 </blockquote>
@@ -5175,6 +5223,7 @@ H = −(6/16)log₂(6/16) − 2·(5/16)log₂(5/16) = 0.5306 + 2·0.5244 = <stro
 </li>
 </ol>
 <h3 id="m6-2">6.2. Back-propagation: ký hiệu, dẫn công thức, Quiz 01–03 slide</h3>
+<p><span class="flag tip">Mẹo</span> <strong>Công thức MLP có sẵn ở trang cuối đề</strong> (cô xác nhận). Việc cần làm trong phòng thi: lật trang cuối, xem đề dùng ký hiệu nào (δ định nghĩa với dấu gì, cập nhật w ← w − η·∂E/∂w hay w ← w + η·δ·a) rồi làm <strong>đúng theo quy ước đó</strong>. Phần dẫn công thức dưới đây giúp hiểu vì sao công thức như vậy, để không lắp nhầm chỉ số.</p>
 <h4>a) Ký hiệu (slide 26–27, MLP một tầng ẩn)</h4>
 <ul>
 <li>aᵢ: output của node i ở tầng input.</li>
@@ -5717,7 +5766,7 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 <li><em>Ví dụ mạng ở 6.8</em> (conv 5 S1 → pool 2 S2 → conv 3 S1 → pool 2 S2): R₁ = 1 + 4 = 5; R₂ = 5 + 1·1 = 6; R₃ = 6 + 2·(1·1·2) = 10; R₄ = 10 + 1·(1·1·2·1) = <strong>12</strong>.</li>
 </ul>
 <figure><img src="img/s-cnn-receptive.png" width="936" height="702" alt="Slide 22 (Lecture5-P4): receptive field của hai tầng conv 3×3 stride 1 là 5×5" loading="lazy"><figcaption>Slide 22 (Lecture5-P4): receptive field của hai tầng conv 3×3 stride 1 là 5×5</figcaption></figure>
-<h4>d) Tóm tắt công thức (mang vào phòng thi)</h4>
+<h4>d) Tóm tắt công thức CNN (phải tự nhớ: cô chỉ nói đề cho công thức ID3 và MLP)</h4>
 <ul>
 <li>Conv: <strong>O = ⌊(I − F + 2P)/S⌋ + 1</strong>; output O×O×K; tham số <strong>(F·F·C + 1)·K</strong>.</li>
 <li>&quot;Same&quot; với S = 1: <strong>P = (F − 1)/2</strong>.</li>
@@ -6853,6 +6902,9 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
 <li>Với N = (5, 2), Q̂ = (0.6, 0.5), t = 7: UCB1 chọn máy nào?<details class="ans"><summary>Đáp án</summary>2 ln 7 = 3.892. Máy 1: 0.6 + √(3.892/5) = 0.6 + 0.882 = 1.482. Máy 2: 0.5 + √(3.892/2) = 0.5 + 1.395 = 1.895. Chọn máy 2.</details></li>
 </ol>
 <h3 id="m7-3">7.3. Đề tự luyện (tính giờ ~90 phút, không xem lời giải ở các buổi trước)</h3>
+<blockquote>
+<p>Cô <strong>không phát đề full</strong>: bài thật đã được cho làm rải rác trên lớp sau mỗi chủ đề. Đề dưới đây do mình <strong>tự soạn</strong> theo đề cương, cùng kiểu câu hỏi, để luyện phân bổ thời gian. Trước khi làm đề này, hãy làm lại hết các bài cô cho trên lớp.</p>
+</blockquote>
 <ol>
 <li>(Lý thuyết) So sánh BFS, UCS, IDS về completeness, optimality, time, space. Khi nào IDS tốt hơn BFS?<br />
 <em>(Gợi ý: xem bảng mục 1.1.)</em></li>
@@ -6878,7 +6930,7 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Bảng tính chất 8 thuật toán search + điều kiện optimal của A* (tree vs graph)</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Định nghĩa admissible/consistent + chứng minh + phản ví dụ</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>α-β: điều kiện cắt, độ phức tạp; Expectimax vs Minimax; 4 bước MCTS + UCB1</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>CSP: AC-3 (chạy tay), FC vs AC/MAC, MRV/Degree/LCV, tree-structured O(nd²)</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>CSP: mô hình hoá (biến, miền, ràng buộc, constraint graph); giải thích MRV/Degree/LCV; FC bỏ sót gì so với AC-3/MAC; AC-3 xong chưa chắc có nghiệm; tree-structured O(nd²), cutset</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>CNF (PL 4 bước, FOL 6 bước + Skolem function vs constant)</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Resolution có đánh số + unifier; FC/BC có ghi luật + unifier; DPLL (pure, unit, branch)</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>MGU + occurs check</li>
@@ -6892,6 +6944,8 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>RL: agent, environment, state vs observation, action space, policy (deterministic/stochastic, categorical/Gaussian), trajectory</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>RL: reward vs return (finite undiscounted, infinite discounted γ), J(π), π* = arg max J; reward vs value; V^π, V*, Q^π, Q*; Bellman; model-free vs model-based</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Bandit: ⟨𝒜, ℛ⟩, θ*, regret; 3 nhóm chiến lược; ε-greedy (Q̂ = trung bình reward); UCB, Hoeffding → UCB1 √(2 ln t / N); Bayesian UCB (μ + cσ)</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Làm lại <strong>các bài cô cho trên lớp</strong> (CSP, Logic, BN, ID3, MLP) không nhìn lời giải</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Trong phòng thi: lật <strong>trang cuối đề</strong> xem công thức ID3, MLP và ký hiệu trước khi tính</li>
 </ul>
 
   </main>
