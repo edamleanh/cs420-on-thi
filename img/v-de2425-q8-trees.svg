@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="330" viewBox="0 0 860 330" role="img" aria-label="Q8: hai cây ID3 đều đúng. Gốc Contains Meat: Yes thì No. Nhánh No: cách 1 xét Spicy (Yes thì Yes; No thì xét Healthy: Yes thì No, No thì Yes); cách 2 xét Healthy (No thì Yes; Yes thì xét Spicy: Yes thì Yes, No thì No).">
+<rect width="860" height="330" fill="#ffffff"/>
+
+<rect x="128.1" y="17.4" width="123.9" height="45.1" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="190.0" y="36.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Contains Meat?</text>
+<text x="190.0" y="53.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">IG = 0.420</text>
+<rect x="38.6" y="102.4" width="62.7" height="45.1" rx="14" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="70.0" y="121.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">No</text>
+<text x="70.0" y="138.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 1, 2</text>
+<rect x="214.8" y="102.4" width="110.5" height="45.1" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="270.0" y="121.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Spicy?</text>
+<text x="270.0" y="138.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">IG = 0.252 (hoà)</text>
+<rect x="155.6" y="187.4" width="48.8" height="45.1" rx="14" fill="#e3f6ec" stroke="#00804a" stroke-width="1.5"/>
+<text x="180.0" y="206.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Yes</text>
+<text x="180.0" y="223.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 5</text>
+<rect x="289.2" y="195.6" width="81.6" height="28.9" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="330.0" y="214.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Healthy?</text>
+<rect x="250.6" y="272.4" width="48.8" height="45.1" rx="14" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="275.0" y="291.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">No</text>
+<text x="275.0" y="308.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 4</text>
+<rect x="365.6" y="272.4" width="48.8" height="45.1" rx="14" fill="#e3f6ec" stroke="#00804a" stroke-width="1.5"/>
+<text x="390.0" y="291.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Yes</text>
+<text x="390.0" y="308.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 3</text>
+<line x1="190.0" y1="62.6" x2="77.6" y2="99.9" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="70.0,102.4 77.1,95.3 80.0,103.9" fill="#0b0b10"/>
+<rect x="116.0" y="74.2" width="28.1" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="130.0" y="86.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Yes</text>
+<line x1="190.0" y1="62.6" x2="262.8" y2="98.9" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="270.0,102.4 259.9,102.5 264.0,94.4" fill="#0b0b10"/>
+<rect x="219.3" y="74.2" width="21.3" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="230.0" y="86.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">No</text>
+<line x1="270.0" y1="147.6" x2="187.3" y2="184.2" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="180.0,187.4 186.4,179.7 190.1,187.9" fill="#0b0b10"/>
+<rect x="210.9" y="159.2" width="28.1" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="225.0" y="171.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Yes</text>
+<line x1="270.0" y1="147.6" x2="323.8" y2="190.6" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="330.0,195.6 320.2,193.4 325.8,186.4" fill="#0b0b10"/>
+<rect x="289.3" y="163.2" width="21.3" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="300.0" y="175.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">No</text>
+<line x1="330.0" y1="224.5" x2="281.0" y2="267.2" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="275.0,272.4 278.8,263.1 284.7,269.9" fill="#0b0b10"/>
+<rect x="288.4" y="240.1" width="28.1" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="302.5" y="252.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Yes</text>
+<line x1="330.0" y1="224.5" x2="383.8" y2="267.5" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="390.0,272.4 380.2,270.3 385.8,263.3" fill="#0b0b10"/>
+<rect x="349.3" y="240.1" width="21.3" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="360.0" y="252.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">No</text>
+<line x1="425.0" y1="20.0" x2="425.0" y2="320.0" stroke="#d5d8de" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="558.1" y="17.4" width="123.9" height="45.1" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="620.0" y="36.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Contains Meat?</text>
+<text x="620.0" y="53.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">IG = 0.420</text>
+<rect x="468.6" y="102.4" width="62.7" height="45.1" rx="14" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="500.0" y="121.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">No</text>
+<text x="500.0" y="138.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 1, 2</text>
+<rect x="644.8" y="102.4" width="110.5" height="45.1" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="700.0" y="121.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Healthy?</text>
+<text x="700.0" y="138.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">IG = 0.252 (hoà)</text>
+<rect x="585.6" y="187.4" width="48.8" height="45.1" rx="14" fill="#e3f6ec" stroke="#00804a" stroke-width="1.5"/>
+<text x="610.0" y="206.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Yes</text>
+<text x="610.0" y="223.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 3</text>
+<rect x="726.5" y="195.6" width="67.0" height="28.9" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="760.0" y="214.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Spicy?</text>
+<rect x="680.6" y="272.4" width="48.8" height="45.1" rx="14" fill="#e3f6ec" stroke="#00804a" stroke-width="1.5"/>
+<text x="705.0" y="291.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Yes</text>
+<text x="705.0" y="308.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 5</text>
+<rect x="795.6" y="272.4" width="48.8" height="45.1" rx="14" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="820.0" y="291.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">No</text>
+<text x="820.0" y="308.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 4</text>
+<line x1="620.0" y1="62.6" x2="507.6" y2="99.9" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="500.0,102.4 507.1,95.3 510.0,103.9" fill="#0b0b10"/>
+<rect x="546.0" y="74.2" width="28.1" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="560.0" y="86.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Yes</text>
+<line x1="620.0" y1="62.6" x2="692.8" y2="98.9" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="700.0,102.4 689.9,102.5 694.0,94.4" fill="#0b0b10"/>
+<rect x="649.3" y="74.2" width="21.3" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="660.0" y="86.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">No</text>
+<line x1="700.0" y1="147.6" x2="617.3" y2="184.2" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="610.0,187.4 616.4,179.7 620.1,187.9" fill="#0b0b10"/>
+<rect x="644.3" y="159.2" width="21.3" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="655.0" y="171.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">No</text>
+<line x1="700.0" y1="147.6" x2="753.8" y2="190.6" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="760.0,195.6 750.2,193.4 755.8,186.4" fill="#0b0b10"/>
+<rect x="716.0" y="163.2" width="28.1" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="730.0" y="175.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Yes</text>
+<line x1="760.0" y1="224.5" x2="711.0" y2="267.2" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="705.0,272.4 708.8,263.1 714.7,269.9" fill="#0b0b10"/>
+<rect x="718.5" y="240.1" width="28.1" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="732.5" y="252.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Yes</text>
+<line x1="760.0" y1="224.5" x2="813.8" y2="267.5" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="820.0,272.4 810.2,270.3 815.8,263.3" fill="#0b0b10"/>
+<rect x="779.3" y="240.1" width="21.3" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="790.0" y="252.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">No</text>
+<text x="20.0" y="20.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#5b6270">Cách 1</text>
+<text x="445.0" y="20.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#5b6270">Cách 2</text>
+</svg>

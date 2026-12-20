@@ -179,7 +179,7 @@ footer{color:var(--muted);font-size:14px;padding-bottom:40px;border-top:1px soli
   </div>
 </header>
 <nav class="scroll" aria-label="Các buổi"><div class="wrap bar">
-  <div class="pills"><a href="#ke-hoach">Kế hoạch</a><a href="#buoi-1">Buổi 1 · Search</a><a href="#buoi-2">Buổi 2 · CSP</a><a href="#buoi-3">Buổi 3 · Logic mệnh đề</a><a href="#buoi-4">Buổi 4 · FOL</a><a href="#buoi-5">Buổi 5 · BN + ID3</a><a href="#buoi-6">Buổi 6 · MLP + CNN</a><a href="#buoi-7">Buổi 7 · GNN, RL, đề tổng</a></div>
+  <div class="pills"><a href="#ke-hoach">Kế hoạch</a><a href="#buoi-1">Buổi 1 · Search</a><a href="#buoi-2">Buổi 2 · CSP</a><a href="#buoi-3">Buổi 3 · Logic mệnh đề</a><a href="#buoi-4">Buổi 4 · FOL</a><a href="#buoi-5">Buổi 5 · BN + ID3</a><a href="#buoi-6">Buổi 6 · MLP + CNN</a><a href="#buoi-7">Buổi 7 · GNN, RL, đề tổng</a><a href="#de-2024">Đề 2024–25</a></div>
   <div class="tools">
     <button class="btn" id="btn-toc" type="button" aria-controls="toc" aria-expanded="false">Mục lục</button>
     <button class="btn primary" id="btn-resume" type="button" hidden>Đọc tiếp</button>
@@ -295,6 +295,7 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 <li><strong>ID3, MLP:</strong> không cần học thuộc công thức. Cần đọc đúng ký hiệu của đề, áp dụng đúng dấu, tính nhanh bằng máy tính và trình bày đủ các bước.</li>
 <li><strong>CNN, GNN, RL:</strong> học để trả lời lý thuyết. Với CNN vẫn nên thuộc 2 công thức kích thước và số tham số (mục 6.7) vì đề cương có ghi, mà cô chỉ nói đề cho sẵn công thức của ID3 và MLP.</li>
 <li>Đề 7.3 là đề <strong>mình tự soạn</strong> theo đề cương, không phải đề của cô.</li>
+<li><strong>Phần 8</strong> là đề cuối kỳ <strong>thật</strong> năm 2024–25 (lớp 22TT) kèm đáp án của cô, có giải thích từng câu và đánh dấu chỗ đáp án gốc sai. Dùng nó để biết dạng câu, thang điểm và cách chấm; năm nay vẫn khác ở chỗ có CSP và không có câu chạy tay search.</li>
 </ol>
 <h3 id="m0-2">0.2. Lịch 7 buổi (mỗi buổi 2–3 giờ)</h3>
 <div class="tbl"><table>
@@ -345,9 +346,9 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 </tr>
 <tr>
   <td>7</td>
-  <td>GNN + RL + đề tự luyện</td>
-  <td>7.1 → 7.4</td>
-  <td>Làm đề 7.3 có tính giờ; tick hết checklist 7.4</td>
+  <td>GNN + RL + đề tự luyện + <strong>đề thật 2024–25</strong></td>
+  <td>7.1 → 7.4, phần 8</td>
+  <td>Làm <strong>đề 2024–25 (8.1) trong 100 phút</strong> rồi mới đọc lời giải 8.2–8.11; làm đề 7.3 có tính giờ; tick hết checklist 7.4</td>
 </tr>
 </tbody>
 </table></div>
@@ -7437,6 +7438,876 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Làm lại <strong>các bài cô cho trên lớp</strong> (CSP, Logic, BN, ID3, MLP) không nhìn lời giải</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Trong phòng thi: lật <strong>trang cuối đề</strong> xem công thức ID3, MLP và ký hiệu trước khi tính</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>HW01–HW03 (20TT): làm lại 1.8 a–d, 2.6, 3.6, 4.6, 5.6 không nhìn đáp án; xem lại các chỗ đáp án gốc sai (nhãn Chú ý)</li>
+</ul>
+<h2 id="de-2024"><span class="num">Đề năm trước</span>Đề cuối kỳ 2024–25 (22TT) giải theo đáp án</h2>
+<h3 id="m8-1">8.1. Đề thi (làm trước 100 phút, chưa xem lời giải)</h3>
+<blockquote>
+<p><strong>Nguồn:</strong> <em>đề-Final-2024-25-22TT-1.pdf</em>: đề cuối kỳ CS420 học kỳ I 2024–2025 của lớp 22TT, bản &quot;FINAL SOLUTION&quot; có đáp án của cô viết ngay dưới mỗi câu. Hình trong phần này được <strong>vẽ lại</strong> vì bản PDF có watermark đè lên hình.</p>
+<p>Đây là đề <strong>năm trước</strong>, không phải đề năm nay. Cô đã nói không phát đề full; đề này chỉ giúp biết dạng câu, thang điểm và cách cô chấm.</p>
+</blockquote>
+<p><strong>Hình thức năm ngoái:</strong> 100 phút, làm thẳng vào đề, được mang <strong>một tờ A4</strong> tài liệu. Tổng 10 điểm cộng 1 điểm bonus.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Câu</th>
+  <th>Chủ đề</th>
+  <th>Điểm</th>
+  <th>Năm nay</th>
+  <th>Ôn ở</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Q1</td>
+  <td>A* graph search: thứ tự mở rộng, đường đi; admissible; consistent</td>
+  <td>1</td>
+  <td>Phần a là chạy tay search nên <strong>khó ra lại</strong>; phần b, c là lý thuyết, vẫn có thể gặp</td>
+  <td>1.2</td>
+</tr>
+<tr>
+  <td>Q2</td>
+  <td>Kết hợp hai heuristic admissible</td>
+  <td>1</td>
+  <td>Lý thuyết, <strong>có thể ra</strong></td>
+  <td>1.2</td>
+</tr>
+<tr>
+  <td>Q3</td>
+  <td>Backward chaining (logic mệnh đề)</td>
+  <td>1</td>
+  <td>Có</td>
+  <td>3.4</td>
+</tr>
+<tr>
+  <td>Q4</td>
+  <td>Bayesian network: dựng mạng + CPT, tính xác suất</td>
+  <td>1.5</td>
+  <td>Có</td>
+  <td>5.1, 5.2</td>
+</tr>
+<tr>
+  <td>Q5</td>
+  <td>FOL: đọc và dịch câu, resolution refutation</td>
+  <td>1.5</td>
+  <td>Có</td>
+  <td>4.1, 4.5</td>
+</tr>
+<tr>
+  <td>Q6</td>
+  <td>Perceptron, tách tuyến tính</td>
+  <td>1</td>
+  <td>Có</td>
+  <td>6.1, 6.5</td>
+</tr>
+<tr>
+  <td>Q7</td>
+  <td>MLP: forward + backprop</td>
+  <td>1.5</td>
+  <td>Có, công thức ở trang cuối đề</td>
+  <td>6.2, 6.3</td>
+</tr>
+<tr>
+  <td>Q8</td>
+  <td>ID3</td>
+  <td>1.5</td>
+  <td>Có, công thức ở trang cuối đề</td>
+  <td>5.3–5.5</td>
+</tr>
+<tr>
+  <td>Q9</td>
+  <td>RL: điền khái niệm (bonus)</td>
+  <td>0.5</td>
+  <td>Lý thuyết</td>
+  <td>7.2</td>
+</tr>
+<tr>
+  <td>Q10</td>
+  <td>UCT trong MCTS (bonus)</td>
+  <td>0.5</td>
+  <td>Lý thuyết</td>
+  <td>1.4</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="flag warn">Chú ý</span> Đề năm ngoái <strong>không có CSP, CNN, GNN</strong>. Đừng vì thế mà bỏ: năm nay cô đã nói rõ CSP có trong đề và &quot;đòi hỏi tư duy hơn là chạy tay&quot;.</p>
+<p><strong>Cách dùng:</strong> bấm giờ 100 phút, làm hết các câu dưới đây ra giấy, rồi mới đọc 8.2 → 8.10. Câu nào sai thì quay lại mục ôn ở cột cuối bảng. Chỗ đáp án gốc của cô bị sai hoặc gõ nhầm được đánh dấu <strong>Chú ý</strong> trong từng câu và gom lại ở 8.11.</p>
+<p><strong>Q1 (1đ).</strong> Đồ thị có hướng dưới đây: số trên cung là chi phí, h ghi trong node. Start S, goal G.</p>
+<figure><img src="img/v-de2425-q1-graph-plain.svg" width="720" height="270" alt="Đồ thị Q1 (đề 2024–25): số trên cung là chi phí, h ghi trong node" loading="lazy"><figcaption>Đồ thị Q1 (đề 2024–25): số trên cung là chi phí, h ghi trong node</figcaption></figure>
+<ul>
+<li>a) (0.5đ) Chạy <strong>A* graph search</strong>: ghi thứ tự các state được mở rộng (lấy ra khỏi frontier) và đường đi trả về. Hoà thì xét theo thứ tự chữ cái.</li>
+<li>b) (0.25đ) h có admissible không? Nếu có chỉ cần ghi Yes, nếu không thì chỉ ra chỗ vi phạm.</li>
+<li>c) (0.25đ) h có consistent không? Nếu có chỉ cần ghi Yes, nếu không thì chỉ ra chỗ vi phạm.</li>
+</ul>
+<p><strong>Q2 (1đ).</strong> h1, h2 là hai heuristic khác nhau, đều admissible. Mỗi heuristic sau có admissible không? Nếu có thì giải thích, nếu không thì giải thích hoặc cho phản ví dụ.<br />
+a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
+<p><strong>Q3 (1đ).</strong> Dùng <strong>backward chaining</strong> chứng minh H từ KB:</p>
+<ol>
+<li>G → A</li>
+<li>A ∧ B ∧ C → D</li>
+<li>E ∧ B → C</li>
+<li>D → H</li>
+<li>C ∧ H → F</li>
+<li>G → B</li>
+<li>G</li>
+<li>E</li>
+</ol>
+<p><strong>Q4 (1.5đ).</strong> Bạn là nông dân. Hàng xóm hay tổ chức tiệc buổi tối (<strong>G</strong>), hơn 50% số tối. Nếu tối trước không có tiệc thì sáng bạn <strong>luôn</strong> dậy đúng giờ (<strong>U</strong>); có tiệc thì bạn ngủ kém và chỉ dậy đúng giờ với xác suất 0.5. Ruộng bị cỏ dại mọc um (<strong>W</strong>) nếu hàng xóm có tiệc <strong>và</strong> bạn không dậy đúng giờ để dọn ruộng; mọi trường hợp khác ruộng vẫn sạch. Dậy đúng giờ quyết định việc chở nông sản ra chợ (<strong>P</strong>): chở được với xác suất 0.8 nếu dậy đúng giờ, 0.4 nếu không.</p>
+<ul>
+<li>a) (0.5đ) Vẽ Bayesian network với 4 biến Boolean G, P, U, W và ghi các CPT.</li>
+<li>b) (0.5đ) Xác suất ruộng bị cỏ dại là bao nhiêu? Chỉ ghi các bước chính.</li>
+<li>c) (0.5đ) Xác suất ruộng bị cỏ dại, biết bạn đã chở được nông sản ra chợ? Chỉ ghi các bước chính.</li>
+</ul>
+<p><strong>Q5 (1.5đ).</strong> Predicate: President(x): &quot;x là tổng thống&quot;; Republican(x): &quot;x là thành viên hoặc người ủng hộ đảng Cộng hoà&quot;; Democrat(x): &quot;x là thành viên hoặc người ủng hộ đảng Dân chủ&quot;; <strong>VotedAgainst(y, x): &quot;x bỏ phiếu chống y&quot;</strong>.</p>
+<ul>
+<li>a) (0.5đ) Giải thích bằng tiếng Anh: President(Trump) và ∀x President(x) → [(Republican(x) ∨ Democrat(x)) ∧ ¬(Republican(x) ∧ Democrat(x))].</li>
+<li>b) (0.5đ) Dịch sang FOL: &quot;Every president voted against someone.&quot; và &quot;Musk has not voted against anyone.&quot;</li>
+<li>c) (0.5đ) Từ các câu ở a), dùng <strong>resolution refutation</strong> chứng minh Republican(Trump) ∨ Democrat(Trump). Kẻ bảng: mỗi dòng một mệnh đề, ghi rõ được suy ra từ cặp mệnh đề nào.</li>
+</ul>
+<p><strong>Q6 (1đ).</strong> Hàm f(x1, x2) = ¬x1 ∨ x2 (bảng chân trị: 00 → 1, 01 → 1, 10 → 0, 11 → 1). Một perceptron y = σ(Σ wᵢxᵢ), i = 0..n, với x0 = 1 và σ là hàm step có biểu diễn được f không? Nếu được, vẽ perceptron và cho bộ trọng số; nếu không, giải thích.</p>
+<p><strong>Q7 (1.5đ).</strong> MLP dưới đây dùng sigmoid. Mọi input và mọi output mong muốn đều bằng 1. Mọi bias bằng 0.5 (mỗi neuron ẩn và output nhận thêm tín hiệu hằng 1 với trọng số 0.5). Chỉ điền số, không cần giải thích, làm tròn 3 chữ số thập phân.</p>
+<figure><img src="img/v-de2425-q7-mlp-plain.svg" width="760" height="360" alt="Mạng Q7: 3 input, 2 neuron ẩn (4, 5), 3 output (6, 7, 8); trọng số ghi trên cung" loading="lazy"><figcaption>Mạng Q7: 3 input, 2 neuron ẩn (4, 5), 3 output (6, 7, 8); trọng số ghi trên cung</figcaption></figure>
+<ul>
+<li>a) (0.5đ) Forward: tính output của neuron 1 → 8.</li>
+<li>b) (1đ) Backward: cập nhật w46, w47, w48, w14 bằng back-propagation, learning rate 0.5.</li>
+</ul>
+<p><strong>Q8 (1.5đ).</strong> Bảng món ăn có được khuyên dùng hay không:</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Món</th>
+  <th>Contains Meat?</th>
+  <th>Spicy?</th>
+  <th>Healthy?</th>
+  <th>Recommended?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Yes</td>
+  <td>No</td>
+  <td>No</td>
+  <td>No</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Yes</td>
+  <td>No</td>
+  <td>Yes</td>
+  <td>No</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>No</td>
+  <td>No</td>
+  <td>No</td>
+  <td>Yes</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>No</td>
+  <td>No</td>
+  <td>Yes</td>
+  <td>No</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>No</td>
+  <td>Yes</td>
+  <td>Yes</td>
+  <td>Yes</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>a) (1đ) Chạy ID3 từng bước. Mỗi phép tính ghi công thức đã thay số và kết quả, làm tròn 3 chữ số. Tính để chọn gốc, rồi tính tiếp tới khi cây mọc đủ.</li>
+<li>b) (0.5đ) Vẽ cây hoàn chỉnh.</li>
+</ul>
+<p><strong>Q9 (bonus 0.5đ).</strong> Điền vào chỗ trống bằng các khái niệm: value, expected return, policy, reward signal, action space.<br />
+&quot;The ___ is the core component of any reinforcement learning agent. To adjust this factor, the agent relies on the ___ provided by the environment. The goal is to take actions that result in the most valuable states, maximizing long-term rewards by reaching states with the highest ___.&quot;</p>
+<p><strong>Q10 (bonus 0.5đ).</strong> Công thức UCT trong MCTS: UCT(vᵢ, v) = Q(vᵢ)/N(vᵢ) + C·√( ln N(v) / N(vᵢ) ), với v là node cha, vᵢ là node con đang xét, C là tham số (C = 1/√2 khi reward ∈ [0, 1]), Q là tổng reward mô phỏng, N là số lần thăm. Giải thích UCT thể hiện thế lưỡng nan <strong>exploitation – exploration</strong> thế nào; phải bám vào các đại lượng Q, N, ln N(v).</p>
+<h3 id="m8-2">8.2. Q1 – A* graph search, admissible, consistent (1đ)</h3>
+<figure><img src="img/v-de2425-q1-graph.svg" width="720" height="290" alt="Q1: đường A* graph search trả về S → D → C → G, chi phí 7" loading="lazy"><figcaption>Q1: đường A* graph search trả về S → D → C → G, chi phí 7</figcaption></figure>
+<p><strong>Đáp án của cô:</strong> a) Thứ tự mở rộng <strong>S A B D C G</strong>, đường đi <strong>S D C G</strong>. b) <strong>Yes</strong>. c) <strong>No</strong>: vi phạm ở S–A và S–B, chỉ cần chỉ ra một: h(S) = 6 &gt; h(A) + c(S, A) = 3 + 2 và h(S) = 6 &gt; h(B) + c(S, B) = 4 + 1.</p>
+<p><strong>Giải thích a)</strong> f = g + h. Graph search: mỗi state chỉ mở rộng một lần; nếu tìm được đường rẻ hơn tới một node <strong>còn trong frontier</strong> thì cập nhật g và parent của nó.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Bước</th>
+  <th>Lấy ra (g, f)</th>
+  <th>Sinh / cập nhật</th>
+  <th>Frontier sau bước (g/f)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>S (0, 6)</td>
+  <td>A: g = 2, f = 5; B: g = 1, f = 5; D: g = 4, f = 6</td>
+  <td>A 2/5, B 1/5, D 4/6</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>A (2, 5): hoà với B, A đứng trước theo chữ cái</td>
+  <td>C: g = 6, f = 7</td>
+  <td>B 1/5, D 4/6, C 6/7</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>B (1, 5)</td>
+  <td>D qua B: g = 6 &gt; 4, giữ nguyên</td>
+  <td>D 4/6, C 6/7</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>D (4, 6)</td>
+  <td>C qua D: g = 5 &lt; 6, <strong>cập nhật</strong> C 5/6; G: g = 9, f = 9</td>
+  <td>C 5/6, G 9/9</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>C (5, 6)</td>
+  <td>G qua C: g = 7 &lt; 9, <strong>cập nhật</strong> G 7/7</td>
+  <td>G 7/7</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>G (7, 7)</td>
+  <td>Goal, dừng</td>
+  <td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Lần ngược parent G ← C ← D ← S: đường <strong>S → D → C → G</strong>, chi phí 4 + 1 + 2 = <strong>7</strong>. Đây cũng là đường tối ưu.</p>
+<p><strong>Giải thích b)</strong> Admissible ⇔ h(n) ≤ h*(n) với <strong>mọi</strong> node, h*(n) là chi phí thật rẻ nhất từ n tới G.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Node</th>
+  <th>h</th>
+  <th>Đường rẻ nhất tới G</th>
+  <th>h*</th>
+  <th>h ≤ h*?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>S</td>
+  <td>6</td>
+  <td>S-D-C-G</td>
+  <td>7</td>
+  <td>✓</td>
+</tr>
+<tr>
+  <td>A</td>
+  <td>3</td>
+  <td>A-C-G</td>
+  <td>6</td>
+  <td>✓</td>
+</tr>
+<tr>
+  <td>B</td>
+  <td>4</td>
+  <td>B-D-C-G</td>
+  <td>8</td>
+  <td>✓</td>
+</tr>
+<tr>
+  <td>D</td>
+  <td>2</td>
+  <td>D-C-G</td>
+  <td>3</td>
+  <td>✓</td>
+</tr>
+<tr>
+  <td>C</td>
+  <td>1</td>
+  <td>C-G</td>
+  <td>2</td>
+  <td>✓</td>
+</tr>
+<tr>
+  <td>G</td>
+  <td>0</td>
+  <td></td>
+  <td>0</td>
+  <td>✓</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Giải thích c)</strong> Consistent ⇔ h(n) ≤ c(n, n′) + h(n′) với <strong>mọi cung</strong> n → n′. Kiểm từng cung:</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Cung</th>
+  <th>h(n)</th>
+  <th>c + h(n′)</th>
+  <th>Đạt?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>S → A</td>
+  <td>6</td>
+  <td>2 + 3 = 5</td>
+  <td>✗</td>
+</tr>
+<tr>
+  <td>S → B</td>
+  <td>6</td>
+  <td>1 + 4 = 5</td>
+  <td>✗</td>
+</tr>
+<tr>
+  <td>S → D</td>
+  <td>6</td>
+  <td>4 + 2 = 6</td>
+  <td>✓</td>
+</tr>
+<tr>
+  <td>B → D</td>
+  <td>4</td>
+  <td>5 + 2 = 7</td>
+  <td>✓</td>
+</tr>
+<tr>
+  <td>A → C</td>
+  <td>3</td>
+  <td>4 + 1 = 5</td>
+  <td>✓</td>
+</tr>
+<tr>
+  <td>D → C</td>
+  <td>2</td>
+  <td>1 + 1 = 2</td>
+  <td>✓</td>
+</tr>
+<tr>
+  <td>D → G</td>
+  <td>2</td>
+  <td>5 + 0 = 5</td>
+  <td>✓</td>
+</tr>
+<tr>
+  <td>C → G</td>
+  <td>1</td>
+  <td>2 + 0 = 2</td>
+  <td>✓</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="flag tip">Mẹo</span> Đây là phản ví dụ chuẩn cho &quot;admissible chưa chắc consistent&quot;: h admissible ở mọi node nhưng vi phạm consistent ở hai cung ra từ S. Admissible kiểm <strong>từng node</strong>, consistent kiểm <strong>từng cung</strong>: hai bảng khác nhau, đừng lẫn.</p>
+<p>Lưu ý: graph search với h chỉ admissible (không consistent) <strong>không được đảm bảo</strong> tìm đường tối ưu. Ở bài này vẫn ra tối ưu vì C và G được cập nhật g trước khi bị lấy ra.</p>
+<p><strong>Tự kiểm tra:</strong></p>
+<ol>
+<li>Đổi h(S) thành giá trị lớn nhất bao nhiêu thì h vừa admissible vừa consistent?<details class="ans"><summary>Đáp án</summary>Consistent cần h(S) ≤ min(2 + 3, 1 + 4, 4 + 2) = 5. Admissible cần h(S) ≤ 7. Vậy lớn nhất là h(S) = 5.</details></li>
+<li>Không cần chạy hết, vì sao A-star chắc chắn lấy A ra trước B ở bước 2?<details class="ans"><summary>Đáp án</summary>f(A) = f(B) = 5 nhỏ nhất frontier, hoà nên xét theo chữ cái, A đứng trước B.</details></li>
+</ol>
+<h3 id="m8-3">8.3. Q2 – Kết hợp hai heuristic admissible (1đ)</h3>
+<p><strong>Đáp án của cô:</strong></p>
+<ul>
+<li>a) |h1 − h2|: <strong>admissible</strong>. Nếu h1 &gt; h2 thì |h1 − h2| = h1 − h2 ≤ h1 ≤ h*; ngược lại |h1 − h2| = h2 − h1 ≤ h2 ≤ h*.</li>
+<li>b) max(h1, h2): <strong>admissible</strong>, vì nó bằng h1 hoặc h2, mà cả hai đều admissible.</li>
+<li>c) 0.9·h1 + 0.5·h2: <strong>không admissible</strong>. Phản ví dụ: h1 = 1, h2 = 1, h* = 1 cho 0.9 + 0.5 = 1.4 &gt; h*.</li>
+<li>d) 0.7·h1 + 0.3·h2: <strong>admissible</strong>, vì 0.7·h1 + 0.3·h2 ≤ 0.7·h* + 0.3·h* = h*.</li>
+</ul>
+<p><strong>Giải thích và quy tắc nhớ nhanh:</strong></p>
+<ul>
+<li>Cần chứng minh h(n) ≤ h*(n) tại <strong>mọi</strong> n. Công cụ duy nhất là h1(n) ≤ h*(n), h2(n) ≤ h*(n) và h1, h2 ≥ 0.</li>
+<li><strong>a·h1 + b·h2 với a, b ≥ 0:</strong> luôn admissible nếu <strong>a + b ≤ 1</strong>, vì a·h1 + b·h2 ≤ (a + b)·h* ≤ h*. Nếu a + b &gt; 1 thì lấy một node có h1 = h2 = h* &gt; 0 (hợp lệ, vì h* tự nó admissible) là ra phản ví dụ: (a + b)·h* &gt; h*. Câu c có a + b = 1.4, câu d có a + b = 1.</li>
+<li>Phản ví dụ chỉ cần <strong>một node</strong>. &quot;h1, h2 khác nhau&quot; nghĩa là khác nhau ở đâu đó; tại node dùng làm phản ví dụ chúng vẫn được phép bằng nhau.</li>
+<li>|h1 − h2| tuy admissible nhưng thường <strong>rất yếu</strong> (gần 0 khi h1 ≈ h2), nên A* mở rộng nhiều node. max(h1, h2) <strong>dominate</strong> cả h1 và h2 nên là lựa chọn tốt nhất trong 4 cái. Nếu h1, h2 consistent thì max(h1, h2) cũng consistent.</li>
+</ul>
+<p><strong>Tự kiểm tra:</strong></p>
+<ol>
+<li>(h1 + h2)/2, h1 + h2, min(h1, h2): cái nào chắc chắn admissible?<details class="ans"><summary>Đáp án</summary>(h1 + h2)/2 admissible vì a + b = 1. min(h1, h2) admissible vì min ≤ h1 ≤ h⋆ (h⋆ là chi phí thật). h1 + h2 không chắc: tại node có h1 = h2 = h⋆ &gt; 0 thì tổng bằng 2h⋆ &gt; h⋆.</details></li>
+</ol>
+<h3 id="m8-4">8.4. Q3 – Backward chaining (1đ)</h3>
+<p><strong>Đáp án của cô (trình bày theo cấp subgoal):</strong> H cần subgoal cấp 1 là D (luật 4). D cần A, B, C (luật 2). A cần G (luật 1), G có trong KB (7) nên A được chứng minh. B cần G (luật 6), G có trong KB nên B được chứng minh. C cần E và B (luật 3); E có trong KB (8); B đã chứng minh ở trên. Vì A, B, C đều đúng nên D đúng; cuối cùng H đúng.</p>
+<p><strong>Cây chứng minh viết gọn:</strong></p>
+<pre><code>H                         ← luật 4: D → H
+└─ D                      ← luật 2: A ∧ B ∧ C → D
+   ├─ A                   ← luật 1: G → A
+   │  └─ G  có trong KB (7)  ✓  ⇒ A ✓
+   ├─ B                   ← luật 6: G → B
+   │  └─ G  có trong KB (7)  ✓  ⇒ B ✓
+   └─ C                   ← luật 3: E ∧ B → C
+      ├─ E  có trong KB (8)  ✓
+      └─ B  đã chứng minh, không làm lại  ✓  ⇒ C ✓
+⇒ D ✓  ⇒  H ✓
+</code></pre>
+<ul>
+<li>BC đi <strong>ngược từ goal</strong>: chỉ dùng luật có <strong>kết luận</strong> là subgoal đang xét. Luật 5 (C ∧ H → F) không bao giờ được động tới vì không ai cần F. Đó là ưu điểm &quot;goal-directed&quot; của BC so với FC.</li>
+<li>Subgoal nào đã chứng minh (B) thì ghi &quot;đã chứng minh ở trên&quot;, không chứng minh lại; subgoal đang chứng minh dở mà gặp lại trên cùng nhánh thì phải dừng để tránh lặp vô hạn (ở bài này không xảy ra).</li>
+<li>Cách trình bày ăn trọn điểm: mỗi dòng ghi <strong>subgoal – luật số mấy – các subgoal con</strong>, và câu kết &quot;X is proved&quot; khi các con đã đúng.</li>
+</ul>
+<p><span class="flag warn">Chú ý</span> Đáp án gốc có hai chỗ gõ nhầm: dòng &quot;E is given in KB (from 8). <strong>Thus, A is proved.</strong>&quot; phải là &quot;E đúng, cùng với B đã chứng minh, <strong>thus C is proved</strong>&quot;. Và &quot;C requires the <strong>level-4s</strong> E and B&quot; thực ra là cấp 3 (cùng cấp với G), vì C là cấp 2. Khi tự trình bày nhớ ghi đúng.</p>
+<p><strong>Tự kiểm tra:</strong></p>
+<ol>
+<li>Dùng forward chaining từ cùng KB: các ký hiệu được suy ra theo thứ tự nào tới khi có H? FC có suy ra F không?<details class="ans"><summary>Đáp án</summary>Fact ban đầu G, E. Từ G: A (luật 1), B (luật 6). E, B có đủ: C (luật 3). A, B, C đủ: D (luật 2). D: H (luật 4), dừng khi có H. Nếu cứ chạy tiếp thì C, H suy ra F (luật 5): FC suy ra cả những thứ không cần, BC thì không.</details></li>
+</ol>
+<h3 id="m8-5">8.5. Q4 – Bayesian network nông trại (1.5đ)</h3>
+<figure><img src="img/v-de2425-q4-bn.svg" width="760" height="315" alt="Q4: mạng G → U, G → W, U → W, U → P và các CPT" loading="lazy"><figcaption>Q4: mạng G → U, G → W, U → W, U → P và các CPT</figcaption></figure>
+<p><strong>Đáp án của cô:</strong></p>
+<ul>
+<li>a) Mạng như hình: G → U, G → W, U → W, U → P. P(+g) = 0.5; P(+u | +g) = 0.5, P(+u | −g) = 1; P(+w | +g, −u) = 1, ba trường hợp còn lại bằng 0; P(+p | +u) = 0.8, P(+p | −u) = 0.4.</li>
+<li>b) P(+w) = Σ P(+w | G, U)·P(U | G)·P(G). Chỉ P(+w | +g, −u) = 1 khác 0 nên P(+w) = P(−u | +g)·P(+g) = (1 − 0.5)·0.5 = <strong>0.25</strong>.</li>
+<li>c) P(+p) = 0.8·0.5·0.5 + 0.4·0.5·0.5 + 0.8·1·0.5 + 0.4·0·0.5 = <strong>0.7</strong>. P(+w, +p) = P(+p | −u)·P(−u | +g)·P(+g) = 0.4·0.5·0.5 = <strong>0.1</strong>. P(+w | +p) = 0.1 / 0.7 = <strong>0.143</strong>.</li>
+</ul>
+<p><strong>Giải thích a) – dựng mạng:</strong> mỗi câu trong đề cho biết một biến <strong>phụ thuộc trực tiếp</strong> vào biến nào.</p>
+<ul>
+<li>&quot;dậy đúng giờ… nếu hàng xóm không tổ chức tiệc&quot; → <strong>G → U</strong>.</li>
+<li>&quot;cỏ dại nếu có tiệc <strong>và</strong> không dậy đúng giờ&quot; → W phụ thuộc cả G lẫn U → <strong>G → W</strong> và <strong>U → W</strong>. CPT của W là <strong>tất định</strong> (chỉ 0 và 1): W = t đúng một trường hợp G = t, U = f.</li>
+<li>&quot;dậy đúng giờ quyết định việc chở hàng&quot; → <strong>U → P</strong>. P không phụ thuộc trực tiếp vào G.</li>
+<li>Đếm số dòng CPT để tự kiểm: G có 1 số, U có 2, W có 4 (hai cha), P có 2.</li>
+</ul>
+<p><span class="flag warn">Chú ý</span> Đề viết hàng xóm có tiệc &quot;<strong>hơn</strong> 50% số tối&quot; nhưng đáp án dùng P(+g) = 0.5. Đề không cho số chính xác, vậy khi làm bài nên <strong>ghi rõ giả thiết</strong> &quot;lấy P(+g) = 0.5&quot; rồi tính tiếp như đáp án.</p>
+<p><strong>Giải thích b):</strong> công thức tổng quát P(+w) = Σ_{g,u} P(+w | g, u)·P(u | g)·P(g) có 4 số hạng, nhưng 3 số hạng có P(+w | g, u) = 0. Chỉ còn số hạng g = t, u = f: 1 · P(−u | +g) · P(+g) = 0.5 · 0.5 = 0.25. Ý nghĩa: cỏ mọc khi &quot;có tiệc&quot; (0.5) và &quot;dậy trễ dù có tiệc&quot; (0.5).</p>
+<p><strong>Giải thích c):</strong></p>
+<ul>
+<li>Mẫu số: P(+u) = P(+u | +g)·P(+g) + P(+u | −g)·P(−g) = 0.25 + 0.5 = 0.75, nên P(+p) = 0.8·0.75 + 0.4·0.25 = 0.6 + 0.1 = <strong>0.7</strong>. Đáp án của cô viết khai triển đủ 4 số hạng (g, u), cho cùng kết quả.</li>
+<li>Tử số: P(+w, +p) = Σ_{g,u} P(+w | g, u)·P(+p | u)·P(u | g)·P(g); lại chỉ số hạng (+g, −u) khác 0: 0.4·0.5·0.5 = <strong>0.1</strong>.</li>
+<li>P(+w | +p) = 0.1 / 0.7 ≈ <strong>0.143</strong>.</li>
+</ul>
+<p><span class="flag tip">Mẹo</span> <strong>Cách nhanh bằng Bayes:</strong> +w kéo theo −u. Biết U thì P độc lập với G và W (P chỉ có cha là U), nên P(+p | +w) = P(+p | −u) = 0.4. Do đó P(+w | +p) = P(+p | +w)·P(+w) / P(+p) = 0.4·0.25 / 0.7 = 0.143. Biết đã chở được hàng (dấu hiệu dậy đúng giờ) làm xác suất ruộng có cỏ giảm từ 0.25 xuống 0.143: hợp lý.</p>
+<p><strong>Tự kiểm tra:</strong></p>
+<ol>
+<li>Tính P(+g | +w) và P(+g | +u).<details class="ans"><summary>Đáp án</summary>P(+g | +w) = 1, vì W = t chỉ xảy ra khi có tiệc. P(+g | +u) = P(+u | +g)·P(+g) / P(+u) = 0.5·0.5 / 0.75 = 0.333.</details></li>
+<li>Tính P(+g | +p).<details class="ans"><summary>Đáp án</summary>P(+p | +g) = 0.8·0.5 + 0.4·0.5 = 0.6. P(+g | +p) = 0.6·0.5 / 0.7 = 0.429.</details></li>
+</ol>
+<h3 id="m8-6">8.6. Q5 – FOL: đọc, dịch câu và resolution refutation (1.5đ)</h3>
+<p><strong>a) Đáp án của cô:</strong> &quot;Trump is the president.&quot; và &quot;Every president is either a Republican or a Democratician.&quot;</p>
+<p><strong>Giải thích:</strong> vế trong ngoặc vuông là (Republican ∨ Democrat) <strong>∧</strong> ¬(Republican ∧ Democrat) = &quot;ít nhất một đảng&quot; và &quot;không cả hai&quot; = <strong>đúng một đảng</strong> (XOR). Câu nên viết: <em>&quot;Every president is either a Republican or a Democrat, but not both.&quot;</em></p>
+<p><span class="flag warn">Chú ý</span> &quot;Democratician&quot; không phải từ tiếng Anh; viết &quot;Democrat&quot;. Đáp án cũng bỏ qua ý &quot;not both&quot;; khi làm bài nên ghi đủ, vì chính vế ¬(R ∧ D) là chỗ phân biệt &quot;or&quot; thường với &quot;either … or … but not both&quot;.</p>
+<p><strong>b) Đáp án của cô:</strong> ∀x President(x) → ∃y VotedAgainst(y, x) và ¬∃y VotedAgainst(Musk, y). (Bản gốc gõ &quot;Voted Againt&quot;.)</p>
+<p><strong>Giải thích:</strong> bẫy chính của câu là <strong>thứ tự đối số</strong>: đề định nghĩa VotedAgainst(y, x) là &quot;<strong>x</strong> bỏ phiếu chống <strong>y</strong>&quot;, tức <strong>người bỏ phiếu đứng ở vị trí thứ hai</strong>.</p>
+<ul>
+<li>&quot;Every president voted against someone&quot;: tổng thống x là người bỏ phiếu → ∀x President(x) → ∃y VotedAgainst(y, x). Đáp án đúng. Lưu ý dùng → đi với ∀ (không dùng ∧).</li>
+<li>&quot;Musk has not voted against anyone&quot;: Musk là người bỏ phiếu nên phải đứng ở vị trí thứ hai: <strong>¬∃y VotedAgainst(y, Musk)</strong>, tương đương ∀y ¬VotedAgainst(y, Musk).</li>
+</ul>
+<p><span class="flag warn">Chú ý</span> Đáp án gốc ¬∃y VotedAgainst(Musk, y) theo đúng định nghĩa của đề nghĩa là &quot;<strong>không ai</strong> bỏ phiếu chống Musk&quot;: ngược nghĩa với câu cần dịch, và không nhất quán với câu thứ nhất của chính đáp án. Mình cho đây là lỗi của đáp án. Khi đi thi, nếu gặp predicate có thứ tự đối số &quot;ngược&quot; như vậy, viết thêm một dòng giải thích nghĩa để giám khảo thấy bạn đọc đúng.</p>
+<p><strong>c) Đáp án của cô:</strong></p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Mệnh đề</th>
+  <th>Từ đâu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>President(Trump)</td>
+  <td>câu a</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>¬President(x) ∨ Republican(x) ∨ Democrat(x)</td>
+  <td>câu a</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>¬President(x) ∨ ¬Republican(x) ∨ ¬Democrat(x)</td>
+  <td>câu a</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>¬Republican(x)</td>
+  <td>phủ định kết luận</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>¬Democrat(x)</td>
+  <td>phủ định kết luận</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>¬President(x) ∨ Republican(x)</td>
+  <td>2 &amp; 5</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>¬President(x)</td>
+  <td>4 &amp; 6</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>□</td>
+  <td>1 &amp; 7, {x/Trump}</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Giải thích:</strong></p>
+<ul>
+<li><strong>Đổi câu a sang CNF:</strong> P → [(R ∨ D) ∧ ¬(R ∧ D)] ≡ ¬P ∨ [(R ∨ D) ∧ (¬R ∨ ¬D)] ≡ (¬P ∨ R ∨ D) ∧ (¬P ∨ ¬R ∨ ¬D): đó là mệnh đề 2 và 3 (bỏ ∀, biến x hiểu là ∀).</li>
+<li><strong>Phủ định kết luận:</strong> ¬(Republican(Trump) ∨ Democrat(Trump)) ≡ ¬Republican(Trump) ∧ ¬Democrat(Trump): tách thành <strong>hai</strong> mệnh đề.</li>
+<li>Hợp giải tới mệnh đề rỗng □ thì KB ∧ ¬kết luận mâu thuẫn, nên kết luận đúng.</li>
+</ul>
+<p><strong>Bảng nên viết khi đi thi:</strong></p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>#</th>
+  <th>Mệnh đề</th>
+  <th>Từ đâu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>President(Trump)</td>
+  <td>câu a</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>¬President(x) ∨ Republican(x) ∨ Democrat(x)</td>
+  <td>câu a (vế &quot;ít nhất một&quot;)</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>¬President(x) ∨ ¬Republican(x) ∨ ¬Democrat(x)</td>
+  <td>câu a (vế &quot;không cả hai&quot;), không cần dùng</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>¬Republican(Trump)</td>
+  <td>phủ định kết luận</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>¬Democrat(Trump)</td>
+  <td>phủ định kết luận</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>¬President(Trump) ∨ Republican(Trump)</td>
+  <td>2 &amp; 5, {x/Trump}</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>¬President(Trump)</td>
+  <td>4 &amp; 6</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>□</td>
+  <td>1 &amp; 7</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="flag warn">Chú ý</span> Đáp án gốc viết phủ định kết luận là ¬Republican(x), ¬Democrat(x) (có biến) và đặt {x/Trump} ở bước cuối. Sai về nguyên tắc: kết luận nói về <strong>Trump</strong>, nên phủ định của nó là mệnh đề <strong>ground</strong> về Trump. Viết ¬Republican(x) nghĩa là &quot;không ai là Republican&quot;, mạnh hơn điều cần phủ định. Unifier {x/Trump} phải ghi ngay ở bước hợp giải 2 với 5 (bước 6), từ đó trở đi mọi mệnh đề đều nói về Trump.</p>
+<p>Cách khác cũng đúng: 6′ = 1 &amp; 2 {x/Trump}: Republican(Trump) ∨ Democrat(Trump); 7′ = 4 &amp; 6′: Democrat(Trump); 8′ = 5 &amp; 7′: □.</p>
+<p><strong>Tự kiểm tra:</strong></p>
+<ol>
+<li>Chứng minh ¬(Republican(Trump) ∧ Democrat(Trump)) bằng resolution refutation.<details class="ans"><summary>Đáp án</summary>Phủ định kết luận cho hai mệnh đề 4: Republican(Trump) và 5: Democrat(Trump). 6 = 1 &amp; 3, {x/Trump}: ¬Republican(Trump) ∨ ¬Democrat(Trump). 7 = 4 &amp; 6: ¬Democrat(Trump). 8 = 5 &amp; 7: mệnh đề rỗng. Lần này dùng mệnh đề 3, không dùng mệnh đề 2.</details></li>
+</ol>
+<h3 id="m8-7">8.7. Q6 – Perceptron cho ¬x1 ∨ x2 (1đ)</h3>
+<p><strong>Đáp án của cô:</strong> Được, vì dữ liệu <strong>tách được tuyến tính</strong> (linearly separable). Bộ trọng số nào cho đúng output đều được điểm. <strong>Quên ghi w0 (bias) chỉ được 0.5 điểm.</strong></p>
+<figure><img src="img/v-de2425-q6-perceptron.svg" width="760" height="300" alt="Q6: perceptron w0 = 0.5, w1 = −1, w2 = 1 và đường thẳng tách điểm (1, 0) khỏi ba điểm còn lại" loading="lazy"><figcaption>Q6: perceptron w0 = 0.5, w1 = −1, w2 = 1 và đường thẳng tách điểm (1, 0) khỏi ba điểm còn lại</figcaption></figure>
+<p><strong>Giải thích – tìm trọng số bằng hệ bất phương trình:</strong> z = w0 + w1·x1 + w2·x2, y = 1 khi z &gt; 0. Chỉ có (1, 0) cho output 0:</p>
+<ul>
+<li>(0, 0) → 1: w0 &gt; 0</li>
+<li>(0, 1) → 1: w0 + w2 &gt; 0</li>
+<li>(1, 0) → 0: w0 + w1 &lt; 0</li>
+<li>(1, 1) → 1: w0 + w1 + w2 &gt; 0</li>
+</ul>
+<p>Chọn <strong>w0 = 0.5, w1 = −1, w2 = 1</strong>: z = 0.5, 1.5, −0.5, 0.5 → output 1, 1, 0, 1. Đúng cả 4 dòng. Đường thẳng tách là −x1 + x2 + 0.5 = 0 (tức x2 = x1 − 0.5): chỉ điểm (1, 0) nằm dưới đường.</p>
+<p><span class="flag tip">Mẹo</span> Mẹo đoán nhanh: ¬x1 ∨ x2 = 0 chỉ khi x1 = 1, x2 = 0, tức &quot;x1 &gt; x2&quot;. Vậy lấy z = x2 − x1 + (một số dương nhỏ hơn 1).</p>
+<p><span class="flag warn">Chú ý</span> Hàm step có hai cách định nghĩa ở z = 0 (z ≥ 0 → 1 hoặc z &gt; 0 → 1). Chọn trọng số sao cho <strong>không mẫu nào có z = 0</strong> (như bộ trên) thì đúng với cả hai cách. Bài làm cần có đủ: hình perceptron (x0 = 1, x1, x2, Σ, step), ba trọng số kèm <strong>w0</strong>, và bảng kiểm 4 dòng.</p>
+<p><strong>Tự kiểm tra:</strong></p>
+<ol>
+<li>Một perceptron có biểu diễn được x1 XOR x2 không? Chứng minh.<details class="ans"><summary>Đáp án</summary>Không. Cần w0 ≤ 0 (00 → 0), w0 + w2 &gt; 0 (01 → 1), w0 + w1 &gt; 0 (10 → 1), w0 + w1 + w2 ≤ 0 (11 → 0). Cộng hai bất phương trình giữa: 2w0 + w1 + w2 &gt; 0. Cộng bất phương trình đầu và cuối: 2w0 + w1 + w2 ≤ 0. Mâu thuẫn, vì XOR không tách được tuyến tính.</details></li>
+<li>Cho bộ trọng số biểu diễn x1 ∧ ¬x2.<details class="ans"><summary>Đáp án</summary>Ví dụ w0 = −0.5, w1 = 1, w2 = −1: z = −0.5, −1.5, 0.5, −0.5 cho 0, 0, 1, 0.</details></li>
+</ol>
+<h3 id="m8-8">8.8. Q7 – MLP forward + backprop (1.5đ)</h3>
+<figure><img src="img/v-de2425-q7-mlp.svg" width="760" height="360" alt="Q7: kết quả forward, output 6, 7, 8 lần lượt 0.820, 0.745, 0.740" loading="lazy"><figcaption>Q7: kết quả forward, output 6, 7, 8 lần lượt 0.820, 0.745, 0.740</figcaption></figure>
+<p><strong>Đáp án của cô:</strong> output neuron 1–8: 1, 1, 1, <strong>0.862, 0.786, 0.820, 0.745, 0.740</strong>. Trọng số mới: w46 = <strong>0.471</strong>, w47 = &quot;0220&quot;, w48 = <strong>0.612</strong>, w14 = <strong>0.433</strong>.</p>
+<p><strong>Công thức</strong> (cùng quy ước với 6.2; năm nay công thức có ở trang cuối đề, nhớ đối chiếu dấu):</p>
+<ul>
+<li>net_j = Σ wᵢⱼ·oᵢ + b_j, o_j = sigmoid(net_j) = 1 / (1 + e^(−net_j)).</li>
+<li>Output: δₖ = (oₖ − tₖ)·oₖ(1 − oₖ). Hidden: δⱼ = oⱼ(1 − oⱼ)·Σₖ wⱼₖ·δₖ (dùng w <strong>cũ</strong>).</li>
+<li>Cập nhật: w ← w − η·δ_đích·o_nguồn. Với δ viết theo (t − o) thì dấu cập nhật là +, kết quả như nhau.</li>
+</ul>
+<p><strong>Forward</strong> (giữ 4 chữ số trong bước giữa):</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Neuron</th>
+  <th>net</th>
+  <th>o</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>4</td>
+  <td>0.43 + 0.29 + 0.61 + 0.5 = 1.83</td>
+  <td>0.8618</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>0.14 + 0.29 + 0.37 + 0.5 = 1.30</td>
+  <td>0.7858</td>
+</tr>
+<tr>
+  <td>6</td>
+  <td>0.46·0.8618 + 0.79·0.7858 + 0.5 = 1.5172</td>
+  <td>0.8201</td>
+</tr>
+<tr>
+  <td>7</td>
+  <td>0.20·0.8618 + 0.51·0.7858 + 0.5 = 1.0731</td>
+  <td>0.7452</td>
+</tr>
+<tr>
+  <td>8</td>
+  <td>0.59·0.8618 + 0.05·0.7858 + 0.5 = 1.0477</td>
+  <td>0.7403</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Backward</strong> (η = 0.5, mọi t = 1):</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Đại lượng</th>
+  <th>Tính</th>
+  <th>Giá trị</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>δ6</td>
+  <td>(0.8201 − 1)·0.8201·0.1799</td>
+  <td>−0.02653</td>
+</tr>
+<tr>
+  <td>δ7</td>
+  <td>(0.7452 − 1)·0.7452·0.2548</td>
+  <td>−0.04838</td>
+</tr>
+<tr>
+  <td>δ8</td>
+  <td>(0.7403 − 1)·0.7403·0.2597</td>
+  <td>−0.04992</td>
+</tr>
+<tr>
+  <td>δ4</td>
+  <td>0.8618·0.1382·(0.46·δ6 + 0.20·δ7 + 0.59·δ8)</td>
+  <td>−0.00612</td>
+</tr>
+<tr>
+  <td>w46</td>
+  <td>0.46 − 0.5·(−0.02653)·0.8618 = 0.47143</td>
+  <td><strong>0.471</strong></td>
+</tr>
+<tr>
+  <td>w47</td>
+  <td>0.20 − 0.5·(−0.04838)·0.8618 = 0.22085</td>
+  <td><strong>0.221</strong></td>
+</tr>
+<tr>
+  <td>w48</td>
+  <td>0.59 − 0.5·(−0.04992)·0.8618 = 0.61151</td>
+  <td><strong>0.612</strong></td>
+</tr>
+<tr>
+  <td>w14</td>
+  <td>0.43 − 0.5·(−0.00612)·1 = 0.43306</td>
+  <td><strong>0.433</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="flag warn">Chú ý</span> Đáp án gốc ghi w47 = &quot;<strong>0220</strong>&quot;: vừa thiếu dấu chấm vừa sai chữ số cuối. Tính chính xác ra 0.22085, làm tròn 3 chữ số là <strong>0.221</strong>. Dùng δ7 đã làm tròn 0.048 cũng ra 0.2207, vẫn là 0.221.</p>
+<ul>
+<li>w14 cần δ4, mà δ4 tính bằng w46, w47, w48 <strong>cũ</strong> (0.46, 0.20, 0.59), không dùng giá trị vừa cập nhật.</li>
+<li>Output của input neuron chính là input (bằng 1), nên Δw14 = η·δ4·1.</li>
+<li>Đề ghi &quot;no explanation is required&quot;: chỉ chấm số trong ô, sai là mất điểm ô đó. Giữ 4–5 chữ số trong bước giữa (dùng bộ nhớ máy tính), chỉ làm tròn ở kết quả cuối.</li>
+<li>Bias không bị hỏi, nhưng cập nhật giống trọng số có input 1: b6 = 0.5 − 0.5·δ6 = 0.513, b4 = 0.503.</li>
+</ul>
+<p><strong>Tự kiểm tra:</strong></p>
+<ol>
+<li>Tính w58 và w25 mới.<details class="ans"><summary>Đáp án</summary>w58 = 0.05 − 0.5·(−0.04992)·0.7858 = 0.0696, làm tròn 0.070. δ5 = 0.7858·0.2142·(0.79·δ6 + 0.51·δ7 + 0.05·δ8) = −0.00810, nên w25 = 0.29 − 0.5·(−0.00810)·1 = 0.294.</details></li>
+</ol>
+<h3 id="m8-9">8.9. Q8 – ID3 món ăn (1.5đ)</h3>
+<p><strong>Đáp án của cô:</strong></p>
+<ul>
+<li>Gốc: H(dataset) = 0.971. Contains Meat: AE = 0.551, IG = 0.42. Spicy: AE = 0.649, IG = 0.322. Healthy: AE = 0.951, IG = 0.02. <strong>Chọn Contains Meat làm gốc.</strong></li>
+<li>Nhánh Contains Meat = No: Spicy và Healthy cùng IG = 0.251, <strong>chọn cái nào cũng được</strong>; sau đó chỉ còn một thuộc tính nên không cần tính tiếp.</li>
+<li>Cây: hai cây ở hình dưới.</li>
+</ul>
+<p><strong>Giải thích – bảng H, AE, IG ở gốc.</strong> 5 mẫu: 2 Yes (3, 5), 3 No (1, 2, 4).<br />
+H(S) = −2/5·log2(2/5) − 3/5·log2(3/5) = <strong>0.971</strong>.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Thuộc tính</th>
+  <th>Nhánh: (Yes, No)</th>
+  <th>H từng nhánh</th>
+  <th>AE</th>
+  <th>IG</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Contains Meat</td>
+  <td>Yes: (0, 2); No: (2, 1)</td>
+  <td>0; 0.918</td>
+  <td>2/5·0 + 3/5·0.918 = 0.551</td>
+  <td><strong>0.420</strong></td>
+</tr>
+<tr>
+  <td>Spicy</td>
+  <td>Yes: (1, 0); No: (1, 3)</td>
+  <td>0; 0.811</td>
+  <td>1/5·0 + 4/5·0.811 = 0.649</td>
+  <td>0.322</td>
+</tr>
+<tr>
+  <td>Healthy</td>
+  <td>Yes: (1, 2); No: (1, 1)</td>
+  <td>0.918; 1</td>
+  <td>3/5·0.918 + 2/5·1 = 0.951</td>
+  <td>0.020</td>
+</tr>
+</tbody>
+</table></div>
+<p>Với H(2 Yes, 1 No) = −2/3·log2(2/3) − 1/3·log2(1/3) = 0.918; H(1, 3) = −1/4·log2(1/4) − 3/4·log2(3/4) = 0.811.</p>
+<p>→ Gốc <strong>Contains Meat</strong>. Nhánh Yes (món 1, 2) đều No nên thành <strong>lá No</strong>.</p>
+<p><strong>Nhánh Contains Meat = No</strong> (món 3, 4, 5: Yes, No, Yes): H = 0.918.</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Thuộc tính</th>
+  <th>Nhánh: (Yes, No)</th>
+  <th>H từng nhánh</th>
+  <th>AE</th>
+  <th>IG</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Spicy</td>
+  <td>Yes {5}: (1, 0); No {3, 4}: (1, 1)</td>
+  <td>0; 1</td>
+  <td>1/3·0 + 2/3·1 = 0.667</td>
+  <td>0.252</td>
+</tr>
+<tr>
+  <td>Healthy</td>
+  <td>Yes {4, 5}: (1, 1); No {3}: (1, 0)</td>
+  <td>1; 0</td>
+  <td>2/3·1 + 1/3·0 = 0.667</td>
+  <td>0.252</td>
+</tr>
+</tbody>
+</table></div>
+<p>Hoà, nên chọn thuộc tính nào cũng được. Nhánh còn lẫn chỉ còn 2 mẫu khác nhau ở thuộc tính còn lại, tách một lần là thuần.</p>
+<figure><img src="img/v-de2425-q8-trees.svg" width="860" height="330" alt="Q8: hai cây ID3 đều đúng (hoà IG ở nhánh Contains Meat = No)" loading="lazy"><figcaption>Q8: hai cây ID3 đều đúng (hoà IG ở nhánh Contains Meat = No)</figcaption></figure>
+<p><span class="flag warn">Chú ý</span> Đáp án gốc có mấy chỗ gõ nhầm (kết quả số vẫn đúng):</p>
+<ul>
+<li>&quot;H(Contain Meat? = No) = −1/3·log2 1/3 − 2/3·log2 <strong>1/3</strong>&quot; và &quot;H(Healthy? = Yes) = −2/3·log2 <strong>1/3</strong> − 1/3·log2 1/3&quot;: số hạng 2/3 phải đi với <strong>log2 2/3</strong>.</li>
+<li>Ở nhánh Contains Meat = No, đáp án ghi &quot;H(Healthy? = Yes) = 0, H(Healthy? = No) = 0&quot;. Đúng là <strong>H(Healthy = Yes) = 1</strong> (món 4 No, món 5 Yes) và H(Healthy = No) = 0, nên AE = 2/3·1 + 1/3·0 = 0.667 như dòng tiếp theo của đáp án.</li>
+<li>IG = 0.918 − 0.667 = 0.251 là trừ hai số <strong>đã làm tròn</strong>; không làm tròn giữa chừng thì ra 0.2516 ≈ <strong>0.252</strong>. Ghi số nào cũng được, nhưng nên ghi rõ phép trừ.</li>
+</ul>
+<p><span class="flag tip">Mẹo</span> Đề yêu cầu &quot;write down the formula (with terms replaced by specific numbers) and the result&quot;: mỗi H, AE, IG phải có <strong>biểu thức đã thay số</strong>, không chỉ ghi kết quả. Năm nay công thức ID3 có ở trang cuối đề.</p>
+<p><strong>Tự kiểm tra:</strong></p>
+<ol>
+<li>Hai cây ở hình có phân loại giống nhau với mọi món (mọi tổ hợp Yes/No của 3 thuộc tính) không?<details class="ans"><summary>Đáp án</summary>Có. Cả hai cây đều cho Yes khi Contains Meat = No và (Spicy = Yes hoặc Healthy = No), cho No trong mọi trường hợp còn lại. Cùng một hàm: Recommended = ¬Meat ∧ (Spicy ∨ ¬Healthy).</details></li>
+</ol>
+<h3 id="m8-10">8.10. Q9–Q10 – RL và UCT (bonus 1đ)</h3>
+<p><strong>Q9 – đáp án của cô:</strong> <strong>policy</strong>, <strong>reward signal</strong>, <strong>value</strong>.</p>
+<p><strong>Giải thích:</strong></p>
+<ul>
+<li><strong>Policy</strong> π quyết định agent chọn action nào ở mỗi state, nên là thành phần cốt lõi của agent.</li>
+<li>Agent chỉnh policy dựa vào <strong>reward signal</strong>: con số tức thời môi trường trả về sau mỗi bước.</li>
+<li>&quot;Most valuable states&quot;, &quot;long-term rewards&quot; → <strong>value</strong>: kỳ vọng tổng reward dài hạn khi xuất phát từ một state (và theo một policy).</li>
+<li>Hai từ thừa: <strong>expected return</strong> dễ nhầm với value (value <strong>chính là</strong> expected return tính từ một state), nhưng câu nói &quot;states with the highest ___&quot; cần một thuộc tính của state, nên là value. <strong>Action space</strong> là tập action, không hợp ô nào.</li>
+</ul>
+<p><strong>Q10:</strong> đáp án gốc <strong>không có lời giải</strong> cho câu này (chỉ có đề). Lời giải mẫu bám đúng yêu cầu dùng Q, N, ln N(v):</p>
+<ul>
+<li><strong>Exploitation – vế Q(vᵢ)/N(vᵢ):</strong> reward trung bình mỗi lần đi qua vᵢ. Con nào cho kết quả trung bình cao thì vế này lớn, nên được chọn lại: tận dụng điều đã biết là tốt.</li>
+<li><strong>Exploration – vế C·√( ln N(v) / N(vᵢ) ):</strong><ul>
+<li>N(vᵢ) nằm ở <strong>mẫu</strong>: con ít được thăm có vế này lớn, nên được ưu tiên thử. Mỗi lần chọn vᵢ, N(vᵢ) tăng và vế này giảm.</li>
+<li>N(v) (số lần thăm cha) nằm ở <strong>tử</strong>, trong ln. Mỗi lần đi qua cha mà <strong>không</strong> chọn vᵢ, N(v) tăng còn N(vᵢ) giữ nguyên, nên vế này của vᵢ tăng dần. Con bị bỏ quên lâu cuối cùng sẽ được thử lại.</li>
+<li>ln tăng <strong>chậm</strong> nên khi N(v) lớn, phần thưởng khám phá tăng rất chậm. Thuật toán dần tập trung vào con tốt nhất nhưng không bao giờ bỏ hẳn con khác.</li>
+</ul>
+</li>
+<li><strong>N(vᵢ) = 0</strong> → vế exploration là ∞ → con chưa thăm luôn được thử trước.</li>
+<li><strong>C</strong> cân bằng hai vế: C lớn thì khám phá nhiều; C = 0 thì chỉ còn exploitation (tham lam thuần).</li>
+<li><strong>Kết:</strong> chọn con có UCT lớn nhất nghĩa là chọn con <strong>vừa có trung bình cao vừa còn ít thông tin</strong>. Đó chính là cách UCT giải thế lưỡng nan exploitation – exploration.</li>
+</ul>
+<p><span class="flag tip">Mẹo</span> Công thức trong đề dùng <strong>Q(vᵢ)/N(vᵢ) (trung bình)</strong>, khớp với định nghĩa Vᵢ = tᵢ/nᵢ của slide 28 mà mục 1.4 đã ghi chú (slide 37 và Review Exercise 02 lại thế tổng t). Đây là thêm một bằng chứng nên dùng <strong>trung bình</strong> khi đi thi, và vẫn nhớ ghi rõ công thức mình dùng.</p>
+<h3 id="m8-11">8.11. Tổng hợp chỗ đáp án gốc sai và bài học từ đề năm trước</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Câu</th>
+  <th>Đáp án gốc</th>
+  <th>Nên viết</th>
+  <th>Loại lỗi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>Q3</td>
+  <td>&quot;E is given in KB… Thus, A is proved&quot;; &quot;level-4s E and B&quot;</td>
+  <td>&quot;…cùng B, thus C is proved&quot;; E, B ở cấp 3</td>
+  <td>gõ nhầm</td>
+</tr>
+<tr>
+  <td>Q4</td>
+  <td>P(+g) = 0.5 trong khi đề ghi &quot;more than 50%&quot;</td>
+  <td>ghi rõ giả thiết P(+g) = 0.5</td>
+  <td>đề không chặt</td>
+</tr>
+<tr>
+  <td>Q5a</td>
+  <td>&quot;Democratician&quot;, thiếu ý &quot;not both&quot;</td>
+  <td>&quot;either a Republican or a Democrat, but not both&quot;</td>
+  <td>diễn đạt</td>
+</tr>
+<tr>
+  <td>Q5b</td>
+  <td>¬∃y VotedAgainst(Musk, y)</td>
+  <td>¬∃y VotedAgainst(y, Musk)</td>
+  <td><strong>sai nghĩa</strong></td>
+</tr>
+<tr>
+  <td>Q5c</td>
+  <td>phủ định kết luận ¬Republican(x), ¬Democrat(x); {x/Trump} ở bước 8</td>
+  <td>¬Republican(Trump), ¬Democrat(Trump); {x/Trump} ở bước 6</td>
+  <td><strong>sai nguyên tắc</strong></td>
+</tr>
+<tr>
+  <td>Q7</td>
+  <td>w47 = &quot;0220&quot;</td>
+  <td>0.221</td>
+  <td>sai số</td>
+</tr>
+<tr>
+  <td>Q8</td>
+  <td>log2 1/3 thay cho log2 2/3; H(Healthy = Yes) = 0 ở nhánh Meat = No; IG 0.251</td>
+  <td>log2 2/3; H = 1; 0.252 nếu không làm tròn giữa chừng</td>
+  <td>gõ nhầm</td>
+</tr>
+<tr>
+  <td>Q10</td>
+  <td>không có lời giải</td>
+  <td>xem 8.10</td>
+  <td>thiếu</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Bài học:</strong></p>
+<ol>
+<li><strong>Cấu trúc:</strong> mỗi chủ đề một câu, 1–1.5 điểm. Ba câu tính số (BN, MLP, ID3) chiếm 4.5 điểm; logic (BC, FOL) chiếm 2.5 điểm. Đây đúng là nhóm &quot;Rất cao&quot; trong bảng ưu tiên 0.1.</li>
+<li><strong>Bẫy đọc đề:</strong> thứ tự đối số của predicate (Q5b); &quot;ties in alphabetical order&quot; (Q1); &quot;chỉ cần chỉ ra một chỗ vi phạm&quot; (Q1c); &quot;không cần giải thích&quot; ở MLP nhưng &quot;phải thay số&quot; ở ID3.</li>
+<li><strong>Điểm dễ mất oan:</strong> quên w0 ở perceptron (mất một nửa); phủ định kết luận không ground (Q5c); làm tròn giữa chừng ở MLP.</li>
+<li><strong>Năm nay khác năm ngoái:</strong> search không có câu chạy tay (kiểu Q1a sẽ không ra, Q1b, Q1c và Q2 vẫn có thể); có CSP thiên về tư duy; công thức ID3, MLP cho sẵn ở trang cuối đề.</li>
+</ol>
+<ul>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Đề 2024–25 (phần 8): làm đủ 10 câu trong 100 phút không nhìn lời giải, rồi so với 8.2–8.10</li>
 </ul>
 
   </main>

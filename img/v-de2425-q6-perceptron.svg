@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-label="Q6: perceptron với x0 = 1, trọng số w0 = 0.5, w1 = -1, w2 = 1, hàm step. Bên phải: 4 điểm, chỉ (1, 0) cho 0; đường thẳng -x1 + x2 + 0.5 = 0 tách điểm này khỏi 3 điểm còn lại.">
+<rect width="760" height="300" fill="#ffffff"/>
+
+<rect x="30.3" y="55.5" width="59.5" height="28.9" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="60.0" y="74.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">x₀ = 1</text>
+<line x1="93.6" y1="71.8" x2="215.8" y2="132.9" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="223.2,136.6 212.9,136.6 217.0,128.4" fill="#0b0b10"/>
+<rect x="131.3" y="87.8" width="54.1" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="158.4" y="100.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">w₀ = 0.5</text>
+<rect x="42.4" y="135.6" width="35.1" height="28.9" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="60.0" y="154.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">x₁</text>
+<line x1="94.0" y1="150.0" x2="211.8" y2="150.0" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="220.0,150.0 210.8,154.6 210.8,145.4" fill="#0b0b10"/>
+<rect x="130.3" y="133.7" width="53.3" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="157.0" y="146.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">w₁ = −1</text>
+<rect x="42.4" y="215.6" width="35.1" height="28.9" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="60.0" y="234.2" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">x₂</text>
+<line x1="93.6" y1="228.2" x2="215.8" y2="167.1" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="223.2,163.4 217.0,171.6 212.9,163.4" fill="#0b0b10"/>
+<rect x="137.0" y="179.5" width="42.7" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="158.4" y="191.8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">w₂ = 1</text>
+<circle cx="250.0" cy="150.0" r="30" fill="#e8f0fc" stroke="#0b0b10" stroke-width="1.8"/>
+<text x="250.0" y="158.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" text-anchor="middle" font-weight="bold" fill="#0b0b10">Σ</text>
+<line x1="282.0" y1="150.0" x2="309.8" y2="150.0" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="318.0,150.0 308.8,154.6 308.8,145.4" fill="#0b0b10"/>
+<rect x="320.0" y="128.0" width="46.0" height="44.0" rx="4" fill="#ffffff" stroke="#0b0b10" stroke-width="1.6"/>
+<path d="M 328 160 L 343 160 L 343 140 L 358 140" stroke="#0b0b10" stroke-width="2" fill="none"/>
+<line x1="368.0" y1="150.0" x2="391.8" y2="150.0" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="400.0,150.0 390.8,154.6 390.8,145.4" fill="#0b0b10"/>
+<text x="412.0" y="155.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="start" font-weight="bold" fill="#0b0b10">y</text>
+<text x="250.0" y="210.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#5b6270">y = 1 nếu 0.5 − x₁ + x₂ &gt; 0</text>
+<path d="M 590.0 250 L 707.0 250 L 707.0 133.0 Z" stroke="none" stroke-width="0" fill="#fdecea"/>
+<line x1="490.0" y1="250.0" x2="717.6" y2="250.0" stroke="#5b6270" stroke-width="1.2"/>
+<polygon points="725.0,250.0 716.6,254.2 716.6,245.8" fill="#5b6270"/>
+<line x1="500.0" y1="260.0" x2="500.0" y2="32.4" stroke="#5b6270" stroke-width="1.2"/>
+<polygon points="500.0,25.0 504.2,33.4 495.8,33.4" fill="#5b6270"/>
+<text x="733.0" y="255.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="normal" fill="#0b0b10">x₁</text>
+<text x="484.0" y="34.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="normal" fill="#0b0b10">x₂</text>
+<line x1="590.0" y1="250.0" x2="707.0" y2="133.0" stroke="#c0392b" stroke-width="2.2" stroke-dasharray="6 4"/>
+<circle cx="500.0" cy="250.0" r="9" fill="#00804a" stroke="#00804a" stroke-width="1"/>
+<text x="486.0" y="268.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#5b6270">(0,0)→1</text>
+<circle cx="500.0" cy="70.0" r="9" fill="#00804a" stroke="#00804a" stroke-width="1"/>
+<text x="486.0" y="60.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#5b6270">(0,1)→1</text>
+<circle cx="680.0" cy="250.0" r="9" fill="#ffffff" stroke="#c0392b" stroke-width="2.6"/>
+<text x="680.0" y="276.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#c0392b">(1,0)→0</text>
+<circle cx="680.0" cy="70.0" r="9" fill="#00804a" stroke="#00804a" stroke-width="1"/>
+<text x="696.0" y="60.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#5b6270">(1,1)→1</text>
+<text x="521.6" y="151.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#c0392b">đường đỏ: −x₁ + x₂ + 0.5 = 0</text>
+<text x="521.6" y="169.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#c0392b">vùng tô: z &lt; 0 → y = 0</text>
+</svg>
