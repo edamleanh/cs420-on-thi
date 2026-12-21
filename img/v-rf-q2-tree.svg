@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="360" viewBox="0 0 760 360" role="img" aria-label="Cây ID3 câu 2: gốc Taste. Tart cho Citrus (mẫu 6, 7, 8). Sweet xét Color: Green cho Berry (mẫu 3), Yellow cho Tropical (mẫu 4, 5), Red xét Season: Summer cho Berry (mẫu 1), Winter cho Tropical (mẫu 2).">
+<rect width="760" height="360" fill="#ffffff"/>
+
+<rect x="359.6" y="17.4" width="80.7" height="45.1" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="400.0" y="36.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Taste?</text>
+<text x="400.0" y="53.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">IG = 0.954</text>
+<rect x="229.6" y="105.4" width="80.7" height="45.1" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="270.0" y="124.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Color?</text>
+<text x="270.0" y="141.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">IG = 0.571</text>
+<rect x="561.7" y="105.4" width="76.6" height="45.1" rx="14" fill="#e3f6ec" stroke="#00804a" stroke-width="1.5"/>
+<text x="600.0" y="124.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Citrus</text>
+<text x="600.0" y="141.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 6, 7, 8</text>
+<rect x="60.8" y="195.4" width="58.4" height="45.1" rx="14" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="90.0" y="214.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Berry</text>
+<text x="90.0" y="231.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 3</text>
+<rect x="202.4" y="195.4" width="135.2" height="45.1" rx="6" fill="#f4f5f7" stroke="#0b0b10" stroke-width="1.5"/>
+<text x="270.0" y="214.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Season?</text>
+<text x="270.0" y="231.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">IG = 1 (hoà Texture)</text>
+<rect x="409.9" y="195.4" width="80.2" height="45.1" rx="14" fill="#fff3c4" stroke="#b7791f" stroke-width="1.5"/>
+<text x="450.0" y="214.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Tropical</text>
+<text x="450.0" y="231.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 4, 5</text>
+<rect x="150.8" y="287.4" width="58.4" height="45.1" rx="14" fill="#fdecea" stroke="#c0392b" stroke-width="1.5"/>
+<text x="180.0" y="306.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Berry</text>
+<text x="180.0" y="323.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 1</text>
+<rect x="319.9" y="287.4" width="80.2" height="45.1" rx="14" fill="#fff3c4" stroke="#b7791f" stroke-width="1.5"/>
+<text x="360.0" y="306.1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">Tropical</text>
+<text x="360.0" y="323.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#5b6270">mẫu 2</text>
+<line x1="400.0" y1="62.6" x2="277.6" y2="102.9" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="270.0,105.4 277.1,98.4 280.0,106.9" fill="#0b0b10"/>
+<rect x="314.2" y="75.7" width="41.6" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="335.0" y="88.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Sweet</text>
+<line x1="400.0" y1="62.6" x2="592.2" y2="103.8" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="600.0,105.4 590.3,108.0 592.1,99.2" fill="#0b0b10"/>
+<rect x="482.6" y="75.7" width="34.9" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="500.0" y="88.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Tart</text>
+<line x1="270.0" y1="150.6" x2="97.8" y2="193.5" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="90.0,195.4 97.6,188.9 99.8,197.6" fill="#0b0b10"/>
+<rect x="159.2" y="164.7" width="41.6" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="180.0" y="177.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Green</text>
+<line x1="270.0" y1="150.6" x2="270.0" y2="187.4" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="270.0,195.4 265.5,186.4 274.5,186.4" fill="#0b0b10"/>
+<rect x="255.9" y="164.7" width="28.1" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="270.0" y="177.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Red</text>
+<line x1="270.0" y1="150.6" x2="442.2" y2="193.5" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="450.0,195.4 440.2,197.6 442.4,188.9" fill="#0b0b10"/>
+<rect x="335.8" y="164.7" width="48.4" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="360.0" y="177.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Yellow</text>
+<line x1="270.0" y1="240.6" x2="187.1" y2="283.8" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="180.0,287.4 185.9,279.3 190.1,287.3" fill="#0b0b10"/>
+<rect x="200.8" y="255.7" width="48.4" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="225.0" y="268.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Summer</text>
+<line x1="270.0" y1="240.6" x2="352.9" y2="283.8" stroke="#0b0b10" stroke-width="1.5"/>
+<polygon points="360.0,287.4 349.9,287.3 354.1,279.3" fill="#0b0b10"/>
+<rect x="290.8" y="255.7" width="48.4" height="16.9" rx="3" fill="#ffffff" stroke="none" stroke-width="0"/>
+<text x="315.0" y="268.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f5fbf">Winter</text>
+<text x="470.0" y="296.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#5b6270">Season = AllYear: nhánh này không có mẫu,</text>
+<text x="470.0" y="314.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#5b6270">lá lấy đa số của nút cha (đang hoà</text>
+<text x="470.0" y="332.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#5b6270">Berry/Tropical, xem giải thích)</text>
+</svg>
