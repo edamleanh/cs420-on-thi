@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="Đáp án RE05 câu 4a: a (metastatic cancer) trỏ vào b (serum calcium) và c (brain tumor); b và c cùng trỏ vào d (coma); c trỏ vào e (severe headaches).">
+<rect width="840" height="300" fill="#ffffff"/>
+
+<line x1="364.1" y1="62.2" x2="273.3" y2="132.1" stroke="#0b0b10" stroke-width="1.7"/>
+<polygon points="266.6,137.2 271.2,127.7 277.0,135.2" fill="#0b0b10"/>
+<line x1="395.9" y1="62.2" x2="486.7" y2="132.1" stroke="#0b0b10" stroke-width="1.7"/>
+<polygon points="493.4,137.2 483.0,135.2 488.8,127.7" fill="#0b0b10"/>
+<line x1="265.9" y1="162.2" x2="356.7" y2="232.1" stroke="#0b0b10" stroke-width="1.7"/>
+<polygon points="363.4,237.2 353.0,235.2 358.8,227.7" fill="#0b0b10"/>
+<line x1="494.1" y1="162.2" x2="403.3" y2="232.1" stroke="#0b0b10" stroke-width="1.7"/>
+<polygon points="396.6,237.2 401.2,227.7 407.0,235.2" fill="#0b0b10"/>
+<line x1="525.9" y1="162.2" x2="616.7" y2="232.1" stroke="#0b0b10" stroke-width="1.7"/>
+<polygon points="623.4,237.2 613.0,235.2 618.8,227.7" fill="#0b0b10"/>
+<circle cx="380.0" cy="50.0" r="20" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="380.0" y="55.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b0b10">a</text>
+<circle cx="250.0" cy="150.0" r="20" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="250.0" y="155.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b0b10">b</text>
+<circle cx="510.0" cy="150.0" r="20" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="510.0" y="155.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b0b10">c</text>
+<circle cx="380.0" cy="250.0" r="20" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="380.0" y="255.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b0b10">d</text>
+<circle cx="640.0" cy="250.0" r="20" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="640.0" y="255.6" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" text-anchor="middle" font-weight="bold" fill="#0b0b10">e</text>
+<text x="408.0" y="46.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#0b0b10">metastatic cancer   P(a) = 0.2</text>
+<text x="222.0" y="140.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#0b0b10">serum calcium</text>
+<text x="222.0" y="158.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#5b6270">P(b|a)=0.8, P(b|¬a)=0.2</text>
+<text x="538.0" y="140.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#0b0b10">brain tumor</text>
+<text x="538.0" y="158.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#5b6270">P(c|a)=0.2, P(c|¬a)=0.05</text>
+<text x="352.0" y="246.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="end" font-weight="normal" fill="#0b0b10">coma</text>
+<text x="352.0" y="264.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#5b6270">P(d|b,c)=P(d|b,¬c)=P(d|¬b,c)=0.8;  P(d|¬b,¬c)=0.05</text>
+<text x="668.0" y="246.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#0b0b10">headaches</text>
+<text x="668.0" y="264.0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#5b6270">P(e|c)=0.8, P(e|¬c)=0.6</text>
+</svg>

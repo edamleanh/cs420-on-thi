@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Đề RE05 câu 2: năm mạng Bayes cần viết biểu thức tích. (a) A, B, C cùng trỏ vào D. (b) A trỏ vào B và D, B trỏ vào C, C trỏ vào D. (c) A và B trỏ vào C, B và C trỏ vào D. (d) đủ 6 cạnh theo thứ tự A, B, C, D. (e) A trỏ vào B và C, B và C trỏ vào D.">
+<rect width="900" height="200" fill="#ffffff"/>
+
+<line x1="43.9" y1="74.5" x2="76.3" y2="127.6" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="80.6,134.6 71.9,129.2 79.7,124.4" fill="#0b0b10"/>
+<line x1="90.0" y1="77.0" x2="90.0" y2="123.8" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="90.0,132.0 85.4,122.8 94.6,122.8" fill="#0b0b10"/>
+<line x1="136.1" y1="74.5" x2="103.7" y2="127.6" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="99.4,134.6 100.3,124.4 108.1,129.2" fill="#0b0b10"/>
+<circle cx="35.0" cy="60.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="35.0" y="64.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">A</text>
+<circle cx="90.0" cy="60.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="90.0" y="64.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">B</text>
+<circle cx="145.0" cy="60.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="145.0" y="64.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">C</text>
+<circle cx="90.0" cy="150.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="90.0" y="154.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">D</text>
+<text x="90.0" y="21.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f5fbf">(a)</text>
+<line x1="242.0" y1="60.0" x2="288.8" y2="60.0" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="297.0,60.0 287.8,64.6 287.8,55.4" fill="#0b0b10"/>
+<line x1="315.0" y1="77.0" x2="315.0" y2="123.8" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="315.0,132.0 310.4,122.8 319.6,122.8" fill="#0b0b10"/>
+<line x1="298.0" y1="150.0" x2="251.2" y2="150.0" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="243.0,150.0 252.2,145.4 252.2,154.6" fill="#0b0b10"/>
+<line x1="225.0" y1="77.0" x2="225.0" y2="123.8" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="225.0,132.0 220.4,122.8 229.6,122.8" fill="#0b0b10"/>
+<circle cx="225.0" cy="60.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="225.0" y="64.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">A</text>
+<circle cx="315.0" cy="60.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="315.0" y="64.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">B</text>
+<circle cx="315.0" cy="150.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="315.0" y="154.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">C</text>
+<circle cx="225.0" cy="150.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="225.0" y="154.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">D</text>
+<text x="270.0" y="21.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f5fbf">(b)</text>
+<line x1="405.0" y1="77.0" x2="405.0" y2="123.8" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="405.0,132.0 400.4,122.8 409.6,122.8" fill="#0b0b10"/>
+<line x1="483.0" y1="72.0" x2="423.5" y2="131.5" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="417.7,137.3 421.0,127.5 427.5,134.0" fill="#0b0b10"/>
+<line x1="495.0" y1="77.0" x2="495.0" y2="123.8" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="495.0,132.0 490.4,122.8 499.6,122.8" fill="#0b0b10"/>
+<line x1="422.0" y1="150.0" x2="468.8" y2="150.0" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="477.0,150.0 467.8,154.6 467.8,145.4" fill="#0b0b10"/>
+<circle cx="405.0" cy="60.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="405.0" y="64.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">A</text>
+<circle cx="495.0" cy="60.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="495.0" y="64.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">B</text>
+<circle cx="405.0" cy="150.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="405.0" y="154.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">C</text>
+<circle cx="495.0" cy="150.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="495.0" y="154.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">D</text>
+<text x="450.0" y="21.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f5fbf">(c)</text>
+<line x1="621.8" y1="67.4" x2="587.6" y2="129.5" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="583.7,136.7 584.1,126.5 592.1,130.9" fill="#0b0b10"/>
+<line x1="638.2" y1="67.4" x2="672.4" y2="129.5" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="676.3,136.7 667.9,130.9 675.9,126.5" fill="#0b0b10"/>
+<line x1="630.0" y1="69.5" x2="630.0" y2="88.8" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="630.0,97.0 625.4,87.8 634.6,87.8" fill="#0b0b10"/>
+<line x1="592.0" y1="152.5" x2="658.8" y2="152.5" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="667.0,152.5 657.8,157.1 657.8,147.9" fill="#0b0b10"/>
+<line x1="589.0" y1="142.9" x2="608.4" y2="129.8" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="615.1,125.1 610.1,134.1 604.9,126.5" fill="#0b0b10"/>
+<line x1="671.0" y1="142.9" x2="651.6" y2="129.8" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="644.9,125.1 655.1,126.5 649.9,134.1" fill="#0b0b10"/>
+<circle cx="630.0" cy="52.5" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="630.0" y="57.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">A</text>
+<circle cx="575.0" cy="152.5" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="575.0" y="157.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">B</text>
+<circle cx="685.0" cy="152.5" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="685.0" y="157.4" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">C</text>
+<circle cx="630.0" cy="115.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="630.0" y="119.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">D</text>
+<text x="630.0" y="21.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f5fbf">(d)</text>
+<line x1="798.0" y1="67.0" x2="778.5" y2="86.5" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="772.7,92.3 776.0,82.5 782.5,89.0" fill="#0b0b10"/>
+<line x1="822.0" y1="67.0" x2="841.5" y2="86.5" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="847.3,92.3 837.5,89.0 844.0,82.5" fill="#0b0b10"/>
+<line x1="772.0" y1="117.0" x2="791.5" y2="136.5" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="797.3,142.3 787.5,139.0 794.0,132.5" fill="#0b0b10"/>
+<line x1="848.0" y1="117.0" x2="828.5" y2="136.5" stroke="#0b0b10" stroke-width="1.6"/>
+<polygon points="822.7,142.3 826.0,132.5 832.5,139.0" fill="#0b0b10"/>
+<circle cx="810.0" cy="55.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="810.0" y="59.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">A</text>
+<circle cx="760.0" cy="105.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="760.0" y="109.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">B</text>
+<circle cx="860.0" cy="105.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="860.0" y="109.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">C</text>
+<circle cx="810.0" cy="155.0" r="17" fill="#e8f0fc" stroke="#1f5fbf" stroke-width="1.6"/>
+<text x="810.0" y="159.9" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#0b0b10">D</text>
+<text x="810.0" y="21.5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f5fbf">(e)</text>
+</svg>
