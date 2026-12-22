@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<title>Ôn cấp tốc CS420 – đêm trước ngày thi</title>
+<title>Ôn cấp tốc CS420 – thi 14:00 ngày 23/12</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -118,8 +118,8 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);paddin
 <header class="band">
   <div class="wrap">
     <p class="kicker"><a href="index.html">← Trang ôn chính</a> · CS420 · Ôn cấp tốc</p>
-    <h1>Đêm trước ngày thi: 23:00 → 07:00</h1>
-    <p class="lede">Học khoảng 4 tiếng, <b>ngủ đủ 3 tiếng</b>, sáng ôn 30 phút. Thứ tự đi theo điểm và độ dễ ăn điểm: <b>ID3 + MLP → Logic → BN → CSP → lý thuyết</b>. Bấm tên bài để mở đúng mục trên trang ôn chính; tick khi xong (lưu trên máy này).</p>
+    <h1>Thi lúc 14:00: lịch từ 06:45 sáng</h1>
+    <p class="lede">Lịch thi đã dời sang <b>14:00 chiều 23/12</b>. Thức trắng gần hết đêm nên <b>ngủ bù 3 tiếng trước</b>, dậy ôn lại phần nặng điểm bằng cách tự làm lại bài, ăn trưa, đọc tờ nhớ nhanh rồi đi thi. Bấm tên bài để mở đúng mục trên trang ôn chính; tick khi xong (lưu trên máy này).</p>
   </div>
 </header>
 
@@ -139,115 +139,58 @@ footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);paddin
       <li><b>Search chỉ hỏi lý thuyết</b>, không có câu chạy tay: đừng luyện trace A*, α-β.</li>
     </ul>
   </div>
-  <div class="warnbox"><b>Nếu bị trễ giờ:</b> cắt theo thứ tự GNN/RL → 9.9 → 2.3 → phần search. <b>Không cắt giấc ngủ</b> và không cắt Block 1–3 (ID3, MLP, logic, BN = 6.5 điểm).</div>
+  <div class="warnbox"><b>Nếu bị trễ giờ:</b> cắt Block C trước, rồi tới Block B. <b>Không cắt giấc ngủ</b> và giữ 15 phút đọc tờ nhớ nhanh trước khi đi. Đêm qua học rồi, sáng nay là <b>làm lại</b> chứ không học mới.</div>
 
   <h2 id="lich">Lịch theo giờ</h2>
 
-  <section class="block" data-s="0" data-e="10">
-    <div class="bhead"><span class="time">23:00–23:10</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Chuẩn bị</h3></div>
-    <ul class="tasks">
-      <li><input type="checkbox" id="t-prep1"><label for="t-prep1">Máy tính bỏ túi, giấy nháp, nước; tắt thông báo điện thoại</label><span class="min">3'</span></li>
-      <li><input type="checkbox" id="t-prep2"><label for="t-prep2">Xem bảng điểm và bảng lý thuyết/bài tập: <a href="index.html#m0-1">0.1</a></label><span class="min">7'</span></li>
-    </ul>
+  <section class="block" data-s="405" data-e="420">
+    <div class="bhead"><span class="time">06:45–07:00</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Chốt lại rồi đi ngủ</h3></div>
+    <ul class="tasks"><li><input type="checkbox" id="n-w1"><label for="n-w1">Ghi ra giấy 3–5 chỗ còn chưa chắc (để lúc dậy xem lại trước)</label><span class="min">5'</span></li><li><input type="checkbox" id="n-w2"><label for="n-w2">Đặt <b>2 báo thức</b> 10:00 và 10:05, để điện thoại xa giường</label><span class="min"></span></li></ul>
   </section>
 
-  <section class="block" data-s="10" data-e="70">
-    <div class="bhead"><span class="time">23:10–00:10</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block 1 · ID3 + MLP</h3><span class="pts">2.5 điểm · công thức cho sẵn</span></div>
-    <p class="goal">Điểm dễ lấy nhất. Mục tiêu: trình bày bảng H–AE–IG trơn tru, làm một vòng forward + backprop có bias không sai dấu.</p>
-    <ul class="tasks">
-      <li><input type="checkbox" id="t-b1a"><label for="t-b1a">Lướt cách trình bày ID3 và 2 trường hợp đặc biệt (hết mẫu, hết thuộc tính): <a href="index.html#m5-3">5.3</a></label><span class="min">5'</span></li>
-      <li><input type="checkbox" id="t-b1b"><label for="t-b1b">ID3 món ăn, đề thật 2024–25: <a href="index.html#m8-8">8.8</a></label><span class="min">15'</span></li>
-      <li><input type="checkbox" id="t-b1c"><label for="t-b1c">ID3 ba lớp (trái cây), đúng dạng đề cương: <a href="index.html#m9-3">9.3</a></label><span class="min">20'</span></li>
-      <li><input type="checkbox" id="t-b1d"><label for="t-b1d">MLP forward + cập nhật cả weight và bias: <a href="index.html#m9-11">9.11</a></label><span class="min">20'</span></li>
-    </ul>
-    <p class="skip"><b>Dư giờ mới làm:</b> MLP đề thật <a href="index.html#m8-7">8.7</a>, ID3 Federer <a href="index.html#m5-8">5.8</a>.</p>
+  <section class="block sleep" data-s="420" data-e="600">
+    <div class="bhead"><span class="time">07:00–10:00</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Ngủ bù 3 tiếng (2 chu kỳ 90 phút)</h3></div>
+    <p class="goal">Ngủ giúp nhớ những gì học đêm qua. Đừng học thêm lúc này.</p>
   </section>
 
-  <section class="block" data-s="70" data-e="130">
-    <div class="bhead"><span class="time">00:10–01:10</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block 2 · Logic: CNF, resolution, FC/BC, MGU</h3><span class="pts">2.5 điểm</span></div>
-    <p class="goal">Resolution refutation chắc chắn có (1 điểm). Đánh số mọi mệnh đề, ghi "từ i &amp; j, θ = …".</p>
-    <ul class="tasks">
-      <li><input type="checkbox" id="t-b2a"><label for="t-b2a">Nhớ lại CNF: PL 4 bước <a href="index.html#m3-2">3.2</a>, FOL 6 bước + Skolem <a href="index.html#m4-5">4.5 a</a></label><span class="min">8'</span></li>
-      <li><input type="checkbox" id="t-b2b"><label for="t-b2b">Heads/Tails: biểu diễn, CNF, resolution: <a href="index.html#m9-4">9.4</a></label><span class="min">12'</span></li>
-      <li><input type="checkbox" id="t-b2c"><label for="t-b2c">"Scrooge": FOL → CNF → resolution có unifier: <a href="index.html#m9-5">9.5</a></label><span class="min">15'</span></li>
-      <li><input type="checkbox" id="t-b2d"><label for="t-b2d">FOL → CNF có Skolem function: <a href="index.html#m9-7">9.7</a></label><span class="min">8'</span></li>
-      <li><input type="checkbox" id="t-b2e"><label for="t-b2e">Forward &amp; backward chaining: <a href="index.html#m9-8">9.8</a></label><span class="min">10'</span></li>
-      <li><input type="checkbox" id="t-b2f"><label for="t-b2f">MGU + occurs check, Quiz 02: <a href="index.html#m4-2">4.2 d</a></label><span class="min">7'</span></li>
-    </ul>
-    <p class="skip"><b>Dư giờ:</b> FOL đề thật <a href="index.html#m8-6">8.6</a>, BC đề thật <a href="index.html#m8-4">8.4</a>. DPLL chỉ cần nhớ thứ tự trong tờ nhớ nhanh.</p>
+  <section class="block" data-s="600" data-e="620">
+    <div class="bhead"><span class="time">10:00–10:20</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Dậy, rửa mặt, ăn sáng</h3></div>
+    <ul class="tasks"><li><input type="checkbox" id="n-m1"><label for="n-m1">Ăn nhẹ, uống nước; xem lại tờ giấy "chỗ chưa chắc"</label><span class="min">20'</span></li></ul>
   </section>
 
-  <section class="block" data-s="130" data-e="140">
-    <div class="bhead"><span class="time">01:10–01:20</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Nghỉ 10 phút</h3></div>
-    <p class="goal">Đứng dậy, uống nước, rời màn hình. Không lướt mạng xã hội.</p>
+  <section class="block" data-s="620" data-e="680">
+    <div class="bhead"><span class="time">10:20–11:20</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block A · Làm lại ID3 + MLP</h3><span class="pts">2.5 điểm</span></div>
+    <p class="goal">Mục tiêu: tự làm ra đúng số, không nhìn lời giải.</p>
+    <ul class="tasks"><li><input type="checkbox" id="n-a1"><label for="n-a1">ID3 ba lớp, che lời giải tự làm: <a href="index.html#m9-3">9.3</a></label><span class="min">25'</span></li><li><input type="checkbox" id="n-a2"><label for="n-a2">MLP forward + backprop có bias: <a href="index.html#m9-11">9.11</a></label><span class="min">20'</span></li><li><input type="checkbox" id="n-a3"><label for="n-a3">ID3 món ăn: tính lại bảng gốc, so kết quả <a href="index.html#m8-8">8.8</a></label><span class="min">15'</span></li></ul>
   </section>
 
-  <section class="block" data-s="140" data-e="180">
-    <div class="bhead"><span class="time">01:20–02:00</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block 3 · Bayesian network</h3><span class="pts">1.5 điểm</span></div>
-    <p class="goal">Joint = tích CPT; tính bằng enumeration + Bayes; nhận ra độc lập có điều kiện để rút gọn.</p>
-    <ul class="tasks">
-      <li><input type="checkbox" id="t-b3a"><label for="t-b3a">Đọc phần in đậm: định nghĩa, độc lập có điều kiện, enumeration: <a href="index.html#m5-1">5.1 b–d</a></label><span class="min">8'</span></li>
-      <li><input type="checkbox" id="t-b3b"><label for="t-b3b">BN nông trại, đề thật: dựng mạng, CPT, tính xác suất: <a href="index.html#m8-5">8.5</a></label><span class="min">15'</span></li>
-      <li><input type="checkbox" id="t-b3c"><label for="t-b3c">Causal và diagnostic inference: <a href="index.html#m9-10">9.10</a></label><span class="min">10'</span></li>
-      <li><input type="checkbox" id="t-b3d"><label for="t-b3d">Joint và số tham số CPT: <a href="index.html#m9-9">9.9</a></label><span class="min">7'</span></li>
-    </ul>
+  <section class="block" data-s="680" data-e="720">
+    <div class="bhead"><span class="time">11:20–12:00</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block B · Logic + BN</h3><span class="pts">4 điểm</span></div>
+    <ul class="tasks"><li><input type="checkbox" id="n-b1"><label for="n-b1">Resolution có unifier: <a href="index.html#m9-5">9.5</a></label><span class="min">15'</span></li><li><input type="checkbox" id="n-b2"><label for="n-b2">FC/BC, ghi đủ nhánh thất bại: <a href="index.html#m9-8">9.8</a></label><span class="min">10'</span></li><li><input type="checkbox" id="n-b3"><label for="n-b3">BN nông trại: <a href="index.html#m8-5">8.5</a></label><span class="min">15'</span></li></ul>
   </section>
 
-  <section class="block" data-s="180" data-e="210">
-    <div class="bhead"><span class="time">02:00–02:30</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block 4 · CSP</h3><span class="pts">1 điểm · thiên về tư duy</span></div>
-    <p class="goal">Mô hình hoá (biến, miền, ràng buộc), giải thích vì sao MRV/Degree/LCV chọn vậy, FC bỏ sót gì so với AC-3.</p>
-    <ul class="tasks">
-      <li><input type="checkbox" id="t-b4a"><label for="t-b4a">Lướt phần in đậm lý thuyết CSP: <a href="index.html#m2-1">2.1</a></label><span class="min">10'</span></li>
-      <li><input type="checkbox" id="t-b4b"><label for="t-b4b">Câu hỏi tư duy CSP (đúng kiểu đề): <a href="index.html#m2-5">2.5</a></label><span class="min">15'</span></li>
-      <li><input type="checkbox" id="t-b4c"><label for="t-b4c">Xem lời giải bài tô màu: <a href="index.html#m2-3">2.3</a></label><span class="min">5'</span></li>
-    </ul>
+  <section class="block" data-s="720" data-e="760">
+    <div class="bhead"><span class="time">12:00–12:40</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Ăn trưa, nghỉ</h3></div>
+    <p class="goal">Ăn vừa phải, không quá no để khỏi buồn ngủ lúc thi. Có thể chợp mắt 15 phút.</p>
   </section>
 
-  <section class="block" data-s="210" data-e="245">
-    <div class="bhead"><span class="time">02:30–03:05</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block 5 · Lý thuyết nhanh: search, CNN, GNN, RL</h3><span class="pts">1 + 1.5 điểm</span></div>
-    <ul class="tasks">
-      <li><input type="checkbox" id="t-b5a"><label for="t-b5a">Search: bảng tính chất <a href="index.html#m1-1">1.1 f</a> + admissible/consistent <a href="index.html#m1-2">1.2 a</a></label><span class="min">8'</span></li>
-      <li><input type="checkbox" id="t-b5b"><label for="t-b5b">α-β, expectimax, MCTS: đọc phần in đậm <a href="index.html#m1-4">1.4</a></label><span class="min">4'</span></li>
-      <li><input type="checkbox" id="t-b5c"><label for="t-b5c">Kết hợp hai heuristic admissible: <a href="index.html#m8-3">8.3</a></label><span class="min">3'</span></li>
-      <li><input type="checkbox" id="t-b5d"><label for="t-b5d">CNN: 2 công thức (tờ nhớ nhanh) rồi làm <a href="index.html#m9-12">9.12</a></label><span class="min">10'</span></li>
-      <li><input type="checkbox" id="t-b5e"><label for="t-b5e">GNN: câu hỏi cuối <a href="index.html#m7-1">7.1</a>; RL: câu hỏi cuối <a href="index.html#m7-2">7.2</a></label><span class="min">10'</span></li>
-    </ul>
+  <section class="block" data-s="760" data-e="795">
+    <div class="bhead"><span class="time">12:40–13:15</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block C · CSP + lý thuyết nhanh</h3><span class="pts">3.5 điểm</span></div>
+    <ul class="tasks"><li><input type="checkbox" id="n-c1"><label for="n-c1">Câu hỏi tư duy CSP: <a href="index.html#m2-5">2.5</a></label><span class="min">12'</span></li><li><input type="checkbox" id="n-c2"><label for="n-c2">CNN đếm tham số: <a href="index.html#m9-12">9.12</a></label><span class="min">8'</span></li><li><input type="checkbox" id="n-c3"><label for="n-c3">Search, GNN, RL: đọc trong <a href="#nho-nhanh">tờ nhớ nhanh</a></label><span class="min">15'</span></li></ul>
   </section>
 
-  <section class="block" data-s="245" data-e="255">
-    <div class="bhead"><span class="time">03:05–03:15</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Tự viết tờ nhớ nhanh</h3></div>
-    <ul class="tasks">
-      <li><input type="checkbox" id="t-sheet"><label for="t-sheet">Không nhìn, viết ra giấy: công thức CNN, các bước CNF, 3 mẫu độc lập BN, MRV/Degree/LCV, bảng search. Rồi so với <a href="#nho-nhanh">tờ nhớ nhanh</a> bên dưới</label><span class="min">10'</span></li>
-    </ul>
+  <section class="block" data-s="795" data-e="810">
+    <div class="bhead"><span class="time">13:15–13:30</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Tờ nhớ nhanh + bẫy</h3></div>
+    <ul class="tasks"><li><input type="checkbox" id="n-d1"><label for="n-d1">Đọc <a href="#nho-nhanh">tờ nhớ nhanh</a> và <a href="#bay">bẫy hay mất điểm</a></label><span class="min">15'</span></li></ul>
   </section>
 
-  <section class="block sleep" data-s="255" data-e="435">
-    <div class="bhead"><span class="time">03:15–06:15</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Ngủ 3 tiếng (2 chu kỳ 90 phút)</h3></div>
-    <ul class="tasks">
-      <li><input type="checkbox" id="t-alarm"><label for="t-alarm">Đặt <b>2 báo thức</b>: 06:15 và 06:20. Để điện thoại xa giường</label><span class="min"></span></li>
-    </ul>
-    <p class="goal">Ngủ giúp não ghi nhớ phần vừa học. Thức thêm sẽ mất nhiều hơn được: đừng học tiếp.</p>
+  <section class="block" data-s="810" data-e="840">
+    <div class="bhead"><span class="time">13:30–14:00</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Đi thi</h3></div>
+    <ul class="tasks"><li><input type="checkbox" id="n-e1"><label for="n-e1">Mang máy tính bỏ túi (còn pin), bút, thẻ sinh viên</label><span class="min"></span></li><li><input type="checkbox" id="n-e2"><label for="n-e2">Vào phòng: lật <b>trang cuối đề</b> xem công thức ID3, MLP; làm câu chắc điểm trước</label><span class="min"></span></li></ul>
+    <p class="skip">Đường đi xa hơn 20 phút thì cắt bớt Block C cho kịp.</p>
   </section>
 
-  <section class="block" data-s="435" data-e="465">
-    <div class="bhead"><span class="time">06:15–06:45</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Sáng: ôn 15 phút rồi đi</h3></div>
-    <ul class="tasks">
-      <li><input type="checkbox" id="t-m1"><label for="t-m1">Rửa mặt, ăn nhẹ, uống nước</label><span class="min">10'</span></li>
-      <li><input type="checkbox" id="t-m2"><label for="t-m2">Đọc <a href="#nho-nhanh">tờ nhớ nhanh</a> + <a href="#bay">bẫy hay mất điểm</a></label><span class="min">15'</span></li>
-      <li><input type="checkbox" id="t-m3"><label for="t-m3">Mang: máy tính bỏ túi (còn pin), bút, thẻ sinh viên</label><span class="min">5'</span></li>
-    </ul>
-  </section>
-
-  <section class="block" data-s="465" data-e="480">
-    <div class="bhead"><span class="time">06:45–07:00</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Vào phòng thi</h3></div>
-    <ul class="tasks">
-      <li><input type="checkbox" id="t-e1"><label for="t-e1">Lật <b>trang cuối đề</b> xem công thức ID3, MLP và ký hiệu (δ, dấu khi cập nhật) trước khi tính</label><span class="min"></span></li>
-      <li><input type="checkbox" id="t-e2"><label for="t-e2">Làm câu chắc điểm trước: ID3, MLP, BN, resolution. Search, GNN, RL trả lời ngắn, đúng ý</label><span class="min"></span></li>
-    </ul>
-    <p class="skip">Nếu đường đi thi xa hơn 15 phút: dời báo thức sớm hơn và cắt Block 5, đừng cắt giấc ngủ.</p>
-  </section>
-
-  <h2 id="nho-nhanh">Tờ nhớ nhanh (đọc lúc 6:15)</h2>
+  <h2 id="nho-nhanh">Tờ nhớ nhanh (đọc lúc 13:15)</h2>
   <div class="sheet-tools"><button class="btn" id="open-all" type="button">Mở tất cả</button><a class="btn" href="index.html">Trang ôn chính</a></div>
 
   <details>
@@ -409,13 +352,13 @@ FC:    tham số = (N_in + 1)·N_out      Flatten: H·W·C
   function tick(){
     var d=new Date(),h=d.getHours(),m=d.getMinutes();
     clock.textContent=pad(h)+':'+pad(m);
-    var t=((h*60+m)-23*60+1440)%1440;   /* 0 = 23:00, 480 = 07:00 */
-    var cur=null;
+    var t=h*60+m,W0=405,W1=840;   /* 06:45 – 14:00 */
+    var cur=null,inw=t>=W0&&t<W1;
     blocks.forEach(function(b){
       var s=+b.dataset.s,e=+b.dataset.e;
-      var on=t<480&&t>=s&&t<e;
+      var on=inw&&t>=s&&t<e;
       b.classList.toggle('now',on);
-      b.classList.toggle('past',t<480&&t>=e);
+      b.classList.toggle('past',t>=e&&t<W1+600);
       if(on)cur=b;
     });
     if(cur){
@@ -425,10 +368,8 @@ FC:    tham số = (N_in + 1)·N_out      Flatten: H·W·C
       meter.style.width=(100*(t-s)/(e-s))+'%';
       go.hidden=false;go.onclick=function(ev){ev.preventDefault();cur.scrollIntoView({behavior:'smooth',block:'start'});};
     }else{
-      var before=t>=480; /* từ 07:00 tới trước 23:00 */
-      var mins=(23*60-(h*60+m)+1440)%1440;
-      title.textContent=before?'Chưa tới giờ ôn':'';
-      sub.textContent=before?('Bắt đầu lúc 23:00 · còn '+Math.floor(mins/60)+' giờ '+(mins%60)+' phút'):'';
+      title.textContent=t<W0?'Chưa tới giờ ôn':'Đã tới giờ thi';
+      sub.textContent=t<W0?('Bắt đầu lúc 06:45 · còn '+(W0-t)+' phút'):'Chúc thi tốt!';
       meter.style.width='0';
       go.onclick=null;
     }
