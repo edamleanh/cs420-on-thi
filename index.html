@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <title>Ôn thi CS420 – cuối kỳ</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#07130d" media="(prefers-color-scheme: dark)">
 <script>
 try{var t=localStorage.getItem('cs420.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}
 </script>
@@ -79,6 +81,8 @@ main{max-width:860px;min-width:0;padding-top:24px;padding-bottom:56px}
 .toc a.toc-h3.is-done{color:var(--ink)}
 .toc a.active{background:var(--mist);color:var(--signal-ink)}
 .toc .empty{color:var(--muted);font-size:13px;padding:8px}
+.toc-tools{display:none;gap:6px;margin:0 0 10px}
+.toc-tools .btn{flex:1;min-height:38px}
 .scrim{display:none}
 
 /* content */
@@ -145,15 +149,67 @@ footer{color:var(--muted);font-size:14px;padding-bottom:40px;border-top:1px soli
   body.toc-open .scrim{display:block;position:fixed;inset:0;z-index:25;background:rgba(0,0,0,.35)}
 }
 @media (max-width:640px){
-  body{font-size:15.5px}
+  body{font-size:16px;line-height:1.6}
   .wrap{padding:0 14px}
-  .band{padding:28px 0 22px}
-  nav.scroll .bar{flex-wrap:wrap;gap:0 8px}
-  .pills{order:2;flex-basis:100%;padding-top:0}
-  .tools{order:1;padding-top:8px;flex-wrap:wrap}
-  table{font-size:13.5px}
-  th,td{padding:6px 8px}
+  main{padding-top:14px;overflow-wrap:break-word}
+
+  /* đầu trang gọn lại */
+  .band{padding:20px 0 16px}
+  .kicker{font-size:13px;margin-bottom:4px}
+  .band h1{font-size:28px;margin-bottom:8px}
+  .lede{font-size:14.5px;line-height:1.55}
+  .chips{margin-top:12px;gap:5px}
+  .chips li{font-size:12.5px;padding:2px 9px}
+
+  /* thanh dính: một hàng duy nhất, nút phụ chuyển vào ngăn mục lục */
+  nav.scroll .bar{flex-wrap:nowrap;gap:8px}
+  .tools{order:0;flex-wrap:nowrap}
+  .pills{order:1;padding:8px 0}
+  .pills a{padding:6px 12px}
+  #btn-ans,#btn-theme{display:none}
+  .btn{min-height:36px}
+  .toc-tools{display:flex}
+
+  /* ngăn mục lục: vùng bấm lớn hơn */
+  .toc{width:min(340px,90vw);padding:16px 12px calc(40px + env(safe-area-inset-bottom))}
+  .toc-head input{font-size:16px;padding:9px 11px}
+  .toc a{padding:8px 8px}
+  .toc a.toc-h3{font-size:14px}
+
+  /* tiêu đề + nút đánh dấu xuống dòng riêng, dễ bấm */
+  h2{margin-top:44px;padding-top:18px}
+  h3{font-size:19px;margin:32px 0 10px}
+  h4{font-size:17px;margin:24px 0 8px}
+  .done{display:table;margin:8px 0 0;padding:5px 14px;font-size:13px;vertical-align:baseline}
+
+  blockquote{padding:10px 12px}
+  details{padding:8px 10px}
+  details>summary{padding:4px 0}
+  ul,ol{padding-left:20px}
+  figure img{padding:6px}
   pre code{font-size:12.5px}
+
+  /* bảng số liệu: giữ dạng bảng, cuộn ngang nếu rộng */
+  table{font-size:14px}
+  th,td{padding:6px 8px}
+
+  /* bảng nhiều chữ: mỗi dòng thành một thẻ */
+  .tbl.cardable{border:0;border-radius:0;overflow:visible}
+  .tbl.cardable thead{display:none}
+  .tbl.cardable table,.tbl.cardable tbody,.tbl.cardable tr,.tbl.cardable td{display:block;width:100%}
+  .tbl.cardable table{font-size:14.5px}
+  .tbl.cardable tr{border:1px solid var(--line);border-radius:10px;padding:8px 12px;margin:0 0 10px}
+  .tbl.cardable td,.tbl.cardable td+td{border:0;padding:3px 0}
+  .tbl.cardable td+td{margin-top:4px}
+  .tbl.cardable td::before{content:attr(data-label);display:block;font-size:12px;font-weight:600;line-height:1.4;color:var(--muted)}
+  .tbl.cardable td:first-child{font-weight:600;font-size:15.5px;color:var(--signal-ink);padding-bottom:4px;border-bottom:1px solid var(--line)}
+  .tbl.cardable td:first-child::before{display:none}
+  .tbl.cardable td.short::before{display:inline;content:attr(data-short);font-size:13px}
+  .tbl.cardable td.blank{display:none}
+  .tbl.cardable td.cont::after{content:attr(data-cont);color:var(--muted);font-weight:500}
+
+  #to-top{right:12px;bottom:calc(12px + env(safe-area-inset-bottom));border-radius:999px;padding:8px 14px}
+  .zoom{padding:10px}
 }
 @media print{
   nav.scroll,.toc,.done,#to-top,.zoom{display:none!important}
@@ -181,7 +237,7 @@ footer{color:var(--muted);font-size:14px;padding-bottom:40px;border-top:1px soli
 <nav class="scroll" aria-label="Các buổi"><div class="wrap bar">
   <div class="pills"><a href="#ke-hoach">Kế hoạch</a><a href="#buoi-1">Buổi 1 · Search</a><a href="#buoi-2">Buổi 2 · CSP</a><a href="#buoi-3">Buổi 3 · Logic mệnh đề</a><a href="#buoi-4">Buổi 4 · FOL</a><a href="#buoi-5">Buổi 5 · BN + ID3</a><a href="#buoi-6">Buổi 6 · MLP + CNN</a><a href="#buoi-7">Buổi 7 · GNN, RL, đề tổng</a><a href="#de-2024">Đề 2024–25</a><a href="#review-final">Review Final 2026</a></div>
   <div class="tools">
-    <button class="btn" id="btn-toc" type="button" aria-controls="toc" aria-expanded="false">Mục lục</button>
+    <button class="btn" id="btn-toc" type="button" aria-controls="toc" aria-expanded="false">☰ Mục lục</button>
     <button class="btn primary" id="btn-resume" type="button" hidden>Đọc tiếp</button>
     <button class="btn" id="btn-ans" type="button">Mở mọi đáp án</button>
     <button class="btn" id="btn-theme" type="button">Giao diện: Tự động</button>
@@ -190,6 +246,10 @@ footer{color:var(--muted);font-size:14px;padding-bottom:40px;border-top:1px soli
 <div class="wrap layout">
   <aside class="toc" id="toc" aria-label="Mục lục">
     <div class="toc-head">
+      <div class="toc-tools">
+        <button class="btn" id="btn-ans-m" type="button">Mở mọi đáp án</button>
+        <button class="btn" id="btn-theme-m" type="button">Giao diện: Tự động</button>
+      </div>
       <input type="search" id="toc-q" placeholder="Tìm mục (vd: ucb, mgu, entropy)…" aria-label="Tìm mục trong mục lục" autocomplete="off">
       <div class="prog"><span id="prog-text">Đã học 0 mục</span><div class="meter"><i id="prog-bar"></i></div></div>
     </div>
@@ -299,6 +359,94 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 </tr>
 </tbody>
 </table></div>
+<p><strong>Theo đề cương <em>RevisionTopics</em>: phần nào lý thuyết, phần nào bài tập</strong> (đề cương chia 8 topic; cột cuối là mục ôn trong tài liệu này):</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Topic đề cương</th>
+  <th>Lý thuyết</th>
+  <th>Bài tập (làm từng bước)</th>
+  <th>Điểm</th>
+  <th>Lý thuyết ở</th>
+  <th>Bài tập ở</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1. Search: global, local, adversarial (minimax, α-β, expectimax, MCTS), heuristic</td>
+  <td>Tính chất complete, optimal, time, space; admissible và consistent: định nghĩa, quan hệ, hệ quả với tính tối ưu</td>
+  <td><strong>Không có.</strong> Đề cương ghi <em>&quot;Only theoretical questions… except for CSPs&quot;</em></td>
+  <td>1</td>
+  <td>1.1–1.4</td>
+  <td>Chỉ câu lý thuyết: 1.5; 8.2–8.3</td>
+</tr>
+<tr>
+  <td>1. CSP</td>
+  <td>Formulation, constraint propagation (AC-3), backtracking + MRV/Degree/LCV, FC, min-conflicts, cấu trúc bài toán</td>
+  <td><strong>Có</strong>, cô dặn thiên về tư duy (mô hình hoá, lập luận) hơn chạy tay</td>
+  <td>1</td>
+  <td>2.1</td>
+  <td>2.2–2.7</td>
+</tr>
+<tr>
+  <td>2. Logic (PL, FOL)</td>
+  <td>Cú pháp, ngữ nghĩa, sức biểu diễn của từng loại logic; nguyên lý của từng kỹ thuật suy diễn</td>
+  <td>Biểu diễn tri thức bằng câu logic; CNF (PL; FOL có xử lý lượng từ và Skolem); <strong>resolution refutation</strong>; forward chaining; backward chaining; DPLL; unification và MGU</td>
+  <td>1 (resolution) + 1.5</td>
+  <td>3.1, 4.1 a–d</td>
+  <td>CNF: 3.2, 4.5 a · Resolution: 3.3, 4.5 · FC/BC: 3.4, 4.3, 4.4 · DPLL: 3.5 · MGU: 4.2 · Viết câu FOL: 4.1 e–g · Tổng hợp: 3.6, 3.7, 4.6, 4.7, 9.4–9.8</td>
+</tr>
+<tr>
+  <td>3. Bayesian network</td>
+  <td>Cấu trúc và thành phần của mạng</td>
+  <td>Dựng mạng từ mô tả (biến, DAG, CPT); tính xác suất từ topology và CPT; dùng độc lập có điều kiện để rút gọn phép tính</td>
+  <td>1.5</td>
+  <td>5.1 a–c</td>
+  <td>5.1 d–i, 5.2, 5.6, 5.7, 9.9–9.10</td>
+</tr>
+<tr>
+  <td>4. Decision tree (ID3)</td>
+  <td>Chiến lược chia để trị</td>
+  <td><strong>ID3 từng bước:</strong> entropy, average entropy, IG; chọn thuộc tính, chia mẫu, khi nào tạo lá; thuộc tính nhiều giá trị, nhiều lớp; 2 trường hợp đặc biệt (hết mẫu, hết thuộc tính)</td>
+  <td>1.5</td>
+  <td>5.3 a–c</td>
+  <td>5.3 d–f, 5.4, 5.5, 5.8, 9.2–9.3</td>
+</tr>
+<tr>
+  <td>5. MLP</td>
+  <td>Kiến trúc input, hidden, output</td>
+  <td>Forward; backward (error signal, gradient ở output và hidden); cập nhật <strong>cả weight và bias</strong>. Đề cho sẵn công thức sigmoid và SSE</td>
+  <td>1</td>
+  <td>6.1</td>
+  <td>6.2–6.4, 6.8, 9.11</td>
+</tr>
+<tr>
+  <td>6. CNN</td>
+  <td>Vai trò các thành phần; convolution, activation, pooling, flatten, FC; ảnh hưởng của kernel size, stride, padding, số filter</td>
+  <td>Tính kích thước feature map (cao, rộng, số kênh) qua các tầng; đếm tham số từng tầng và cả mạng, có bias</td>
+  <td>0.5</td>
+  <td>6.5</td>
+  <td>6.6–6.7, 9.12</td>
+</tr>
+<tr>
+  <td>7. GNN</td>
+  <td>Toàn bộ: node, edge, connectivity, có hướng và vô hướng, thuộc tính cấp node/edge/graph; bài toán cấp node, edge, graph; GNN layer, pooling và aggregation, message passing, biểu diễn node qua các tầng; graph embedding</td>
+  <td>Không có</td>
+  <td>0.5</td>
+  <td>7.1</td>
+  <td>–</td>
+</tr>
+<tr>
+  <td>8. RL</td>
+  <td>Toàn bộ: agent, environment, state, action, reward, return, policy; agent tương tác và học để cực đại tổng reward; exploration vs exploitation</td>
+  <td>Không có (cô dặn bỏ qua công thức)</td>
+  <td>0.5</td>
+  <td>7.2</td>
+  <td>–</td>
+</tr>
+</tbody>
+</table></div>
+<p><span class="flag tip">Mẹo</span> Thứ gì không nằm trong cột &quot;Lý thuyết&quot; hay &quot;Bài tập&quot; ở bảng trên thì đã bị bỏ khỏi tài liệu (xem đoạn &quot;Bản đã lọc&quot; ở đầu file).</p>
 <p><strong>Đọc bảng điểm:</strong></p>
 <ul>
 <li><strong>Topic 2 lớn nhất (4/10 điểm):</strong> gần như chắc có một câu resolution refutation (1 điểm) và một câu BN (1.5 điểm). 1.5 điểm còn lại rơi vào viết câu FOL, CNF, FC/BC, MGU. Buổi 3, 4, 5 vì vậy đáng thời gian nhất.</li>
@@ -9813,26 +9961,53 @@ MIDDLE = <strong>∀y ( Person(y) → ∃t (Time(t) ∧ Fool(x, y, t)) )</strong
     resume.addEventListener('click',function(){document.getElementById(last).scrollIntoView();resume.hidden=true;});
   }
 
-  /* ---------- answers ---------- */
-  var ansBtn=document.getElementById('btn-ans');
-  ansBtn.addEventListener('click',function(){
+  /* ---------- answers (nút trên thanh + nút trong ngăn mục lục) ---------- */
+  var ansBtns=[document.getElementById('btn-ans'),document.getElementById('btn-ans-m')];
+  function toggleAns(){
     var ds=main.querySelectorAll('details.ans');
     var open=[].some.call(ds,function(d){return !d.open;});
     [].forEach.call(ds,function(d){d.open=open;});
-    ansBtn.textContent=open?'Đóng mọi đáp án':'Mở mọi đáp án';
-  });
+    ansBtns.forEach(function(b){b.textContent=open?'Đóng mọi đáp án':'Mở mọi đáp án';});
+  }
+  ansBtns.forEach(function(b){b.addEventListener('click',toggleAns);});
 
   /* ---------- theme ---------- */
   var themes=['auto','light','dark'],names={auto:'Tự động',light:'Sáng',dark:'Tối'};
   var th=store.get('theme','auto');if(themes.indexOf(th)<0)th='auto';
-  var thBtn=document.getElementById('btn-theme');
+  var thBtns=[document.getElementById('btn-theme'),document.getElementById('btn-theme-m')];
   function applyTheme(){
     if(th==='auto')document.documentElement.removeAttribute('data-theme');
     else document.documentElement.setAttribute('data-theme',th);
-    thBtn.textContent='Giao diện: '+names[th];
+    thBtns.forEach(function(b){b.textContent='Giao diện: '+names[th];});
   }
   applyTheme();
-  thBtn.addEventListener('click',function(){th=themes[(themes.indexOf(th)+1)%3];try{localStorage.setItem('cs420.theme',th);}catch(e){}applyTheme();});
+  thBtns.forEach(function(b){b.addEventListener('click',function(){th=themes[(themes.indexOf(th)+1)%3];try{localStorage.setItem('cs420.theme',th);}catch(e){}applyTheme();});});
+
+  /* ---------- bảng nhiều chữ → dạng thẻ trên màn hình hẹp (CSS chỉ áp ở ≤640px) ---------- */
+  [].forEach.call(main.querySelectorAll('.tbl'),function(box){
+    var heads=[].map.call(box.querySelectorAll('thead th'),function(c){return c.textContent.trim();});
+    var n=heads.length;if(n<4)return;
+    var rows=[].map.call(box.querySelectorAll('tbody tr'),function(tr){return [].slice.call(tr.children);});
+    var cells=[].concat.apply([],rows),len=function(td){return td.textContent.trim().length;};
+    var avg=cells.reduce(function(s,td){return s+len(td);},0)/Math.max(1,cells.length);
+    var est=16*n;
+    for(var j=0;j<n;j++){var m=heads[j].length;rows.forEach(function(r){if(r[j])m=Math.max(m,len(r[j]));});est+=Math.min(m,32)*7.2;}
+    if(avg<12||est<=370)return;
+    box.classList.add('cardable');
+    var prev='';
+    rows.forEach(function(r){
+      r.forEach(function(td,k){
+        td.setAttribute('data-label',heads[k]||'');
+        var tl=td.textContent.trim().length;
+        if(k>0&&tl&&tl+(heads[k]||'').length<=34){td.classList.add('short');td.setAttribute('data-short',(heads[k]||'')+(/[?:]$/.test(heads[k]||'')?' ':': '));}
+        if(!tl){
+          if(k===0&&prev){td.classList.add('cont');td.setAttribute('data-cont',prev+' (tiếp)');}
+          else td.classList.add('blank');
+        }
+      });
+      if(r[0]&&r[0].textContent.trim())prev=r[0].textContent.trim();
+    });
+  });
 
   /* ---------- checklist persistence ---------- */
   var ticks=store.get('tasks',{});
@@ -9843,7 +10018,7 @@ MIDDLE = <strong>∀y ( Person(y) → ∃t (Time(t) ∧ Fool(x, y, t)) )</strong
 
   /* ---------- mobile TOC drawer ---------- */
   var tocBtn=document.getElementById('btn-toc');
-  function setToc(open){document.body.classList.toggle('toc-open',open);tocBtn.setAttribute('aria-expanded',open?'true':'false');if(open)q.focus();}
+  function setToc(open){document.body.classList.toggle('toc-open',open);tocBtn.setAttribute('aria-expanded',open?'true':'false');if(open&&!matchMedia('(pointer:coarse)').matches)q.focus();}
   tocBtn.addEventListener('click',function(){setToc(!document.body.classList.contains('toc-open'));});
   document.getElementById('scrim').addEventListener('click',function(){setToc(false);});
   list.addEventListener('click',function(e){if(e.target.closest('a'))setToc(false);});
