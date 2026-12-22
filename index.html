@@ -197,9 +197,10 @@ footer{color:var(--muted);font-size:14px;padding-bottom:40px;border-top:1px soli
   </aside>
   <main id="content">
 <blockquote>
-<p>Soạn dựa trên: <em>2627-CS420-24TT-RevisionTopics.pdf</em>, slide bài giảng trong <code>2026-CS420-24TT/</code>, <em>2021-CSC14003-ReviewExercisesForFinal-2.pdf</em>, và bài về nhà <em>HW01–HW03</em> có đáp án của lớp 20TT (mục 1.8, 2.6, 3.6, 4.6, 5.6).<br />
+<p>Soạn dựa trên: <em>2627-CS420-24TT-RevisionTopics.pdf</em>, slide bài giảng trong <code>2026-CS420-24TT/</code>, <em>2021-CSC14003-ReviewExercisesForFinal-2.pdf</em>, và bài về nhà <em>HW01–HW03</em> có đáp án của lớp 20TT (mục 1.5, 2.6, 3.6, 4.6, 5.6).<br />
 Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguyễn Hải Minh).<br />
 Đề thi viết bằng tiếng Anh → các thuật ngữ quan trọng giữ nguyên tiếng Anh.</p>
+<p><strong>Bản đã lọc theo phạm vi thi (22/12/2026):</strong> chỉ giữ nội dung cô nói có thi, theo đề cương <em>RevisionTopics</em>, phân bố điểm và các lời dặn của cô. Đã bỏ: mọi bài <strong>chạy tay search</strong> (BFS/UCS/A*, α-β, MCTS, hill climbing, GA) và phần mô hình hoá bài toán search; WalkSAT; độ phức tạp suy diễn BN và các kịch bản học BN; phần học có giám sát chung; luật học perceptron, mạng ngưỡng, tăng tốc học MLP; kiến trúc CNN nổi tiếng, transfer learning, receptive field, dilated conv; RL phần công thức (expected return, value function, Bellman, model-based, regret, dẫn UCB1, Bayesian UCB). Bản đầy đủ trước khi lọc nằm trong thư mục <em>_ban-cu-truoc-khi-loc</em>.</p>
 </blockquote>
 <h2 id="ke-hoach">Kế hoạch ôn tập</h2>
 <h3 id="m0-1">0.1. Phân bố điểm, kiểu câu hỏi và mức ưu tiên</h3>
@@ -278,7 +279,7 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
   <td><strong>0.5</strong></td>
   <td>Lý thuyết; có thể hỏi kích thước, số tham số</td>
   <td>Trung bình</td>
-  <td>6.6–6.8</td>
+  <td>6.5–6.7</td>
 </tr>
 <tr>
   <td></td>
@@ -318,14 +319,14 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 <p><strong>Vì vậy khi ôn:</strong></p>
 <ol>
 <li><strong>Ưu tiên số 1 là các bài cô cho làm trên lớp</strong> (CSP, Logic, BN, ID3, MLP). Làm lại từng bài, không nhìn lời giải, tới khi trình bày trọn vẹn được: đó là bài lấy từ đề thật.</li>
-<li><strong>Search:</strong> học để trả lời lý thuyết (tính chất, so sánh, chứng minh, giải thích). Bài tập 1.5–1.7 chỉ để hiểu, không cần luyện chạy tay.</li>
+<li><strong>Search:</strong> chỉ học lý thuyết (tính chất, so sánh, chứng minh, giải thích). Các bài chạy tay search đã bỏ khỏi tài liệu vì không thi.</li>
 <li><strong>CSP:</strong> tập trung mô hình hoá và lập luận: chọn biến, miền, ràng buộc; giải thích vì sao MRV, Degree, LCV chọn như vậy; FC bỏ sót mâu thuẫn nào mà AC-3/MAC bắt được; khi nào dùng được thuật toán cho cây. Xem mục <strong>2.5</strong>.</li>
 <li><strong>ID3, MLP:</strong> không cần học thuộc công thức. Cần đọc đúng ký hiệu của đề, áp dụng đúng dấu, tính nhanh bằng máy tính và trình bày đủ các bước.</li>
-<li><strong>CNN, GNN, RL (mỗi phần 0.5 điểm):</strong> học để trả lời lý thuyết. Với CNN vẫn nên thuộc 2 công thức kích thước và số tham số (mục 6.7) vì đề cương có ghi, mà cô chỉ nói đề cho sẵn công thức của ID3 và MLP. GNN học theo slide (mục 7.1) là đủ. RL chỉ học khái niệm: đầu mục 7.2 có bảng chỉ rõ phần nào học kỹ, phần nào bỏ qua được.</li>
+<li><strong>CNN, GNN, RL (mỗi phần 0.5 điểm):</strong> học để trả lời lý thuyết. Với CNN vẫn nên thuộc 2 công thức kích thước và số tham số (mục 6.6) vì đề cương có ghi, mà cô chỉ nói đề cho sẵn công thức của ID3 và MLP. GNN học theo slide (mục 7.1) là đủ. RL chỉ học khái niệm: mục 7.2 đã lọc, chỉ còn phần khái niệm.</li>
 <li>Đề 7.3 là đề <strong>mình tự soạn</strong> theo đề cương, không phải đề của cô.</li>
 <li><strong>Phần 9</strong> là file bài tập ôn cuối kỳ cô gửi năm nay (11 câu, có đáp án và giải thích song ngữ). Làm phần 9 <strong>trước</strong> phần 8, vì đây là bài cô chọn làm đại diện.</li>
 <li><strong>Phần 8</strong> là đề cuối kỳ <strong>thật</strong> năm 2024–25 (lớp 22TT) kèm đáp án của cô, có giải thích từng câu và đánh dấu chỗ đáp án gốc sai. Dùng nó để biết dạng câu, thang điểm và cách chấm; năm nay vẫn khác ở chỗ có CSP và không có câu chạy tay search.</li>
-<li><strong>Review Exercise 01–06 bản 2026</strong> (cô cập nhật 12/2026): so sánh với bản 2025 ở mục <strong>0.3</strong>. Bộ 04, 05, 06 là bài <strong>mới hoàn toàn</strong> về logic, BN, ID3, MLP; mình đặt vào đúng buổi (3.7, 4.7, 5.7, 5.8, 6.9).</li>
+<li><strong>Review Exercise 01–06 bản 2026</strong> (cô cập nhật 12/2026): so sánh với bản 2025 ở mục <strong>0.3</strong>. Bộ 04, 05, 06 là bài <strong>mới hoàn toàn</strong> về logic, BN, ID3, MLP; mình đặt vào đúng buổi (3.7, 4.7, 5.7, 5.8, 6.8).</li>
 </ol>
 <h3 id="m0-2">0.2. Lịch 7 buổi (mỗi buổi 2–3 giờ)</h3>
 <div class="tbl"><table>
@@ -341,7 +342,7 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 <tr>
   <td>1</td>
   <td>Search lý thuyết, heuristic, local search, adversarial (minimax, α-β, expectimax, MCTS). <strong>Không thi chạy tay</strong></td>
-  <td>1.1 → 1.9</td>
+  <td>1.1 → 1.5</td>
   <td>Viết lại được bảng 1.1; chứng minh &quot;consistent ⇒ admissible&quot;; giải thích bằng lời α-β, expectimax, 4 bước MCTS + UCB1</td>
 </tr>
 <tr>
@@ -371,18 +372,18 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 <tr>
   <td>6</td>
   <td>MLP + CNN</td>
-  <td>6.1 → 6.9</td>
-  <td>Làm lại <strong>bài MLP cô cho trên lớp</strong>; tính lại Problem 06 bằng máy tính; làm bài 6.4 và bài CNN tự luyện; làm <strong>RE06 Q2–Q6 (6.9)</strong></td>
+  <td>6.1 → 6.8</td>
+  <td>Làm lại <strong>bài MLP cô cho trên lớp</strong>; tính lại Problem 06 bằng máy tính; làm bài 6.4 và bài CNN tự luyện; làm <strong>RE06 Q4–Q6 (6.8)</strong></td>
 </tr>
 <tr>
   <td>7</td>
   <td>GNN + RL + <strong>bài ôn cô gửi 2026</strong> + <strong>đề thật 2024–25</strong></td>
   <td>7.1 → 7.4, phần 9, phần 8</td>
-  <td>Tự làm 11 câu <strong>phần 9</strong> rồi so đáp án; làm <strong>đề 2024–25 (8.1) trong 100 phút</strong> rồi mới đọc lời giải 8.2–8.11; làm đề 7.3 có tính giờ; tick hết checklist 7.4</td>
+  <td>Tự làm 11 câu <strong>phần 9</strong> rồi so đáp án; làm <strong>đề 2024–25 (8.1) trong khoảng 85 phút</strong> rồi mới đọc lời giải 8.2–8.10; làm đề 7.3 có tính giờ; tick hết checklist 7.4</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Nếu ít thời gian:</strong> ưu tiên theo điểm ở bảng 0.1 (logic + BN 4 điểm, ID3 1.5, MLP 1, CSP 1). Gộp 7.1–7.2 (GNN, RL – chỉ lý thuyết, mỗi phần 0.5 điểm; RL chỉ học các mục a–e, g, i–m) vào cuối buổi 6; ở buổi 1 chỉ học 1.1, 1.2, 1.4 và đọc lướt lời giải 1.5–1.7. <strong>Không bao giờ bỏ</strong> các bài cô cho trên lớp.</p>
+<p><strong>Nếu ít thời gian:</strong> ưu tiên theo điểm ở bảng 0.1 (logic + BN 4 điểm, ID3 1.5, MLP 1, CSP 1). Gộp 7.1–7.2 (GNN, RL – chỉ lý thuyết, mỗi phần 0.5 điểm) vào cuối buổi 6; ở buổi 1 chỉ học 1.1, 1.2, 1.4. <strong>Không bao giờ bỏ</strong> các bài cô cho trên lớp.</p>
 <p><strong>Cách học mỗi buổi:</strong> đọc khung <em>mục tiêu</em> đầu buổi → học lý thuyết → với mỗi bài tập, <strong>che lời giải và làm thử trước</strong>, rồi mới so → cuối buổi làm phần <em>Tự làm</em>. Chưa xong phần <em>Tự làm</em> thì chưa sang buổi sau.</p>
 <p><strong>Mẹo chung khi làm bài:</strong></p>
 <ul>
@@ -410,13 +411,13 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
   <td>01 Search</td>
   <td>Q1, đồ thị, 4-queens giữ nguyên; <strong>thêm Q2</strong></td>
   <td>Q2: mô hình hoá bài <em>Jealous husbands</em> và <em>Wolf, goat, cabbage</em>. Câu đồ thị bỏ IDS</td>
-  <td>1.5 (ghi chú), <strong>1.9</strong></td>
+  <td><strong>Không học</strong>: chạy tay search và mô hình hoá bài toán, ngoài phạm vi thi</td>
 </tr>
 <tr>
   <td>02 Adversarial</td>
   <td>Q1, Q2 giữ nguyên (Q1 vẽ lại, cùng lá, cùng kết quả)</td>
   <td><strong>Q3 MCTS đổi số liệu</strong>: S₀ có n = 4 nên giá trị UCB1 khác</td>
-  <td>1.6 (Q3 bản 2026)</td>
+  <td><strong>Không học</strong>: toàn bài chạy tay</td>
 </tr>
 <tr>
   <td>03 CSP</td>
@@ -439,25 +440,23 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 <tr>
   <td>06 ID3–MLP</td>
   <td><strong>Mới hoàn toàn</strong></td>
-  <td>6 câu: ID3 trận đấu Federer, perceptron, mạng XOR, đếm weight, MLP có bias</td>
-  <td><strong>5.8</strong>, <strong>6.9</strong></td>
+  <td>6 câu: ID3 trận đấu Federer, perceptron, mạng XOR, đếm weight, MLP có bias. Giữ Q1, Q4–Q6; bỏ Q2–Q3 (luật perceptron, mạng ngưỡng: ngoài đề cương)</td>
+  <td><strong>5.8</strong>, <strong>6.8</strong></td>
 </tr>
 </tbody>
 </table></div>
 <p><strong>Kết quả kiểm tra:</strong> mọi đáp số của cô đều đúng. Những chỗ cần biết:</p>
 <ul>
-<li>RE01 Q1: lời giải 2026 ghi &quot;16 reachable states&quot; nhưng chỉ liệt kê <strong>8</strong>. Danh sách đủ 16 ở mục 1.5.</li>
-<li>RE02 Q3: đáp án thế thẳng <strong>t</strong> vào UCB1 nên chọn S₁. Tính theo trung bình t/n như slide thì chọn <strong>S₂</strong> (mục 1.6).</li>
 <li>RE03 Q2: <strong>file đề và file lời giải là hai phiên bản khác nhau</strong> của bài quần áo (ràng buộc khác, giả thiết khác). Mục 2.7 giải cả hai.</li>
 <li>RE04 Q8 và Q9: vài phép thế θ ghi thừa (mục 4.7). Kết quả không đổi.</li>
 <li>RE05 Q3–Q5: file lời giải chỉ dẫn sang hai file PDF Support, không ghi đáp số. Mục 5.7 giải đầy đủ.</li>
-<li>RE06 Q6: mạng có bias nhưng đáp án chỉ cập nhật weight. Mục 6.9 có thêm 3 bias sau cập nhật.</li>
+<li>RE06 Q6: mạng có bias nhưng đáp án chỉ cập nhật weight. Mục 6.8 có thêm 3 bias sau cập nhật.</li>
 </ul>
-<p><span class="flag tip">Mẹo</span> Nên làm bộ 04, 05, 06 trước: đây là bài mới và trúng các chủ đề có bài tập trong đề cuối kỳ (logic, BN, ID3, MLP). Với bộ 01–03 chỉ cần đọc phần thay đổi.</p>
+<p><span class="flag tip">Mẹo</span> Nên làm bộ 04, 05, 06 trước: đây là bài mới và trúng các chủ đề có bài tập trong đề cuối kỳ (logic, BN, ID3, MLP). Với bộ 03 (CSP) chỉ cần đọc phần thay đổi; bộ 01–02 là chạy tay search nên không cần làm.</p>
 <h2 id="buoi-1"><span class="num">Buổi 1</span>Search &amp; adversarial search</h2>
 <blockquote>
-<p><strong>Trong đề (1 điểm cho search ngoài CSP):</strong> chỉ hỏi lý thuyết: tính chất thuật toán, so sánh, chứng minh, giải thích. Cô đã xác nhận <strong>không có câu hỏi chạy tay</strong> cho các giải thuật search (revision notes cũng ghi vậy). Bài tập 1.5–1.7 chỉ để hiểu bản chất (vì sao A* tối ưu, α-β cắt ở đâu, expectimax khác minimax chỗ nào), <strong>không cần luyện chạy tay hay luyện tốc độ</strong>.</p>
-<p><strong>Phân bổ (~3,5 giờ):</strong> 1.1–1.2 (60') · 1.3 (20') · 1.4 (50') · 1.5–1.6 đọc lời giải để hiểu (20') · 1.7 bỏ qua nếu thiếu thời gian · 1.8 a–d câu lý thuyết (30'), e–f đọc lướt (10') · 1.9 RE01 bản 2026: mô hình hoá bài qua sông (20').</p>
+<p><strong>Trong đề (1 điểm cho search ngoài CSP):</strong> chỉ hỏi lý thuyết: tính chất thuật toán (complete, optimal, time, space), so sánh, chứng minh, giải thích; heuristic admissible/consistent và hệ quả với tính tối ưu. Cô đã xác nhận <strong>không có câu hỏi chạy tay</strong> cho các giải thuật search (revision notes cũng ghi vậy), nên bản này đã bỏ hết các bài trace (BFS/UCS/A*, α-β, MCTS, hill climbing, GA) và phần mô hình hoá bài toán.</p>
+<p><strong>Phân bổ (~2,5 giờ):</strong> 1.1–1.2 (60') · 1.3 (20') · 1.4 (40') · 1.5 câu lý thuyết HW02 (30').</p>
 <p><strong>Học xong phải:</strong> viết lại được bảng 1.1; chứng minh consistent ⇒ admissible và cho phản ví dụ; nói được điều kiện optimal của A* (tree vs graph); giải thích α-β, expectimax, 4 bước MCTS và UCB1.</p>
 </blockquote>
 <h3 id="m1-1">1.1. Bài toán tìm kiếm &amp; các chiến lược tìm kiếm (PHẢI THUỘC bảng tính chất)</h3>
@@ -508,21 +507,7 @@ Quy ước ký hiệu bám theo slide của cô (Nguyễn Ngọc Thảo – Nguy
 <ul>
 <li><strong>Solution</strong> = dãy hành động đưa initial state tới goal. <strong>Optimal solution</strong> = lời giải có tổng chi phí nhỏ nhất.</li>
 <li>State space biểu diễn được bằng <strong>đồ thị có hướng</strong>: đỉnh = trạng thái, cạnh = hành động; một lời giải là một <strong>đường đi</strong> từ initial tới goal.</li>
-<li><strong>Abstraction</strong> = bỏ bớt chi tiết để có mô hình đơn giản. Abstraction <strong>hợp lệ (valid)</strong> nếu mọi lời giải trừu tượng đều chuyển được thành lời giải ở thế giới chi tiết; <strong>hữu ích (useful)</strong> nếu thực hiện từng hành động trong lời giải dễ hơn bài toán gốc. Abstraction tốt = bỏ được nhiều chi tiết nhất mà vẫn hợp lệ.</li>
 </ul>
-<p><strong>Các bài toán mẫu (standardized problems) trong slide:</strong></p>
-<ul>
-<li><strong>Vacuum world:</strong> state = vị trí robot + ô nào có bụi → n·2ⁿ trạng thái (2 ô → 2·2² = 8). Actions: Left, Right, Suck. Goal: mọi ô sạch. Mỗi bước chi phí 1. Đi Left ở ô trái cùng, Suck ở ô sạch… không có tác dụng.</li>
-<li><strong>8-puzzle:</strong> state = vị trí 8 quân; action = di chuyển <strong>ô trống</strong> Left/Right/Up/Down; chi phí 1/bước. 9!/2 = <strong>181 440</strong> trạng thái reachable (tính chẵn lẻ chia không gian làm 2 nửa: mỗi goal chỉ đạt được từ đúng một nửa số trạng thái đầu). 15-puzzle: 16!/2 &gt; 10 nghìn tỉ; 24-puzzle ≈ 10²⁵. Họ sliding-block puzzle là NP-complete.</li>
-<li><strong>8-queens:</strong><ul>
-<li><em>Incremental formulation:</em> bắt đầu từ bàn cờ rỗng, mỗi bước thêm một hậu → 64·63⋯57 ≈ <strong>1.8×10¹⁴</strong> dãy cần xét. Cải tiến: mỗi cột một hậu, chỉ đặt vào ô không bị tấn công → còn <strong>2 057</strong> trạng thái.</li>
-<li><em>Complete-state formulation:</em> đặt đủ 8 hậu rồi di chuyển → dùng cho <strong>local search</strong> (mục 1.3). Chi phí đường đi không quan trọng, chỉ trạng thái cuối quan trọng.</li>
-</ul>
-</li>
-<li><strong>Knuth's 4:</strong> từ số 4, dùng giai thừa, căn bậc hai, làm tròn xuống để tạo mọi số nguyên dương → <strong>không gian trạng thái vô hạn</strong>.</li>
-<li><strong>Real-world problems:</strong> route finding (đặt vé máy bay: state = sân bay + thời gian + thông tin &quot;lịch sử&quot;), touring/TSP (thăm mỗi thành phố đúng một lần, NP-hard), robot navigation (không gian liên tục, nhiều chiều).</li>
-</ul>
-<p><em>Cách trình bày một formulation (VD Tower of Hanoi 3 cọc, 3 đĩa – Quiz 01 slide):</em> States = mọi cách xếp 3 đĩa lên 3 cọc sao cho đĩa trên luôn nhỏ hơn đĩa dưới (3³ = 27 trạng thái); Initial = cả 3 đĩa ở cọc 1; Actions = lấy đĩa trên cùng của một cọc đặt sang cọc khác mà không đặt lên đĩa nhỏ hơn; Transition model = trạng thái mới sau khi chuyển; Goal = cả 3 đĩa ở cọc 3; Action cost = 1.</p>
 <h4>b) Cây tìm kiếm &amp; các thuật ngữ</h4>
 <figure><img src="img/s-statespace-tree.png" width="936" height="702" alt="Slide 30 (Lecture1-P1): state space (trái) và search tree (phải) của cùng một bài toán; trạng thái C, G xuất hiện ở nhiều node trên cây" loading="lazy"><figcaption>Slide 30 (Lecture1-P1): state space (trái) và search tree (phải) của cùng một bài toán; trạng thái C, G xuất hiện ở nhiều node trên cây</figcaption></figure>
 <ul>
@@ -611,13 +596,11 @@ function EXPAND(problem, node) yields nodes
 </ul>
 <h4>d) Uninformed search (tìm kiếm mù)</h4>
 <p>Uninformed = không có gợi ý nào về việc một trạng thái gần đích tới đâu; chỉ biết sinh successor và phân biệt goal với non-goal (giống tìm một quyển sách trong đống sách lộn xộn: phải xem từng quyển).</p>
-<figure><img src="img/s-search-example.png" width="936" height="702" alt="Slide 10 (Lecture1-P2): đồ thị ví dụ dùng cho BFS, UCS, DFS bên dưới; BFS expand theo từng tầng S, d, e, p, b, c, h, r, q, a, f, G" loading="lazy"><figcaption>Slide 10 (Lecture1-P2): đồ thị ví dụ dùng cho BFS, UCS, DFS bên dưới; BFS expand theo từng tầng S, d, e, p, b, c, h, r, q, a, f, G</figcaption></figure>
 <p><strong>Breadth-first search (BFS)</strong></p>
 <ul>
 <li>Ý tưởng: expand gốc, rồi <strong>mọi</strong> con của gốc, rồi mọi cháu… (theo từng tầng). Phù hợp khi <strong>mọi hành động cùng chi phí</strong>.</li>
 <li>Cài đặt: frontier là <strong>FIFO queue</strong> (node mới luôn sâu hơn nên vào cuối hàng, node cũ ra trước); reached chỉ cần là <strong>tập trạng thái</strong>; dùng <strong>early goal test</strong>.</li>
 <li>Đánh giá: <strong>complete</strong> (b hữu hạn); <strong>optimal khi chi phí các bước bằng nhau</strong>; time = space = <strong>O(bᵈ)</strong>, vì tổng số node sinh ra là 1 + b + b² + … + bᵈ. Mọi node đều nằm trong bộ nhớ, và <strong>bộ nhớ là vấn đề lớn hơn thời gian</strong>: với b = 10, 1 triệu node/giây, 1000 byte/node, d = 10 chỉ mất khoảng 3 giờ nhưng cần khoảng 10 terabyte.</li>
-<li>Ví dụ slide (đồ thị S…G): thứ tự expand <strong>S, d, e, p, b, c, h, r, q, a, f, G</strong>; đường đi S → e → r → f → G.</li>
 </ul>
 <p><strong>Uniform-cost search (UCS)</strong></p>
 <ul>
@@ -625,7 +608,6 @@ function EXPAND(problem, node) yields nodes
 <li><strong>Late goal test</strong>: chỉ dừng khi goal được <strong>POP</strong> khỏi priority queue. Có thể <strong>cập nhật</strong> chi phí một node trong frontier khi tìm được đường rẻ hơn; một node đã expand thì không có đường nào rẻ hơn tới nó.</li>
 <li>Đánh giá (C* = chi phí tối ưu, ε = chi phí bước nhỏ nhất &gt; 0): <strong>complete</strong> nếu mọi chi phí ≥ ε &gt; 0; <strong>optimal</strong>; time = space = <strong>O(b^(1+⌊C*/ε⌋))</strong>, có thể <strong>lớn hơn</strong> O(bᵈ) vì UCS có thể duyệt cây gồm rất nhiều bước nhỏ trước khi thử một bước lớn mà hữu ích. Khi mọi chi phí bằng nhau thì O(b^(1+⌊C*/ε⌋)) = O(b^(d+1)): UCS tệ hơn BFS một tầng (BFS dừng ngay khi <em>sinh</em> goal).</li>
 <li><em>Chứng minh optimal (phản chứng):</em> giả sử UCS dừng ở goal n với g(n) = C, nhưng tồn tại goal n' với g(n') &lt; C. Theo separation property, trên đường tối ưu tới n' phải có một node n'' đang ở frontier, và g(n'') ≤ g(n') &lt; g(n). Vậy n'' phải được expand trước n, mâu thuẫn. UCS expand các node <strong>theo thứ tự chi phí tối ưu</strong>.</li>
-<li>Ví dụ slide: thứ tự expand <strong>S, p, d, b, e, a, r, f, e, G</strong>; đường S → d → e → r → f → G, cost = 10. Khi G(10) vừa được sinh, PQ = {(G:10), (c:11), …}: <strong>chưa dừng</strong>, chỉ dừng khi G được POP.</li>
 </ul>
 <p><strong>Depth-first search (DFS)</strong></p>
 <ul>
@@ -638,7 +620,6 @@ function EXPAND(problem, node) yields nodes
 </li>
 <li><strong>Không optimal</strong>. Time <strong>O(bᵐ)</strong> (m có thể ≫ d). Space <strong>O(bm)</strong>: chỉ lưu đường đi hiện tại cùng các anh em chưa expand trên đường đó. Nhờ vậy DFS là &quot;workhorse&quot; cho CSP, SAT, logic programming.</li>
 <li><strong>Backtracking search</strong> (biến thể của DFS): mỗi lần chỉ sinh <strong>một</strong> successor, sửa trạng thái tại chỗ và <strong>undo</strong> khi quay lui → bộ nhớ <strong>O(m)</strong>.</li>
-<li>Ví dụ slide: thứ tự expand <strong>S, d, b, a, c, a, e, h, p, q, q, r, f, c, a, G</strong>.</li>
 </ul>
 <p><strong>Depth-limited search (DLS)</strong></p>
 <ul>
@@ -1026,45 +1007,6 @@ function REPRODUCE(parent1, parent2) returns an individual
 </tr>
 </tbody>
 </table></div>
-<p><em>Bài tập slide:</em> Quiz 01 (hill climbing 4-queens) chính là <strong>1.5 – Q3</strong>.</p>
-<p><strong>Quiz 02 slide – fitness GA cho 4-queens</strong> (Fit = số cặp hậu <strong>không</strong> tấn công nhau, tối đa C(4,2) = 6; hậu ăn theo hàng, cột, đường chéo). Cùng 4 trạng thái với 1.7 – Q4, nhưng 1.7 – Q4 dùng <strong>tượng</strong> (chỉ ăn chéo) nên kết quả khác:</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>State (hàng của hậu ở cột 1–4)</th>
-  <th>Cặp tấn công</th>
-  <th>Fit</th>
-  <th>P(chọn) = Fit / ΣFit</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>S1 = 2341</td>
-  <td>c1c2, c1c3, c2c3, c2c4 (đều chéo) = 4</td>
-  <td>2</td>
-  <td>2/6 ≈ 33.3%</td>
-</tr>
-<tr>
-  <td>S2 = 2132</td>
-  <td>c1c2 (chéo), c1c4 (cùng hàng 2), c3c4 (chéo) = 3</td>
-  <td>3</td>
-  <td>3/6 = 50%</td>
-</tr>
-<tr>
-  <td>S3 = 1232</td>
-  <td>c1c2, c1c3, c2c3, c3c4 (chéo), c2c4 (cùng hàng) = 5</td>
-  <td>1</td>
-  <td>1/6 ≈ 16.7%</td>
-</tr>
-<tr>
-  <td>S4 = 4321</td>
-  <td>cả 6 cặp (cùng một đường chéo)</td>
-  <td>0</td>
-  <td>0%</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Mẹo đếm:</em> hai hậu ở cột i, j (hàng rᵢ, rⱼ) tấn công nhau khi <strong>rᵢ = rⱼ</strong> (cùng hàng) hoặc <strong>|rᵢ − rⱼ| = |i − j|</strong> (cùng chéo).</p>
 <h3 id="m1-4">1.4. Adversarial search: minimax, α-β, expectimax, MCTS</h3>
 <h4>a) Trò chơi hai người, tổng bằng không</h4>
 <ul>
@@ -1147,14 +1089,6 @@ function MIN-VALUE(game, state, α, β) returns a (utility, move) pair
     if v ≤ α then return v, move          ← cắt (α-cutoff)
   return v, move
 </code></pre>
-<p><strong>Cách chạy α-β bằng tay (trình bày như đáp án GV):</strong></p>
-<ol>
-<li>Đi DFS từ trái sang phải; mỗi node <strong>nhận (α, β) từ cha</strong>.</li>
-<li>Node MAX: mỗi khi một con trả về giá trị v, cập nhật <strong>α = max(α, v)</strong>. Node MIN: cập nhật <strong>β = min(β, v)</strong>.</li>
-<li>Ngay khi tại một node có <strong>α ≥ β</strong> thì <strong>dừng</strong>, gạch các con còn lại (ghi &quot;//&quot; hoặc X), rồi trả giá trị hiện tại lên cha.</li>
-<li>Giá trị trả lên cha là v của node (không phải α hay β của nó). Cha cập nhật α/β của <strong>chính nó</strong>, <strong>không</strong> truyền ngược α/β của con lên.</li>
-<li>Ghi cặp (α, β) cạnh mỗi node để giám khảo theo dõi.</li>
-</ol>
 <p><strong>Move ordering</strong> (thứ tự duyệt quyết định hiệu quả):</p>
 <ul>
 <li>Thứ tự <strong>hoàn hảo</strong>: O(b^(m/2)), effective branching factor √b → tìm <strong>sâu gấp đôi</strong> minimax trong cùng thời gian. Thứ tự <strong>ngẫu nhiên</strong>: khoảng O(b^(3m/4)) với b vừa phải.</li>
@@ -1193,7 +1127,7 @@ def exp_value(state):
     return v
 </code></pre>
 <ul>
-<li>Time O(bᵐ·nᵐ) (n = số kết quả ngẫu nhiên). Có thể kết hợp với MIN (MAX → chance → MIN như bài 1.6 – Q2).</li>
+<li>Time O(bᵐ·nᵐ) (n = số kết quả ngẫu nhiên). Có thể kết hợp với MIN (MAX → chance → MIN).</li>
 <li><strong>Độ lớn giá trị quan trọng:</strong> với minimax chỉ cần <strong>thứ tự</strong> (biến đổi đơn điệu như x², log không đổi quyết định); với expectimax cần <strong>độ lớn có nghĩa</strong>, chỉ biến đổi <strong>tuyến tính dương</strong> (ax + b, a &gt; 0) mới giữ nguyên quyết định.</li>
 <li><strong>Cắt tỉa expectimax:</strong> nói chung <strong>không</strong> cắt được như α-β (giá trị chưa xem có thể rất lớn). Chỉ cắt được khi <strong>biết trước miền giá trị</strong>, VD mọi lá trong [0, 9]:<ul>
 <li>Cận trên của chance node = Σ (p·giá trị đã biết) + (tổng p còn lại)·giá_trị_max.</li>
@@ -1229,345 +1163,9 @@ def exp_value(state):
 <li><strong>Chọn nước đi cuối cùng ở gốc:</strong> <em>max child</em> (reward cao nhất), <em>robust child</em> (thăm nhiều nhất, pseudo-code dùng cái này), <em>max-robust child</em> (cả hai), <em>secure child</em> (cận dưới tin cậy lớn nhất).</li>
 <li>Ưu: không cần evaluation function, phù hợp b rất lớn (cờ vây; AlphaGo/AlphaZero dùng mạng CNN thay rollout), là thuật toán <strong>anytime</strong> (dừng lúc nào cũng có câu trả lời). Nhược: có thể bỏ sót nước đi &quot;bẫy&quot; hiếm gặp.</li>
 </ul>
-<p><span class="flag warn">Chú ý</span> <strong>Mâu thuẫn trong tài liệu, cần hỏi cô trước khi thi:</strong> slide 28 định nghĩa Vᵢ là <strong>trung bình</strong> (t/n), nhưng ví dụ walkthrough (slide 37: S₁ có t = 20, n = 2 mà ghi &quot;UCB1 = 20 + 2√(ln4/2)&quot;) và đáp án Review Exercise 02 lại thế <strong>t trực tiếp</strong>. Hai cách có thể cho ra <strong>lựa chọn khác nhau</strong> (xem bài 1.6 – Q3). Khi đi thi, nhớ <strong>ghi rõ công thức và Vᵢ bạn dùng</strong>.</p>
-<figure><img src="img/s-mcts-quiz1.png" width="936" height="702" alt="Quiz 01 MCTS trong slide (Lecture2-P2, slide 38)" loading="lazy"><figcaption>Quiz 01 MCTS trong slide (Lecture2-P2, slide 38)</figcaption></figure>
-<p><strong>Quiz 01 (slide 38):</strong> cha n = 10; A: n = 3, t = 2; B: n = 2, t = 1; C: n = 5, t = 4; C = √2. Dùng Vᵢ = t/n:</p>
-<ul>
-<li>A = 2/3 + 1.414·√(ln10/3) = 0.667 + 1.239 = <strong>1.905</strong></li>
-<li>B = 1/2 + 1.414·√(ln10/2) = 0.500 + 1.517 = <strong>2.017</strong> ← lớn nhất</li>
-<li>C = 4/5 + 1.414·√(ln10/5) = 0.800 + 0.960 = <strong>1.760</strong></li>
-</ul>
-<p>→ Chọn <strong>B</strong> (B ít được thăm nên phần exploration lớn). Hình ở Quiz 02 cũng vẽ rollout dưới B, khớp với cách tính này. (Nếu thế t trực tiếp thì sẽ chọn C = 4.960. Đây chính là chỗ hai cách cho kết quả khác nhau.)</p>
-<figure><img src="img/s-mcts-quiz2.png" width="936" height="702" alt="Quiz 02 MCTS trong slide (Lecture2-P2, slide 39)" loading="lazy"><figcaption>Quiz 02 MCTS trong slide (Lecture2-P2, slide 39)</figcaption></figure>
-<p><strong>Quiz 02 (slide 39):</strong> B đã chọn là lá, n_B = 2 ≠ 0 → <strong>expand</strong> thành 2 con B₁, B₂ (t = 0, n = 0) → current = B₁ (trái trước) → rollout ra 5 → backprop: <strong>B₁: t = 5, n = 1; B: t = 6, n = 3; cha: n = 11, t tăng thêm 5</strong>; A, C không đổi.</p>
-<h3 id="m1-5">1.5. Bài tập: Review Exercise 01 – Search for single agents</h3>
+<h3 id="m1-5">1.5. Bài tập lý thuyết HW02 (lớp 20TT): local search, heuristic, cắt tỉa khi có chance node</h3>
 <blockquote>
-<p><strong>Lưu ý theo lời cô:</strong> đề <strong>không có câu chạy tay</strong> search. Các bài 1.5–1.7 dùng để hiểu bản chất thuật toán (vì sao A* tối ưu khi h admissible/consistent, α-β cắt ở đâu và vì sao không đổi kết quả). Đọc lời giải, tự giải thích lại bằng lời là đủ; đừng tốn thời gian luyện trace.</p>
-</blockquote>
-<p><em>Nguồn: <code>2025-ReviewExercise01-…-Solution.docx</code> (đề + đáp án của GV, đã kiểm tra lại).</em></p>
-<blockquote>
-<p><strong>Bản 2026 (cô cập nhật 12/2026):</strong> Q1 giữ nguyên nội dung, chỉ đổi tên thành &quot;Problem formulation&quot;. <strong>Thêm Q2 mới</strong> về mô hình hoá bài <em>Jealous husbands</em> và <em>Wolf, goat, cabbage</em> (giải ở mục <strong>1.9</strong>). Câu đồ thị thành Q3 và <strong>bỏ IDS</strong>, các đáp án còn lại giữ nguyên. Câu 4-queens thành Q4, không đổi.</p>
-</blockquote>
-<p><strong>Q1. Missionaries &amp; Cannibals</strong> (state = các phần tử ở hai bờ, VD Side1{M,M,C,C}, Side2{M,C,B}).</p>
-<ul>
-<li>Initial: Side1{M,M,M,C,C,C,B}, Side2{}; Goal: Side1{}, Side2{M,M,M,C,C,C,B}; mỗi bước chi phí 1.</li>
-<li>Action: chở 1–2 người từ bờ có thuyền sang bờ kia, sao cho <strong>ở cả hai bờ</strong>, số M bằng 0 hoặc ≥ số C.</li>
-<li>Số state tối đa theo đáp án: 7 phần tử, mỗi cái ở 1 trong 2 bờ → 2⁷ = <strong>128</strong> (nếu coi các M giống nhau, các C giống nhau thì chỉ có 4·4·2 = 32). Số state <strong>reachable = 16</strong>.</li>
-<li><span class="flag warn">Chú ý</span> Danh sách 16 state trong đáp án bị <strong>lặp một dòng</strong> (&quot;Side1{C,C,B}, Side2{M,M,M,C}&quot; xuất hiện 2 lần). Dòng đúng còn thiếu là <strong>Side1{C,C}, Side2{M,M,M,C,B}</strong>.</li>
-</ul>
-<p><span class="flag warn">Chú ý</span> <strong>Bản 2026</strong> đã bỏ dòng trùng nhưng xoá luôn nửa sau của danh sách: lời giải chỉ còn <strong>8 dòng</strong> mà vẫn ghi &quot;16 reachable states&quot;. Câu &quot;The last one is only reachable through the goal state&quot; cũng không còn khớp với dòng cuối. Danh sách đủ 16 trạng thái (mình liệt kê lại bằng BFS; B = thuyền):</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>#</th>
-  <th>Side1</th>
-  <th>Side2</th>
-  <th>Bản 2026</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>1</td>
-  <td>MMMCCC B</td>
-  <td>–</td>
-  <td>có (initial)</td>
-</tr>
-<tr>
-  <td>2</td>
-  <td>MMMCC B</td>
-  <td>C</td>
-  <td>có</td>
-</tr>
-<tr>
-  <td>3</td>
-  <td>MMMCC</td>
-  <td>C B</td>
-  <td>có</td>
-</tr>
-<tr>
-  <td>4</td>
-  <td>MMMC B</td>
-  <td>CC</td>
-  <td>có</td>
-</tr>
-<tr>
-  <td>5</td>
-  <td>MMMC</td>
-  <td>CC B</td>
-  <td>có</td>
-</tr>
-<tr>
-  <td>6</td>
-  <td>MMM</td>
-  <td>CCC B</td>
-  <td><strong>thiếu</strong></td>
-</tr>
-<tr>
-  <td>7</td>
-  <td>MMCC B</td>
-  <td>MC</td>
-  <td>có</td>
-</tr>
-<tr>
-  <td>8</td>
-  <td>MMCC</td>
-  <td>MC B</td>
-  <td>có</td>
-</tr>
-<tr>
-  <td>9</td>
-  <td>MC B</td>
-  <td>MMCC</td>
-  <td><strong>thiếu</strong></td>
-</tr>
-<tr>
-  <td>10</td>
-  <td>MC</td>
-  <td>MMCC B</td>
-  <td><strong>thiếu</strong></td>
-</tr>
-<tr>
-  <td>11</td>
-  <td>CCC B</td>
-  <td>MMM</td>
-  <td><strong>thiếu</strong></td>
-</tr>
-<tr>
-  <td>12</td>
-  <td>CC B</td>
-  <td>MMMC</td>
-  <td><strong>thiếu</strong></td>
-</tr>
-<tr>
-  <td>13</td>
-  <td>CC</td>
-  <td>MMMC B</td>
-  <td><strong>thiếu</strong></td>
-</tr>
-<tr>
-  <td>14</td>
-  <td>C B</td>
-  <td>MMMCC</td>
-  <td><strong>thiếu</strong>: chỉ tới được từ goal (đây là &quot;the last one&quot; mà đáp án nói tới)</td>
-</tr>
-<tr>
-  <td>15</td>
-  <td>C</td>
-  <td>MMMCC B</td>
-  <td><strong>thiếu</strong></td>
-</tr>
-<tr>
-  <td>16</td>
-  <td>–</td>
-  <td>MMMCCC B</td>
-  <td>có (goal)</td>
-</tr>
-</tbody>
-</table></div>
-<figure><img src="img/ex01-mc-states.png" width="600" height="306" alt="Đáp án GV: 16 trạng thái reachable và các bước chở người (▲ = missionary, ● = cannibal, m/c = số người chở)" loading="lazy"><figcaption>Đáp án GV: 16 trạng thái reachable và các bước chở người (▲ = missionary, ● = cannibal, m/c = số người chở)</figcaption></figure>
-<p><strong>Q2. Đồ thị:</strong> S→A (2), S→B (4), A→B (1), A→C (3), B→G (5), C→G (2); h(S)=10, h(A)=7, h(B)=5, h(C)=4, h(G)=0. Hoà thì xét theo alphabet.</p>
-<figure><img src="img/ex01-graph.png" width="824" height="295" alt="Đề Q2: đồ thị có hướng với chi phí cạnh và h của từng đỉnh" loading="lazy"><figcaption>Đề Q2: đồ thị có hướng với chi phí cạnh và h của từng đỉnh</figcaption></figure>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>Thuật toán</th>
-  <th>Expanded</th>
-  <th>Path</th>
-  <th>Frontier cuối</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>BFS (goal test khi sinh)</td>
-  <td>S A B</td>
-  <td>S-B-G (cost 9)</td>
-  <td>{C}</td>
-</tr>
-<tr>
-  <td>UCS</td>
-  <td>S A B C G</td>
-  <td><strong>S-A-C-G (cost 7, tối ưu)</strong></td>
-  <td>{}</td>
-</tr>
-<tr>
-  <td>DFS (tránh lặp trên đường đi)</td>
-  <td>S A B</td>
-  <td>S-A-B-G (cost 8)</td>
-  <td>–</td>
-</tr>
-<tr>
-  <td>IDS</td>
-  <td>l=0: {S}; l=1: {S A B}; l=2: {S A B C B}</td>
-  <td>S-B-G</td>
-  <td>–</td>
-</tr>
-<tr>
-  <td>Greedy</td>
-  <td>S B</td>
-  <td>S-B-G</td>
-  <td>{A}</td>
-</tr>
-<tr>
-  <td>A*</td>
-  <td>S A B G</td>
-  <td><strong>S-A-B-G (cost 8 – KHÔNG tối ưu)</strong></td>
-  <td>{C}</td>
-</tr>
-</tbody>
-</table></div>
-<p><em>Chi tiết UCS:</em> S(0) → A(2), B(4) → expand A: B qua A = 3 &lt; 4 (cập nhật), C = 5 → expand B(3): G = 8 → expand C(5): G qua C = 7 &lt; 8 (cập nhật) → expand G(7).<br />
-<em>Chi tiết A*:</em> S → A: f = 2+7 = 9, B: f = 4+5 = 9 (hoà → A) → expand A: B: f = 3+5 = 8, C: f = 5+4 = 9 → expand B: G: f = 8+0 = 8 → expand G → trả về cost 8.<br />
-<em>Vì sao A* sai?</em> h <strong>không admissible</strong>: h*(S)=7 &lt; 10, h*(A)=5 &lt; 7, h*(C)=2 &lt; 4 (h(B)=5=h*(B) thì đúng). h(C) bị thổi phồng nên C bị &quot;đẩy&quot; ra sau G. Không admissible ⇒ <strong>không consistent</strong> (vì consistent ⇒ admissible).</p>
-<figure><img src="img/ex01-4queens-S.png" width="244" height="243" alt="Đề Q3: trạng thái S (hậu ở hàng 1, 2, 1, 4 của cột 1–4)" loading="lazy"><figcaption>Đề Q3: trạng thái S (hậu ở hàng 1, 2, 1, 4 của cột 1–4)</figcaption></figure>
-<p><strong>Q3. 4-queens</strong> (mỗi cột 1 hậu): tổng <strong>4⁴ = 256</strong> state; mỗi state có <strong>3·4 = 12</strong> successor; h = số cặp tấn công. State S (Q1 hàng 1, Q2 hàng 2, Q3 hàng 1, Q4 hàng 4) có <strong>h = 5</strong> {Q1-Q2, Q1-Q3, Q1-Q4, Q2-Q3, Q2-Q4}.<br />
-Steepest-ascent hill climbing: tầng 1 tốt nhất h = 2 (dời Q2), tầng 2 tốt nhất h = 1, rồi <strong>kẹt ở local minimum</strong>: không successor nào có h = 0 → <strong>không giải được nếu không có sideways move / random restart</strong>. 4-queens có đúng 2 nghiệm: (2,4,1,3) và (3,1,4,2).</p>
-<figure><img src="img/ex01-4queens-hc1.png" width="1055" height="606" alt="Đáp án GV, tầng 1: 12 successor của S, tốt nhất là dời Q2 (h = 2, ô xanh)" loading="lazy"><figcaption>Đáp án GV, tầng 1: 12 successor của S, tốt nhất là dời Q2 (h = 2, ô xanh)</figcaption></figure>
-<figure><img src="img/ex01-4queens-hc2.png" width="1055" height="623" alt="Đáp án GV, tầng 2: tốt nhất là h = 1 (dời Q1), sau đó không successor nào có h = 0 → kẹt ở local minimum" loading="lazy"><figcaption>Đáp án GV, tầng 2: tốt nhất là h = 1 (dời Q1), sau đó không successor nào có h = 0 → kẹt ở local minimum</figcaption></figure>
-<figure><img src="img/ex01-4queens-solutions.png" width="366" height="158" alt="Hai nghiệm của 4-queens: (2,4,1,3) và (3,1,4,2)" loading="lazy"><figcaption>Hai nghiệm của 4-queens: (2,4,1,3) và (3,1,4,2)</figcaption></figure>
-<h3 id="m1-6">1.6. Bài tập: Review Exercise 02 – Adversarial search</h3>
-<p><em>Nguồn: <code>2025-ReviewExercise02-…-Solution.docx</code> (đề + đáp án của GV, đã kiểm tra lại).</em></p>
-<blockquote>
-<p><strong>Bản 2026:</strong> Q1 (cây vẽ lại nhưng cùng giá trị lá: minimax = 3, cùng 4 chỗ cắt) và Q2 giữ nguyên. <strong>Q3 MCTS đổi số liệu</strong>: S₀ có <strong>n = 4</strong> thay vì 3, và đề ghi &quot;CS420 only&quot;. Lời giải bản 2026 ở cuối mục này.</p>
-</blockquote>
-<p><strong>Q1. Minimax + α-β.</strong> Cây: MAX(gốc) → MIN₁, MIN₂.<br />
-MIN₁ → MAXa [MIN(3,17), MIN(2,12)], MAXb [MIN(15), MIN(25,0)]; MIN₂ → MAXc [MIN(2,5), MIN(3)], MAXd [MIN(2,14)].</p>
-<figure><img src="img/ex02-alphabeta-de.png" width="486" height="296" alt="Đề Q1: cây game, gốc MAX (vuông), MIN (tròn)" loading="lazy"><figcaption>Đề Q1: cây game, gốc MAX (vuông), MIN (tròn)</figcaption></figure>
-<ul>
-<li><em>Minimax:</em> MAXa = max(3,2) = 3; MAXb = max(15,0) = 15; MIN₁ = 3. MAXc = max(2,3) = 3; MAXd = 2; MIN₂ = 2. <strong>Gốc = 3.</strong></li>
-<li><em>α-β (trái sang phải), 4 chỗ cắt:</em><ol>
-<li>MIN(2,12) dưới MAXa: thấy 2 ⇒ MIN ≤ 2 ≤ α = 3 (MAXa đã có 3) → <strong>cắt lá 12</strong>.</li>
-<li>MAXb: con đầu trả 15 ⇒ MAXb ≥ 15 ≥ β = 3 (MIN₁ đã có 3) → <strong>cắt cả MIN(25,0)</strong>.</li>
-<li>MIN(2,5) dưới MAXc: thấy 2 ⇒ ≤ 2 ≤ α = 3 (α truyền từ gốc) → <strong>cắt lá 5</strong>.</li>
-<li>MIN₂: MAXc trả 3 ⇒ MIN₂ ≤ 3 ≤ α = 3 → <strong>cắt cả MAXd</strong>.</li>
-</ol>
-<ul>
-<li>Đáp án ghi tại mỗi node cặp (α, β), ví dụ MIN₂: β = 3, α = 3. Đi thi nên trình bày như vậy.</li>
-</ul>
-</li>
-</ul>
-<figure><img src="img/ex02-alphabeta-giai.png" width="500" height="292" alt="Đáp án GV: cặp (α, β) tại mỗi node, các nhánh bị cắt có dấu gạch" loading="lazy"><figcaption>Đáp án GV: cặp (α, β) tại mỗi node, các nhánh bị cắt có dấu gạch</figcaption></figure>
-<p><strong>Q2. Expectimax có cận (mọi giá trị ≤ 2).</strong> Cây: MAX → 2 chance node (xác suất 0.5/0.5) → 4 MIN node với lá (2,2), (1,2), (0,2), (−1,0).</p>
-<figure><img src="img/ex02-expectimax-de.png" width="584" height="328" alt="Đề Q2: MAX → chance (0.5/0.5) → MIN → lá; biết mọi giá trị ≤ 2" loading="lazy"><figcaption>Đề Q2: MAX → chance (0.5/0.5) → MIN → lá; biết mọi giá trị ≤ 2</figcaption></figure>
-<ul>
-<li>Chance trái = 0.5·2 + 0.5·1 = <strong>1.5</strong>, chance phải = 0.5·0 + 0.5·(−1) = −0.5, gốc = 1.5.</li>
-<li>Đáp án GV: ở chance phải, MIN trái = 0 ⇒ chance phải ≤ 0.5·0 + 0.5·2 = 1 &lt; 1.5 → <strong>cắt cả MIN phải</strong> (lá −1, 0).</li>
-<li><span class="flag tip">Mẹo</span> Còn <strong>cắt sớm hơn được nữa</strong>: ngay khi thấy lá <strong>0</strong> đầu tiên, MIN đó đã ≤ 0, nên chance phải ≤ 0.5·0 + 0.5·2 = 1 &lt; 1.5 → cắt luôn <strong>lá 2</strong> của MIN đó và cả MIN phải. Nếu đề hỏi &quot;mark <strong>any</strong> branches that can be pruned&quot; thì ghi cả hai chỗ.</li>
-</ul>
-<figure><img src="img/ex02-expectimax-giai.png" width="1928" height="1028" alt="Đáp án GV: giá trị expectimax tại mỗi node (gốc = 1.5)" loading="lazy"><figcaption>Đáp án GV: giá trị expectimax tại mỗi node (gốc = 1.5)</figcaption></figure>
-<p><strong>Q3. MCTS</strong> (<em>đề ghi &quot;APCS only&quot;</em>). Cây: S₀(t=30, n=3) → S₁(t=20, n=2) [S₃(0,0), S₄(5,1)], S₂(t=10, n=1); C = 2; rollout ra 20.</p>
-<figure><img src="img/ex02-mcts-truoc.png" width="787" height="456" alt="Đề Q3: cây MCTS trước vòng lặp (t = tổng reward, n = số lần thăm)" loading="lazy"><figcaption>Đề Q3: cây MCTS trước vòng lặp (t = tổng reward, n = số lần thăm)</figcaption></figure>
-<ul>
-<li><strong>Đáp án GV (thế t trực tiếp):</strong> S₁ = 20 + 2√(ln3/2) = <strong>21.482</strong>, S₂ = 10 + 2√(ln3/1) = <strong>12.096</strong> → chọn S₁; S₃ có n = 0 ⇒ ∞ (S₄ = 5 + 2√(ln2/1) = 6.665) → chọn S₃ → rollout 20 → <strong>S₃: (20,1), S₁: (40,3), S₀: (50,4)</strong>, S₂ và S₄ giữ nguyên.</li>
-<li><strong>Nếu dùng đúng định nghĩa Vᵢ = t/n:</strong> S₁ = 10 + 1.482 = <strong>11.482</strong> &lt; S₂ = 12.096 → chọn <strong>S₂</strong>; S₂ là lá, n = 1 ≠ 0 → expand S₂, rollout từ con đầu tiên → con mới (20,1), S₂: (30,2), S₀: (50,4).</li>
-<li>→ Đây là ví dụ cụ thể cho thấy hai cách tính cho kết quả khác nhau. <strong>Hãy hỏi cô</strong> muốn dùng cách nào; nếu không hỏi được thì trình bày theo cách của đáp án GV (thế t) và ghi chú thêm một dòng về cách tính trung bình.</li>
-</ul>
-<figure><img src="img/ex02-mcts-sau.png" width="853" height="494" alt="Đáp án GV sau một vòng: S₃ (20, 1), S₁ (40, 3), S₀ (50, 4)" loading="lazy"><figcaption>Đáp án GV sau một vòng: S₃ (20, 1), S₁ (40, 3), S₀ (50, 4)</figcaption></figure>
-<p><strong>Q3 bản 2026.</strong> S₀ (t = 30, <strong>n = 4</strong>); các node khác giữ nguyên: S₁ (20, 2) có con S₃ (0, 0), S₄ (5, 1); S₂ (10, 1). C = 2, rollout ra 20.</p>
-<figure><img src="img/re26-mcts-truoc.png" width="600" height="340" alt="Đề Q3 bản 2026: S₀ có t = 30, n = 4" loading="lazy"><figcaption>Đề Q3 bản 2026: S₀ có t = 30, n = 4</figcaption></figure>
-<ul>
-<li><strong>Đáp án của cô (thế t trực tiếp):</strong> S₁ = 20 + 2√(ln4/2) = 20 + 1.665 = <strong>21.665</strong>; S₂ = 10 + 2√(ln4/1) = 10 + 2.355 = <strong>12.355</strong> → chọn S₁. Ở S₁: S₃ có n = 0 nên = ∞; S₄ = 5 + 2√(ln2/1) = <strong>6.665</strong> → chọn S₃. Rollout ra 20 → <strong>S₃ (20, 1), S₁ (40, 3), S₀ (50, 5)</strong>; S₂ và S₄ giữ nguyên.</li>
-<li><strong>Tính theo trung bình t/n:</strong> S₁ = 10 + 1.665 = <strong>11.665</strong> &lt; S₂ = 10 + 2.355 = <strong>12.355</strong> → chọn <strong>S₂</strong>. Hai cách vẫn cho kết quả khác nhau như bản 2025, nên đi thi hãy viết theo cách của cô và ghi thêm một dòng về cách tính trung bình.</li>
-<li><span class="flag tip">Mẹo</span> <strong>Vì sao sửa thành n = 4:</strong> mỗi node được tính 1 lần thăm ở lần rollout đầu tiên của chính nó. S₁ có n = 2 = 1 (của S₁) + 1 (của S₄), t = 20 = 15 + 5. Áp cùng quy tắc cho S₀: n = 1 + 2 + 1 = <strong>4</strong>, t = 0 + 20 + 10 = 30. Bản 2025 ghi n(S₀) = 3 là thiếu lần thăm của chính S₀. Dùng quy tắc này để tự kiểm tra một cây MCTS có nhất quán không.</li>
-</ul>
-<figure><img src="img/re26-mcts-sau.png" width="600" height="340" alt="Đáp án của cô sau một vòng (bản 2026): S₃ (20, 1), S₁ (40, 3), S₀ (50, 5)" loading="lazy"><figcaption>Đáp án của cô sau một vòng (bản 2026): S₃ (20, 1), S₁ (40, 3), S₀ (50, 5)</figcaption></figure>
-<h3 id="m1-7">1.7. Luyện thêm: file <em>ReviewExercisesForMidterm</em> – phần Search (Q1–Q5)</h3>
-<p><em>Nguồn: bản 2023 (lớp 21CTT, có đáp án) và bản 2025 (cùng đề, không đáp án). Mình đã kiểm tra đáp án 2023: <strong>đều đúng</strong>. Hai câu CSP (Q6, Q7) học ở buổi 2, mục 2.4.</em></p>
-<p><strong>Q1. Three couples:</strong> state = hai tập phần tử ở hai bờ, gồm M1–M3, W1–W3, B. Initial {{M1,M2,M3,W1,W2,W3,B},{}}, goal ngược lại, mỗi bước chi phí 1. Tối đa <strong>2⁷ = 128</strong> state (7 phần tử, mỗi cái ở một trong hai bờ; ở đây người phân biệt được nên 128 là đúng).</p>
-<p><strong>Q2. Tìm kiếm trên đồ thị</strong> (A = start, J = goal; đồ thị vô hướng). Cạnh: A–B 6, A–F 3, B–C 3, B–D 2, C–D 1, C–E 5, D–E 8, E–I 5, E–J 5, F–G 1, F–H 7, G–I 3, H–I 2, I–J 3. h: A10 B8 C5 D7 E3 F6 G5 H3 I1 J0.</p>
-<figure><img src="img/mid-graph.png" width="323" height="220" alt="Đề Q2 midterm: đồ thị vô hướng, start A (xanh), goal J (đỏ), số đỏ cạnh đỉnh là h" loading="lazy"><figcaption>Đề Q2 midterm: đồ thị vô hướng, start A (xanh), goal J (đỏ), số đỏ cạnh đỉnh là h</figcaption></figure>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>Thuật toán</th>
-  <th>Expanded</th>
-  <th>Path</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>BFS</td>
-  <td>A B F C D G H E (gặp J khi expand E)</td>
-  <td>A-B-C-E-J</td>
-</tr>
-<tr>
-  <td>UCS</td>
-  <td>A F G B I D C H J</td>
-  <td>A-F-G-I-J (cost 10)</td>
-</tr>
-<tr>
-  <td>DFS</td>
-  <td>A B C D E</td>
-  <td>A-B-C-D-E-J</td>
-</tr>
-<tr>
-  <td>Greedy</td>
-  <td>A F H I</td>
-  <td>A-F-H-I-J</td>
-</tr>
-<tr>
-  <td>A* (graph)</td>
-  <td>A F G I J</td>
-  <td>A-F-G-I-J (cost 10)</td>
-</tr>
-</tbody>
-</table></div>
-<ul>
-<li>Đáp án BFS có ghi thêm &quot;ABFCGE?&quot; ở bên cạnh: dòng đó <strong>sai</strong>, vì phải expand cả D và H trước E (FIFO).</li>
-<li><strong>Quy ước goal test</strong> (rút ra từ đáp án): BFS, DFS, Greedy kiểm tra goal <strong>khi sinh node</strong> (nên J không nằm trong danh sách expand); UCS và A* kiểm tra <strong>khi lấy node ra khỏi frontier</strong> (nên J có trong danh sách). UCS/A* bắt buộc làm vậy mới đảm bảo optimal.</li>
-<li><em>Trace A*:</em> A → B(f = 6+8 = 14), F(3+6 = 9) → F → G(4+5 = 9), H(10+3 = 13) → G → I(7+1 = 8) → I → E(12+3 = 15), H(9+3 = 12, cập nhật), J(10+0 = 10) → J.</li>
-<li><em>Trace UCS:</em> A → F3, B6 → F → G4, H10 → G → I7 → B(6) → D8, C9 → I(7) → H9, J10, E12 → D(8) → C(9) (C qua D = 9, không tốt hơn) → H(9) → J(10).</li>
-</ul>
-<p><strong>Q3. 8-puzzle, hill climbing + Manhattan</strong> (initial 283/164/7_5 → goal 123/8_4/765): đáp án đúng, h giảm dần <strong>5 → 4 → 3 → 2 → 1 → 0</strong> sau 5 bước (blank đi: lên, lên, trái, xuống, phải). Các successor không chọn: tầng 1 có h = 6, 6; tầng 2: h = 5, 5; tầng 3: h = 4; tầng 5: h = 2.</p>
-<figure><img src="img/mid-8puzzle-hc.png" width="866" height="690" alt="Đáp án file 2023: mỗi tầng chọn trạng thái vàng có h nhỏ nhất, h giảm 5 → 4 → 3 → 2 → 1 → 0" loading="lazy"><figcaption>Đáp án file 2023: mỗi tầng chọn trạng thái vàng có h nhỏ nhất, h giảm 5 → 4 → 3 → 2 → 1 → 0</figcaption></figure>
-<p><strong>Q5. α-β (bổ trợ lý thuyết).</strong> A(MAX) → B, C (MIN); B → D(MAX) [H = 5], E(MAX) [I = 4, J = 9, K = 13]; C → F(MAX) [L = 3], G(MAX) [M = 10].</p>
-<figure><img src="img/mid-alphabeta.png" width="363" height="214" alt="Đề Q5 midterm: cây MAX–MIN–MAX–MIN với giá trị lá" loading="lazy"><figcaption>Đề Q5 midterm: cây MAX–MIN–MAX–MIN với giá trị lá</figcaption></figure>
-<ul>
-<li>Minimax: D = 5, E = 13, B = 5, F = 3, G = 10, C = 3, <strong>A = 5</strong>.</li>
-<li>α-β: B: D = 5 ⇒ β_B = 5; E: I = 4, J = 9 ⇒ E ≥ 9 ≥ β = 5 → <strong>cắt K</strong> (E = 9 tạm thời); B = 5, α_A = 5; C: F = 3 ⇒ C ≤ 3 ≤ α = 5 → <strong>cắt G (và M)</strong>. Bảng: A = 5, B = 5, C = 3, D = 5, E = 9, F = 3, G = X.</li>
-<li>Sắp lại để cắt tỉa tối đa: chỉ cần đổi thứ tự con của E thành <strong>K, J, I</strong> (MAX: con lớn nhất trước). Khi đó K = 13 ≥ β = 5 → cắt luôn J và I. Các node khác đã có thứ tự tốt nhất (B: D(5) trước E; C: F(3) trước G; A: B trước C).</li>
-</ul>
-<figure><img src="img/mid-bishops-S.png" width="149" height="158" alt="Đề Q4 midterm: trạng thái S của bài 4 tượng (mỗi cột một quân)" loading="lazy"><figcaption>Đề Q4 midterm: trạng thái S của bài 4 tượng (mỗi cột một quân)</figcaption></figure>
-<p><strong>Q4. 4-bishops + GA (bổ trợ local search).</strong> 4⁴ = 256 state; 12 successor/state. Fit(n) = 6 − n_b (6 = C(4,2) là số cặp tối đa; tượng chỉ ăn theo <strong>đường chéo</strong>, đếm cả cặp bị chắn).</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>State</th>
-  <th>Cặp tấn công</th>
-  <th>Fit</th>
-  <th>Prob = Fit/ΣFit</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>S1 = 2341</td>
-  <td>4 (3 cặp trên chéo r−c = 1 + 1 cặp cột 2–4)</td>
-  <td>2</td>
-  <td>2/8 = 0.25</td>
-</tr>
-<tr>
-  <td>S2 = 2132</td>
-  <td>2 (cột 1–2, cột 3–4)</td>
-  <td>4</td>
-  <td>0.50</td>
-</tr>
-<tr>
-  <td>S3 = 1232</td>
-  <td>4 (3 cặp trên đường chéo chính + cột 3–4)</td>
-  <td>2</td>
-  <td>0.25</td>
-</tr>
-<tr>
-  <td>S4 = 4321</td>
-  <td>6 (cả 4 con trên một đường chéo)</td>
-  <td>0</td>
-  <td>0</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="m1-8">1.8. Bài tập HW01–HW02 (lớp 20TT): local search, heuristic, cắt tỉa khi có chance node, các chiến lược search</h3>
-<blockquote>
-<p><strong>Nguồn:</strong> <em>2122-CSC14003-20TT-HW01-solution.pdf</em> và <em>HW02-Solution.pdf</em>: bài về nhà lớp 20TT (HK I 2022–2023), có đáp án. Đây <strong>không phải</strong> bài cô cho lớp 24TT làm trên lớp. Vì đề không hỏi chạy tay search, mục này xếp <strong>câu lý thuyết trước</strong> (a–d, nên làm kỹ), <strong>bài chạy tay sau</strong> (e–f, đọc để hiểu).</p>
-<p>HW01 bài 1–4 (khái niệm AI/ML/DL/Data Science, ứng dụng, PEAS, tính chất môi trường của Dota 2) không có trong đề cương cuối kỳ nên bỏ qua.</p>
+<p><strong>Nguồn:</strong> <em>2122-CSC14003-20TT-HW02-Solution.pdf</em>: bài về nhà lớp 20TT (HK I 2022–2023), có đáp án. Đây <strong>không phải</strong> bài cô cho lớp 24TT làm trên lớp. Chỉ giữ các câu lý thuyết; HW01 (khái niệm AI, PEAS, và hai bài chạy tay A*, 6 chiến lược search) đã bỏ vì không thi.</p>
 </blockquote>
 <h4>a) HW02 bài 1 – Local search: câu hỏi ngắn</h4>
 <ol>
@@ -1683,241 +1281,12 @@ MIN₁ → MAXa [MIN(3,17), MIN(2,12)], MAXb [MIN(15), MIN(25,0)]; MIN₂ → MA
 <li>Các nhánh khác không cắt được, vì: là con đầu tiên (2 → 3, 7 → 8…); là con của chance node (14 → 15, 38 → 42…); hoặc nằm dưới một chance node nhiều con nên không nhận được cận từ trên (VD 15 → 19, 39 → 41).</li>
 <li>Đáp án gốc tham khảo CS188 (Berkeley) Summer 2016 Midterm 1, câu Q1d. Số thứ tự node trong lời giải gốc không có trên hình đề; hình của mình đánh số theo đúng các số được nhắc trong lời giải (3, 8, 11, 22, 23, 27, 28, 30, 33, 34, 35, 37, 45).</li>
 </ul>
-<h4>e) HW01 bài 5 – A* graph search cho 8-puzzle với h1, h2 (đọc để hiểu)</h4>
-<figure><img src="img/hw-8puzzle-de.png" width="715" height="110" alt="Trạng thái đầu (i) và goal (ii)" loading="lazy"><figcaption>Trạng thái đầu (i) và goal (ii)</figcaption></figure>
-<ul>
-<li>h1 = số ô sai chỗ = <strong>4</strong> (ô 2, 8, 1, 6). h2 = tổng Manhattan = 1 + 2 + 1 + 1 = <strong>5</strong>.</li>
-<li>Lời giải tối ưu 5 bước: ô trống đi lên, lên, trái, xuống, phải.</li>
-</ul>
-<figure><img src="img/hw-8puzzle-h1.png" width="1010" height="740" alt="Cây A* với h1 (đáp án gốc); đường đỏ là lời giải" loading="lazy"><figcaption>Cây A* với h1 (đáp án gốc); đường đỏ là lời giải</figcaption></figure>
-<figure><img src="img/hw-8puzzle-h2.png" width="760" height="795" alt="Cây A* với h2 (đáp án gốc)" loading="lazy"><figcaption>Cây A* với h2 (đáp án gốc)</figcaption></figure>
-<p>Nhận xét (mình đã chạy lại bằng code):</p>
-<ul>
-<li>Cả hai đều ra lời giải 5 bước, đúng vì h1, h2 đều admissible.</li>
-<li>h2 <strong>dominate</strong> h1 (h2 ≥ h1 ở mọi trạng thái), nên f sát chi phí thật hơn. Ở bài này, với h2 node <code>2 8 3 / _ 1 4 / 7 6 5</code> có f = 7 nên không phải mở rộng; với h1 nó có f = 5, hoà với node khác và bị mở rộng. Kết quả: h1 sinh 13 node, h2 chỉ sinh 11 node.</li>
-<li><span class="flag warn">Chú ý</span> Cả hai cây trong đáp án gốc <strong>thiếu một node</strong>: khi mở rộng <code>1 2 3 / _ 8 4 / 7 6 5</code>, ngoài goal còn sinh <code>1 2 3 / 7 8 4 / _ 6 5</code> (g = 5, h = 2, f = 7). Node này không được mở rộng nên không đổi kết quả, nhưng đề yêu cầu vẽ <strong>mọi</strong> trạng thái được sinh.</li>
-</ul>
-<h4>f) HW01 bài 6 – Các chiến lược search trên bản đồ (đọc để hiểu)</h4>
-<figure><img src="img/hw-graph-cities.png" width="800" height="520" alt="Đề HW01 bài 6: đồ thị, độ dài cạnh và toạ độ các thành phố" loading="lazy"><figcaption>Đề HW01 bài 6: đồ thị, độ dài cạnh và toạ độ các thành phố</figcaption></figure>
-<p>Quy ước đề: hoà thì mở rộng theo thứ tự chữ cái; DFS là tree search, kiểm tra trùng với các node trên đường đi từ gốc; DFS, BFS và GBFS <strong>kiểm tra goal khi sinh node</strong>; h(n) = khoảng cách city block tới S(100, 100).</p>
-<p>h: A 200 · B 170 · C 120 · D 150 · E 110 · F 80 · G 130 · H 80 · M 40 · N 90 · P 60 · S 0.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>Thuật toán</th>
-  <th>Thứ tự mở rộng</th>
-  <th>Đường trả về</th>
-  <th>Chi phí</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>DFS</td>
-  <td>A B C E D G H P N N P H F M</td>
-  <td>A B C F M S</td>
-  <td>185</td>
-</tr>
-<tr>
-  <td>BFS</td>
-  <td>A B D C E G F H N M</td>
-  <td>A B C F M S</td>
-  <td>185</td>
-</tr>
-<tr>
-  <td>UCS</td>
-  <td>A B D C E F G M S</td>
-  <td>A B C F M S</td>
-  <td>185</td>
-</tr>
-<tr>
-  <td>IDS</td>
-  <td>L0: A · L1: A B D · L2: A B C E D E G</td>
-  <td>A B C F M S</td>
-  <td>185</td>
-</tr>
-<tr>
-  <td>GBFS</td>
-  <td>A D E C F M</td>
-  <td>A D E C F M S</td>
-  <td>345</td>
-</tr>
-<tr>
-  <td>A*</td>
-  <td>A B C F M S</td>
-  <td>A B C F M S</td>
-  <td>185</td>
-</tr>
-</tbody>
-</table></div>
-<p>Mình đã chạy lại cả 6 thuật toán bằng code: khớp đáp án gốc.</p>
-<p><span class="flag warn">Chú ý</span> <strong>Điểm lý thuyết đáng giá nhất của bài này:</strong> h ở đây <strong>không admissible</strong>. Đường ngắn nhất thật từ B tới S là B → C → F → M → S = 40 + 30 + 40 + 25 = <strong>135</strong>, nhưng h(B) = 170 &gt; 135. Tương tự ở A (200 &gt; 185), C (120 &gt; 95), F (80 &gt; 65), M (40 &gt; 25). Nguyên nhân: độ dài cạnh trên hình <strong>ngắn hơn</strong> khoảng cách toạ độ (VD cạnh M–S dài 25, còn city block từ M tới S là 40). h cũng <strong>không consistent</strong>: h(B) = 170 &gt; c(B, C) + h(C) = 40 + 120 = 160. A* vẫn ra đường tối ưu 185 là <strong>do may</strong>, không có gì bảo đảm.</p>
-<p><span class="flag tip">Mẹo</span> Nếu đề hỏi &quot;khoảng cách city block có admissible không?&quot;: chỉ chắc chắn khi <strong>mọi cạnh dài ít nhất bằng khoảng cách city block giữa hai đầu</strong>. Khi đó h consistent (theo bất đẳng thức tam giác), nên cũng admissible.</p>
-<h3 id="m1-9">1.9. Review Exercise 01 bản 2026 – Q2: mô hình hoá các bài qua sông</h3>
-<p><em>Nguồn: <code>2026-ReviewExercise01-…-Solution.docx</code>. Đây là câu mới của bản 2026 và đúng kiểu &quot;lý thuyết search&quot; cô nói sẽ thi: không chạy thuật toán, chỉ <strong>mô hình hoá bài toán</strong> (state, action).</em></p>
-<p><strong>Đề.</strong> So với bài Missionaries &amp; Cannibals (Q1, mục 1.5), cách đưa hai bài sau về bài toán search khác ở đâu, nhất là ở <strong>biểu diễn state</strong> và <strong>action function</strong>?</p>
-<ul>
-<li><strong>Jealous husbands:</strong> 3 cặp vợ chồng qua sông, thuyền chở tối đa 2 người. Không người vợ nào được ở cùng chồng của người khác khi chồng mình vắng mặt; luật này áp dụng ở <strong>cả hai bờ và trên thuyền</strong>. Thuyền phải có ít nhất 1 người, ai cũng chèo được.</li>
-<li><strong>Wolf, goat, cabbage:</strong> người nông dân phải chở sói, dê và bắp cải qua sông; thuyền chỉ chở được nông dân và <strong>một</strong> thứ. Nếu bị bỏ lại với nhau mà không có nông dân, sói sẽ ăn dê, dê sẽ ăn bắp cải.</li>
-</ul>
-<details><summary>Đáp án của cô và giải thích</summary>
-
-<p><strong>Jealous husbands</strong></p>
-<ul>
-<li><strong>State:</strong> (H1, H2, H3, W1, W2, W3, B) = vị trí (bờ nào) của từng người chồng Hᵢ, từng người vợ Wᵢ và thuyền B. Tối đa 2⁷ = 128 state.</li>
-<li><strong>Khác M&amp;C:</strong> phải giữ <strong>danh tính</strong> từng người và quan hệ vợ chồng. M&amp;C chỉ cần đếm số M, số C ở mỗi bờ; ở đây biết &quot;bờ trái có 2 chồng, 1 vợ&quot; vẫn chưa biết state có hợp lệ không, vì còn phải biết chồng của người vợ đó có ở đó không.</li>
-<li><strong>Action:</strong> chuyển tập Move từ Sideₐ sang Sideᵦ nếu:<ol>
-<li>thuyền đang ở Sideₐ;</li>
-<li>Move gồm 1 hoặc 2 người đang ở Sideₐ;</li>
-<li>trong Sideₐ − Move, không người vợ nào ở cùng chồng người khác khi vắng chồng mình;</li>
-<li>trong Sideᵦ ∪ Move cũng vậy.</li>
-</ol>
-</li>
-<li><span class="flag tip">Mẹo</span> Đề nói luật áp dụng cả <strong>trên thuyền</strong>, nhưng đáp án không cần thêm điều kiện cho thuyền. Giả sử Move = {Wᵢ, Hⱼ} với i ≠ j. Nếu Hᵢ đang ở Sideₐ thì Hᵢ ở lại, nên Sideᵦ ∪ Move có Wᵢ cùng Hⱼ mà không có Hᵢ: vi phạm điều kiện 4. Nếu Hᵢ không ở Sideₐ thì ngay trước khi đi, Wᵢ đã ở cùng Hⱼ mà vắng Hᵢ: state đó không hợp lệ, nên không thể đang đứng ở đó. Mình kiểm tra bằng BFS: không có nước đi nào thoả điều kiện 3, 4 mà vi phạm luật trên thuyền.</li>
-<li>Lời giải ngắn nhất cần <strong>11 lần qua sông</strong> (BFS: 40 state reachable). Một lời giải:</li>
-</ul>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>Lần</th>
-  <th>Thuyền chở</th>
-  <th>Bờ trái sau đó</th>
-  <th>Bờ phải sau đó</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>1 →</td>
-  <td>H1, W1</td>
-  <td>H2 H3 W2 W3</td>
-  <td>H1 W1</td>
-</tr>
-<tr>
-  <td>2 ←</td>
-  <td>H1</td>
-  <td>H1 H2 H3 W2 W3</td>
-  <td>W1</td>
-</tr>
-<tr>
-  <td>3 →</td>
-  <td>W2, W3</td>
-  <td>H1 H2 H3</td>
-  <td>W1 W2 W3</td>
-</tr>
-<tr>
-  <td>4 ←</td>
-  <td>W1</td>
-  <td>H1 H2 H3 W1</td>
-  <td>W2 W3</td>
-</tr>
-<tr>
-  <td>5 →</td>
-  <td>H2, H3</td>
-  <td>H1 W1</td>
-  <td>H2 H3 W2 W3</td>
-</tr>
-<tr>
-  <td>6 ←</td>
-  <td>H2, W2</td>
-  <td>H1 H2 W1 W2</td>
-  <td>H3 W3</td>
-</tr>
-<tr>
-  <td>7 →</td>
-  <td>H1, H2</td>
-  <td>W1 W2</td>
-  <td>H1 H2 H3 W3</td>
-</tr>
-<tr>
-  <td>8 ←</td>
-  <td>W3</td>
-  <td>W1 W2 W3</td>
-  <td>H1 H2 H3</td>
-</tr>
-<tr>
-  <td>9 →</td>
-  <td>W1, W2</td>
-  <td>W3</td>
-  <td>H1 H2 H3 W1 W2</td>
-</tr>
-<tr>
-  <td>10 ←</td>
-  <td>H3</td>
-  <td>H3 W3</td>
-  <td>H1 H2 W1 W2</td>
-</tr>
-<tr>
-  <td>11 →</td>
-  <td>H3, W3</td>
-  <td>–</td>
-  <td>cả 6 người</td>
-</tr>
-</tbody>
-</table></div>
-<p><strong>Wolf, goat, cabbage</strong> (F = nông dân, W = sói, G = dê, C = bắp cải)</p>
-<ul>
-<li><strong>State:</strong> (Sideₐ, Sideᵦ), mỗi bờ là tập những gì đang ở bờ đó. Tối đa 2⁴ = 16 state, trong đó 10 state hợp lệ (cả 10 đều reachable).</li>
-<li><strong>Khác M&amp;C:</strong> phải giữ danh tính từng thứ (sói, dê, bắp cải khác nhau), và <strong>không cần biến cho thuyền</strong> vì thuyền luôn ở cùng bờ với nông dân.</li>
-<li><strong>Action:</strong> chuyển Move từ Sideₐ sang Sideᵦ nếu:<ol>
-<li>nông dân ở Sideₐ;</li>
-<li>Move = nông dân + tối đa 1 thứ khác đang ở Sideₐ;</li>
-<li>Sideₐ − Move không chứa cả sói và dê;</li>
-<li>Sideₐ − Move không chứa cả dê và bắp cải.</li>
-</ol>
-</li>
-<li>Không cần điều kiện cho Sideᵦ, vì sau khi qua thì nông dân có mặt ở bờ đó.</li>
-<li>Lời giải ngắn nhất <strong>7 lần qua</strong>: chở dê sang → về một mình → chở bắp cải sang → <strong>chở dê về</strong> → chở sói sang → về một mình → chở dê sang. Đổi vai sói và bắp cải cũng được.</li>
-</ul>
-<p><strong>So sánh ba bài</strong></p>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th></th>
-  <th>M&amp;C</th>
-  <th>Jealous husbands</th>
-  <th>Wolf, goat, cabbage</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>Giữ danh tính</td>
-  <td>không (chỉ đếm số)</td>
-  <td>có (ai là vợ ai)</td>
-  <td>có</td>
-</tr>
-<tr>
-  <td>Biến cho thuyền</td>
-  <td>có (B)</td>
-  <td>có (B)</td>
-  <td>không (thuyền đi theo nông dân)</td>
-</tr>
-<tr>
-  <td>Ai chèo thuyền</td>
-  <td>1–2 người bất kỳ</td>
-  <td>1–2 người bất kỳ</td>
-  <td>luôn là nông dân</td>
-</tr>
-<tr>
-  <td>Kiểm tra sau khi đi</td>
-  <td>2 bờ: M = 0 hoặc M ≥ C</td>
-  <td>2 bờ: luật vợ chồng</td>
-  <td>chỉ bờ vừa rời đi</td>
-</tr>
-<tr>
-  <td>Số state tối đa</td>
-  <td>2⁷ = 128</td>
-  <td>2⁷ = 128</td>
-  <td>2⁴ = 16</td>
-</tr>
-</tbody>
-</table></div>
-</details>
-
 <h3 class="todo" id="tu-lam-1">Tự làm cuối buổi 1</h3>
 <ol>
 <li>Viết lại bảng 1.1 ra giấy, không nhìn.</li>
-<li>Che lời giải, chạy lại 6 thuật toán ở 1.5 – Q2 và α-β ở 1.6 – Q1.</li>
-<li>Tính lại MCTS Quiz 01, Quiz 02 (cuối mục 1.4).</li>
-<li>Ghi lại để hỏi cô: Vᵢ trong UCB1 là <strong>t</strong> hay <strong>t/n</strong>?</li>
+<li>Chứng minh consistent ⇒ admissible, cho phản ví dụ chiều ngược lại, và giải thích vì sao A* graph search cần h consistent (ví dụ ở 1.2 a).</li>
+<li>Giải thích bằng lời: vì sao α-β không đổi kết quả minimax; vì sao expectimax nói chung không cắt tỉa được như α-β; 4 bước MCTS và vai trò hai vế của UCB1.</li>
+<li>Làm lại 1.5 a–d không nhìn đáp án.</li>
 </ol>
 <h2 id="buoi-2"><span class="num">Buổi 2</span>Constraint satisfaction (CSP)</h2>
 <blockquote>
@@ -2349,7 +1718,7 @@ Bậc: KG 5, HG 4, BL 4, CT 3, AG 2, ST 2, CM 2. Thứ tự giá trị R → G �
 <p>Lưu ý: DH là <strong>tie-breaker</strong> của MRV và chỉ đếm ràng buộc với biến <strong>chưa gán</strong>.</p>
 <figure><img src="img/ex03-mekong-to-mau.png" width="220" height="261" alt="Đáp án GV: constraint graph đã tô màu (K = Kiên Giang đỏ, B = Bạc Liêu xanh lá, H = Hậu Giang xanh dương, …)" loading="lazy"><figcaption>Đáp án GV: constraint graph đã tô màu (K = Kiên Giang đỏ, B = Bạc Liêu xanh lá, H = Hậu Giang xanh dương, …)</figcaption></figure>
 <h3 id="m2-4">2.4. Bài tập: file <em>ReviewExercisesForMidterm</em> – Q6, Q7</h3>
-<p><em>Cùng file với mục 1.7. Q6 không có đáp án nên mình tự giải; đáp án Q7 của file đúng.</em></p>
+<p><em>Nguồn: file *ReviewExercisesForMidterm</em> (bản 2023 của lớp 21CTT có đáp án, bản 2025 cùng đề không đáp án). Q6 không có đáp án nên mình tự giải; đáp án Q7 của file đúng. Phần search (Q1–Q5) của file này là bài chạy tay nên đã bỏ.*</p>
 <figure><img src="img/mid-map6.png" width="652" height="264" alt="Đề Q6 midterm: bản đồ 6 vùng, hàng trên A | B | C, hàng dưới D | E | F" loading="lazy"><figcaption>Đề Q6 midterm: bản đồ 6 vùng, hàng trên A | B | C, hàng dưới D | E | F</figcaption></figure>
 <figure><img src="img/v-map6.svg" width="470" height="300" alt="Constraint graph của Q6 (mình vẽ): 9 cạnh, B và E có bậc 4" loading="lazy"><figcaption>Constraint graph của Q6 (mình vẽ): 9 cạnh, B và E có bậc 4</figcaption></figure>
 <p><strong>Q6. Bản đồ 6 vùng</strong> (hàng trên A | B | C, hàng dưới D | E | F). Cạnh: A–B, A–D, B–C, B–D, B–E, C–E, C–F, D–E, E–F. Bậc: B 4, E 4, C 3, D 3, A 2, F 2.</p>
@@ -3047,12 +2416,7 @@ function TT-CHECK-ALL(KB, α, symbols, model) returns true or false
 <li><strong>BC:</strong> R? ← R3: F? ← R1: H? ✓ (fact); S? ← R2: A? ✓ (fact) → S ✓ → F ✓ → <strong>R ✓</strong>.</li>
 </ul>
 <h3 id="m3-5">3.5. DPLL</h3>
-<p>Có hai họ thuật toán model checking hiệu quả cho PL:</p>
-<ol>
-<li><strong>Backtracking complete:</strong> DPLL (Davis, Putnam, Logemann, Loveland).</li>
-<li><strong>Local search không complete:</strong> WalkSAT.</li>
-</ol>
-<h4>a) DPLL</h4>
+<p>Thuật toán model checking cho PL có trong đề cương: <strong>DPLL</strong> (Davis, Putnam, Logemann, Loveland), một thuật toán backtracking <strong>complete</strong>.</p>
 <p>Kiểm tra một câu <strong>ở dạng CNF</strong> có <strong>satisfiable</strong> không, bằng cách duyệt sâu (đệ quy) các model, với 3 cải tiến so với liệt kê bảng chân trị:</p>
 <ol>
 <li><strong>Early termination:</strong> clause đúng nếu có <strong>một</strong> literal đúng; cả câu sai nếu có <strong>một</strong> clause sai (mọi literal đều sai). Nhờ vậy tránh duyệt cả cây con. VD (A ∨ B) ∧ (A ∨ C) đúng khi A đúng, bất kể B, C.</li>
@@ -3106,20 +2470,6 @@ function DPLL(clauses, symbols, model) returns true or false
 </li>
 </ul>
 <p><strong>DP (Davis–Putnam, 1960) vs DPLL:</strong> DP <strong>khử dần từng biến</strong> bằng cách resolve mọi cặp clause chứa biến đó với dấu ngược nhau. Số clause có thể tăng <strong>bậc hai</strong> sau mỗi lần khử, dễ hết bộ nhớ. DPLL thì <strong>chọn một literal, giả sử đúng, rút gọn tập clause</strong> rồi thử chứng minh satisfiable, nếu không được thì thử phủ định của literal. DPLL giải lần lượt các bài nhỏ hơn và không nhân chéo tập clause.</p>
-<h4>b) WalkSAT (local search)</h4>
-<pre><code>function WALKSAT(clauses, p, max_flips) returns a satisfying model or failure
-  model ← a random assignment of true/false to the symbols in clauses
-  for i = 1 to max_flips do
-    if model satisfies clauses then return model
-    clause ← a randomly selected clause from clauses that is false in model
-    with probability p flip the value of a randomly selected symbol from clause
-    else flip whichever symbol in clause maximizes the number of satisfied clauses
-  return failure
-</code></pre>
-<ul>
-<li>Hàm đánh giá: <strong>min-conflict</strong>, tức tối thiểu hoá số clause chưa thoả. Cân bằng giữa <strong>tham lam</strong> (lật biến tốt nhất) và <strong>ngẫu nhiên</strong> (lật biến ngẫu nhiên với xác suất p).</li>
-<li>Trả về model → câu <strong>satisfiable</strong>. Trả về failure → <strong>chưa chắc</strong> unsatisfiable (có thể chỉ cần thêm thời gian). Vì vậy WalkSAT <strong>không complete</strong>, không chứng minh được UNSAT, nên <strong>không dùng để chứng minh KB ⊨ α</strong> (VD không dùng để chứng minh một ô an toàn trong Wumpus). Hữu ích khi biết chắc có lời giải.</li>
-</ul>
 <h3 id="m3-6">3.6. Bài tập HW03 (lớp 20TT): valid, PL-resolution, CNF cho bài quân hậu</h3>
 <blockquote>
 <p><strong>Nguồn:</strong> HW03 bài 1, 2, 4 (lớp 20TT, có đáp án).</p>
@@ -4996,51 +4346,7 @@ function ENUMERATE-ALL(vars, e) returns a real number
 <li>Nhân: f₅(B, ¬c) = f₁(B) × f₄(B): f₅(b, ¬c) = 0.5 × 0.25 = <strong>0.125</strong>; f₅(¬b, ¬c) = P(¬c | ¬b) × 0.75 = 1 × 0.75 = <strong>0.75</strong>.</li>
 <li>Chuẩn hoá: P(b | ¬c) = f₅(b, ¬c) / (f₅(b, ¬c) + f₅(¬b, ¬c)) = 0.125 / 0.875 = <strong>1/7 ≈ 0.143</strong>.</li>
 </ul>
-<h4>f) Độ phức tạp của suy diễn chính xác</h4>
-<ul>
-<li>Phụ thuộc mạnh vào <strong>cấu trúc mạng</strong>.</li>
-<li><strong>Singly connected (polytree):</strong> giữa hai node bất kỳ có <strong>nhiều nhất một đường đi vô hướng</strong>. Thời gian và bộ nhớ <strong>tuyến tính</strong> theo kích thước mạng (= tổng số ô CPT); nếu số cha mỗi node bị chặn bởi hằng số thì cũng tuyến tính theo số node.</li>
-<li><strong>Multiply connected:</strong> worst case <strong>hàm mũ</strong> cả thời gian lẫn bộ nhớ, kể cả khi số cha bị chặn. Suy diễn trong BN tổng quát là <strong>NP-hard</strong>.</li>
-</ul>
-<figure><img src="img/s-bn-polytree.png" width="936" height="702" alt="Slide 37 (Lecture4-P3): trái là polytree (burglary), phải là mạng multiply connected (Cloudy – Sprinkler – Rain – WetGrass)" loading="lazy"><figcaption>Slide 37 (Lecture4-P3): trái là polytree (burglary), phải là mạng multiply connected (Cloudy – Sprinkler – Rain – WetGrass)</figcaption></figure>
-<h4>g) Dựng Bayesian network</h4>
-<p><strong>4 kịch bản học BN:</strong></p>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th></th>
-  <th>Cấu trúc</th>
-  <th>Biến</th>
-  <th>Cách làm</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>1</td>
-  <td>Biết</td>
-  <td>Quan sát hết</td>
-  <td>Chỉ cần tính các ô CPT</td>
-</tr>
-<tr>
-  <td>2</td>
-  <td>Biết</td>
-  <td>Có biến ẩn</td>
-  <td>Gradient descent (greedy hill-climbing) theo hàm tiêu chí</td>
-</tr>
-<tr>
-  <td>3</td>
-  <td>Chưa biết</td>
-  <td>Quan sát hết</td>
-  <td>Tìm kiếm trong không gian mô hình để dựng topology</td>
-</tr>
-<tr>
-  <td>4</td>
-  <td>Chưa biết</td>
-  <td>Ẩn hết</td>
-  <td>Chưa có thuật toán tốt</td>
-</tr>
-</tbody>
-</table></div>
+<h4>f) Dựng Bayesian network</h4>
 <p><strong>Cơ sở:</strong> chain rule luôn đúng: P(x₁, …, xₙ) = Πᵢ P(xᵢ | xᵢ₋₁, …, x₁). Ta khẳng định với mọi biến: <strong>P(Xᵢ | Xᵢ₋₁, …, X₁) = P(Xᵢ | Parents(Xᵢ))</strong> với Parents(Xᵢ) ⊆ {Xᵢ₋₁, …, X₁}. Tức là <strong>mỗi node độc lập có điều kiện với các node đứng trước khác khi biết cha</strong>.</p>
 <p><strong>Thuật toán dựng mạng:</strong></p>
 <ol>
@@ -5082,7 +4388,7 @@ P(F, T, A, S, L, R) = P(F)·P(T | F)·P(A | F, T)·P(S | F, T, A)·P(L | F, T, A
 <li>Mạng <strong>gần như đầy đủ</strong> (k ≈ n) thì <strong>không tiết kiệm</strong> được bao nhiêu. BN hữu ích cho <strong>miền thưa</strong> (mỗi thành phần chỉ tương tác với một phần nhỏ các thành phần khác); nếu không thưa, có thể phải đặt giả định đơn giản hoá.</li>
 <li>CPT lấy từ đâu: từ <strong>chuyên gia</strong> (mệt, tốn, không luôn đáng tin) hoặc từ <strong>dữ liệu</strong> (machine learning học cả cấu trúc và số; khó có đủ dữ liệu nhưng thường vẫn tốt hơn cho FJPD).</li>
 </ul>
-<h4>h) Quiz 01 slide (slide 16): Snuffles</h4>
+<h4>g) Quiz 01 slide (slide 16): Snuffles</h4>
 <p>Có hai bệnh: viêm xoang <strong>S</strong> và cúm <strong>F</strong>. S do dị ứng <strong>A</strong> hoặc cúm gây ra. Ba triệu chứng: đau đầu <strong>H</strong>, sổ mũi <strong>R</strong>, sốt <strong>V</strong>. R và H do <strong>chỉ</strong> S trực tiếp gây ra; V <strong>chỉ</strong> do F. Chọn mạng mô hình hoá tốt nhất.</p>
 <figure><img src="img/s-bn-quiz1-snuffles.png" width="936" height="702" alt="Slide 16 (Lecture4-P3): bốn mạng ứng viên (i)–(iv) của Quiz 01" loading="lazy"><figcaption>Slide 16 (Lecture4-P3): bốn mạng ứng viên (i)–(iv) của Quiz 01</figcaption></figure>
 <p><strong>Đáp án: (ii)</strong> A → S ← F, S → R, S → H, F → V: đúng mọi quan hệ nhân quả trực tiếp trong đề.</p>
@@ -5091,7 +4397,7 @@ P(F, T, A, S, L, R) = P(F)·P(T | F)·P(A | F, T)·P(S | F, T, A)·P(L | F, T, A
 <li><strong>(iii) không tốt nhất:</strong> thừa cạnh <strong>A → R</strong>, nói dị ứng gây sổ mũi <strong>trực tiếp</strong>, trái với &quot;R do chỉ S gây ra&quot; (đề nói dị ứng gây sổ mũi <strong>gián tiếp</strong>). Mạng vẫn biểu diễn được phân phối đúng nhưng thừa tham số: R có 2 cha nên CPT 4 dòng thay vì 2.</li>
 <li><strong>(iv) sai:</strong> <strong>thiếu cạnh F → S</strong>, nên không biểu diễn được việc cúm gây viêm xoang (mạng này cho S độc lập với F).</li>
 </ul>
-<h4>i) Quiz 02 slide (slide 17): Rainy city, dựng mạng</h4>
+<h4>h) Quiz 02 slide (slide 17): Rainy city, dựng mạng</h4>
 <p>Kim nhìn trời mỗi sáng: trời <strong>nhiều mây (C)</strong> thì mang <strong>ô (U)</strong> 80 %, không mây thì vẫn mang 10 %. Sáng nhiều mây thì chiều <strong>mưa (R)</strong> 70 %, sáng quang thì 30 %. London có 60 % buổi sáng nhiều mây. Chiều về Kim có thể <strong>ướt (W)</strong>: mưa và có ô thì 20 %; mưa mà quên ô thì <strong>chắc chắn</strong> ướt; không mưa thì 10 % dù có ô hay không.</p>
 <p><strong>Mạng:</strong> C → U, C → R, U → W, R → W.</p>
 <figure><img src="img/v-bn-rainy.svg" width="660" height="380" alt="Đáp án Quiz 02 Rainy city (mình vẽ): bốn node C, U, R, W và các CPT đọc từ đề" loading="lazy"><figcaption>Đáp án Quiz 02 Rainy city (mình vẽ): bốn node C, U, R, W và các CPT đọc từ đề</figcaption></figure>
@@ -5128,7 +4434,7 @@ P(F, T, A, S, L, R) = P(F)·P(T | F)·P(A | F, T)·P(S | F, T, A)·P(L | F, T, A
 <li>P(w) = Σ_{c,u,r} P(c)P(u | c)P(r | c)P(w | r, u) = 0.6·0.282 + 0.4·0.346 = 0.1692 + 0.1384 = <strong>0.3076</strong>. (Với c: 0.56·0.2 + 0.14·1 + 0.24·0.1 + 0.06·0.1 = 0.282; với ¬c: 0.03·0.2 + 0.27·1 + 0.07·0.1 + 0.63·0.1 = 0.346.)</li>
 <li>P(c | w) = 0.1692 / 0.3076 ≈ <strong>0.550</strong>.</li>
 </ul>
-<h4>j) Quiz 02 slide (slide 38–39): Mayan Apocalypse</h4>
+<h4>i) Quiz 02 slide (slide 38–39): Mayan Apocalypse</h4>
 <p>Mùi lưu huỳnh <strong>S</strong> do trứng thối <strong>E</strong> hoặc điềm tận thế Maya <strong>M</strong>; M còn làm <strong>sôi đại dương B</strong>. Mạng: E → S ← M, M → B.</p>
 <figure><img src="img/s-bn-quiz2-mayan.png" width="936" height="702" alt="Slide 38 (Lecture4-P3): mạng E, M, S, B và các CPT của Quiz 02" loading="lazy"><figcaption>Slide 38 (Lecture4-P3): mạng E, M, S, B và các CPT của Quiz 02</figcaption></figure>
 <p>CPT: P(+e) = 0.4; P(+m) = 0.1; P(+s | +e, +m) = 1.0, P(+s | +e, −m) = 0.8, P(+s | −e, +m) = 0.3, P(+s | −e, −m) = 0.1; P(+b | +m) = 1.0, P(+b | −m) = 0.1.</p>
@@ -5214,15 +4520,7 @@ P(F, T, A, S, L, R) = P(F)·P(T | F)·P(A | F, T)·P(S | F, T, A)·P(L | F, T, A
 <p><span class="flag tip">Mẹo</span> Trình bày bài BN trong đề: (1) viết joint thành tích CPT; (2) viết biểu thức cần tính thành tổng trên biến ẩn; (3) lập bảng từng số hạng như trên; (4) chuẩn hoá hoặc chia cho P(evidence).</p>
 <h3 id="m5-3">5.3. Decision tree ID3: lý thuyết, ví dụ Restaurant và Weather, Quiz 01</h3>
 <p><span class="flag tip">Mẹo</span> <strong>Công thức ID3 (entropy, average entropy, information gain) có sẵn ở trang cuối đề</strong> (cô xác nhận). Không cần học thuộc, nhưng phải hiểu ý nghĩa để tự kiểm tra kết quả: H = 0 khi node thuần một lớp; H lớn nhất bằng log₂k khi k lớp chia đều; IG luôn ≥ 0. Luyện bấm máy tính cho nhanh.</p>
-<h4>a) Học có giám sát (supervised learning)</h4>
-<ul>
-<li><strong>Training set</strong> gồm N ví dụ có nhãn (x₁, y₁), …, (x_N, y_N), mỗi yⱼ sinh ra từ một hàm <strong>chưa biết</strong> y = f(x). yⱼ gọi là <strong>ground truth</strong> (đáp án thật mà mô hình phải đoán). Huấn luyện là tìm <strong>hypothesis h ≈ f</strong>.</li>
-<li>h lấy từ <strong>hypothesis space H</strong> (VD tập đa thức bậc 3, tập công thức 3-SAT). Chọn H nhờ hiểu biết trước về quá trình sinh dữ liệu, nhờ <strong>EDA</strong> (exploratory data analysis: kiểm định thống kê, trực quan hoá), hoặc thử nhiều H rồi đánh giá cái nào tốt nhất.</li>
-<li>h <strong>consistent</strong> nếu khớp f trên <strong>mọi</strong> ví dụ huấn luyện: ∀xᵢ h(xᵢ) = yᵢ. Với dữ liệu liên tục thì tìm hàm <strong>best-fit</strong> (h(xᵢ) gần yᵢ).</li>
-<li><strong>Ockham's razor:</strong> chọn <strong>hypothesis consistent đơn giản nhất</strong>.</li>
-<li>Chất lượng h đo bằng độ chính xác trên <strong>test set</strong> → <strong>khả năng tổng quát hoá (generalization)</strong>. Test set phải cùng phân phối với training set.</li>
-</ul>
-<h4>b) Decision tree</h4>
+<h4>a) Decision tree</h4>
 <ul>
 <li>Decision tree là thuật toán học có giám sát, dự đoán đầu ra bằng <strong>các luật quyết định</strong> học từ đặc trưng của dữ liệu. Là khối cơ bản cho các thuật toán phức tạp hơn như <strong>random forest</strong>, <strong>gradient boosting</strong>.</li>
 <li>Mỗi node trong là <strong>một phép kiểm tra trên một thuộc tính</strong>, mỗi nhánh là một giá trị, mỗi lá là một <strong>nhãn</strong>.</li>
@@ -5231,7 +4529,7 @@ P(F, T, A, S, L, R) = P(F)·P(T | F)·P(A | F, T)·P(S | F, T, A)·P(L | F, T, A
 <figure><img src="img/s-id3-restaurant-data.png" width="936" height="702" alt="Slide 11 (Lecture5-P2): 12 ví dụ huấn luyện của bài Restaurant waiting (6 Yes, 6 No)" loading="lazy"><figcaption>Slide 11 (Lecture5-P2): 12 ví dụ huấn luyện của bài Restaurant waiting (6 Yes, 6 No)</figcaption></figure>
 <p><strong>Học cây = chia để trị:</strong> chia dữ liệu thành các tập con ngày càng nhỏ, mỗi lần chia theo <strong>một</strong> thuộc tính. Sau khi chia, mỗi nhánh là một bài toán học cây mới với <strong>ít ví dụ hơn và bớt một thuộc tính</strong>.</p>
 <figure><img src="img/s-id3-split.png" width="936" height="702" alt="Slide 13 (Lecture5-P2): (a) chia theo Type không giúp tách Yes/No; (b) chia theo Patrons tách tốt, sau đó Hungry là phép thử thứ hai khá tốt" loading="lazy"><figcaption>Slide 13 (Lecture5-P2): (a) chia theo Type không giúp tách Yes/No; (b) chia theo Patrons tách tốt, sau đó Hungry là phép thử thứ hai khá tốt</figcaption></figure>
-<h4>c) Thuật toán LEARN-DECISION-TREE (ID3)</h4>
+<h4>b) Thuật toán LEARN-DECISION-TREE (ID3)</h4>
 <pre><code>function LEARN-DECISION-TREE(examples, attributes, parent_examples) returns a tree
   if examples is empty then return PLURALITY-VALUE(parent_examples)
   else if all examples have the same classification then return the classification
@@ -5283,7 +4581,7 @@ P(F, T, A, S, L, R) = P(F)·P(T | F)·P(A | F, T)·P(S | F, T, A)·P(L | F, T, A
 <li>Cây học được phân loại đúng mọi ví dụ <strong>mà không cần</strong> Raining và Reservation, và phát hiện quy luật bất ngờ (khách chờ đồ <strong>Thái</strong> vào <strong>cuối tuần</strong>). Nhưng nó chắc chắn sai ở những trường hợp chưa thấy (VD chờ 0–10 phút, quán đầy, khách không đói?).</li>
 <li>Cách đơn giản nhất là một lá cho mỗi ví dụ (<strong>memory-based</strong>) nhưng <strong>tổng quát hoá kém</strong>. Cách tốt: chia sao cho <strong>độ thuần (purity)</strong> của mỗi nhánh tăng (chỉ toàn yes hoặc toàn no).</li>
 </ul>
-<h4>d) Entropy và information gain</h4>
+<h4>c) Entropy và information gain</h4>
 <ul>
 <li><p><strong>Entropy</strong> đo độ bất định của biến ngẫu nhiên V với các giá trị vₖ có xác suất P(vₖ):</p>
 <p><strong>H(V) = Σₖ P(vₖ)·log₂(1 / P(vₖ)) = −Σₖ P(vₖ)·log₂ P(vₖ)</strong></p>
@@ -5358,7 +4656,7 @@ P(F, T, A, S, L, R) = P(F)·P(T | F)·P(A | F, T)·P(S | F, T, A)·P(L | F, T, A
 </tr>
 </tbody>
 </table></div>
-<h4>e) Ví dụ Restaurant: chọn root (slide 22–32)</h4>
+<h4>d) Ví dụ Restaurant: chọn root (slide 22–32)</h4>
 <p>H(S) = H(6/12, 6/12) = <strong>1</strong>.</p>
 <div class="tbl"><table>
 <thead>
@@ -5433,7 +4731,7 @@ P(F, T, A, S, L, R) = P(F)·P(T | F)·P(A | F, T)·P(S | F, T, A)·P(L | F, T, A
 </tbody>
 </table></div>
 <p>→ <strong>Root = Patrons</strong> (IG lớn nhất 0.459, AE nhỏ nhất 0.541). Nhánh None và Some đã thuần; tiếp tục chia nhánh Full (2Y 4N).</p>
-<h4>f) Ví dụ Weather (slide 34–40)</h4>
+<h4>e) Ví dụ Weather (slide 34–40)</h4>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -5657,7 +4955,7 @@ P(F, T, A, S, L, R) = P(F)·P(T | F)·P(A | F, T)·P(S | F, T, A)·P(L | F, T, A
 <p>→ <strong>windy</strong>: true → <strong>no</strong>, false → <strong>yes</strong>.</p>
 <figure><img src="img/s-id3-weather-tree.png" width="936" height="702" alt="Slide 40 (Lecture5-P2): cây cuối cùng của ví dụ Weather" loading="lazy"><figcaption>Slide 40 (Lecture5-P2): cây cuối cùng của ví dụ Weather</figcaption></figure>
 <p><span class="flag warn">Chú ý</span> Slide 35 có lỗi đánh máy H_cool = −2/4 log₂ 2/4 − 3/4 log₂ 3/4; đúng phải là −3/4 log₂ 3/4 − 1/4 log₂ 1/4 = 0.811 (cool có 3+/1−). Kết quả 0.811 trên slide vẫn đúng.</p>
-<h4>g) Quiz 01 slide (slide 41): virus</h4>
+<h4>f) Quiz 01 slide (slide 41): virus</h4>
 <figure><img src="img/s-id3-quiz1-virus.png" width="936" height="702" alt="Slide 41 (Lecture5-P2): 6 file với thuộc tính Writable, Updated, Size và nhãn Infected/Clean" loading="lazy"><figcaption>Slide 41 (Lecture5-P2): 6 file với thuộc tính Writable, Updated, Size và nhãn Infected/Clean</figcaption></figure>
 <p>3 Infected, 3 Clean → H(S) = <strong>1</strong>.</p>
 <p><strong>Root:</strong></p>
@@ -6419,7 +5717,7 @@ P(a | ¬d, e) = 0.04/0.4112 = <strong>0.0973 &lt; 0.2</strong> → <strong>tin �
 </details>
 
 <h3 id="m5-8">5.8. Review Exercise 06 (2026) – Q1: ID3 cho trận đấu của Federer</h3>
-<p><em>Nguồn: <code>2026-ReviewExercise06-ML-Solution.docx</code>. Q2–Q6 (perceptron, MLP) ở mục 6.9. Mình đã tính lại bằng code.</em></p>
+<p><em>Nguồn: <code>2026-ReviewExercise06-ML-Solution.docx</code>. Q4–Q6 (đếm weight, MLP có bias) ở mục 6.8; Q2–Q3 (perceptron, mạng ngưỡng) đã bỏ. Mình đã tính lại bằng code.</em></p>
 <p><strong>Đề.</strong> Dữ liệu 16 trận của Federer. (a) Dựng cây ID3. (b) Dự đoán kết quả 2 trận mới.</p>
 <div class="tbl"><table>
 <thead>
@@ -6628,332 +5926,25 @@ P(a | ¬d, e) = 0.04/0.4112 = <strong>0.0973 &lt; 0.2</strong> → <strong>tin �
 </ol>
 <h2 id="buoi-6"><span class="num">Buổi 6</span>MLP &amp; CNN</h2>
 <blockquote>
-<p><strong>Trong đề:</strong> MLP (<strong>1 điểm</strong>) – tính forward + backprop một vòng; <strong>công thức có sẵn ở trang cuối đề</strong> (các công thức liên quan sigmoid và SSE) → đọc đúng ký hiệu của đề, áp dụng đúng dấu; làm lại <strong>bài MLP cô cho trên lớp</strong> trước tiên. CNN (<strong>0.5 điểm</strong>) – cô xếp vào nhóm <strong>lý thuyết</strong> (không có bài trên lớp lấy từ đề), nhưng đề cương vẫn ghi phải tính kích thước feature map và số tham số → thuộc 2 công thức ở 6.7.</p>
-<p><strong>Phân bổ (~4,5 giờ):</strong> 6.1 perceptron, MLP, GD (40') · 6.2 dẫn backprop + Quiz 01–03 (40') · 6.3–6.5 Problem 06, bài có bias, mạng ngưỡng (70') · 6.6–6.8 CNN (70') · 6.9 RE06 bản 2026: perceptron, đếm weight, MLP có bias (40').</p>
+<p><strong>Trong đề:</strong> MLP (<strong>1 điểm</strong>) – tính forward + backprop một vòng; <strong>công thức có sẵn ở trang cuối đề</strong> (các công thức liên quan sigmoid và SSE) → đọc đúng ký hiệu của đề, áp dụng đúng dấu; làm lại <strong>bài MLP cô cho trên lớp</strong> trước tiên. CNN (<strong>0.5 điểm</strong>) – cô xếp vào nhóm <strong>lý thuyết</strong> (không có bài trên lớp lấy từ đề), nhưng đề cương vẫn ghi phải tính kích thước feature map và số tham số → thuộc 2 công thức ở 6.6.</p>
+<p><strong>Phân bổ (~4 giờ):</strong> 6.1 MLP, gradient descent (25') · 6.2 dẫn backprop + Quiz 01–03 (40') · 6.3–6.4 Problem 06, bài có bias (50') · 6.5–6.7 CNN (70') · 6.8 RE06 bản 2026: đếm weight, MLP có bias (30').</p>
 <p><strong>Học xong phải:</strong> tính δ output, δ hidden (dùng w cũ), cập nhật w và b đúng dấu theo công thức đề; dùng O = ⌊(W−K+2P)/S⌋+1 và params = (K·K·C_in+1)·C_out.</p>
 </blockquote>
-<h3 id="m6-1">6.1. Mạng nơ-ron: perceptron, MLP, gradient descent (lý thuyết)</h3>
-<h4>a) Mạng nơ-ron nhân tạo (ANN)</h4>
-<ul>
-<li><strong>Mạng nơ-ron sinh học</strong> là mô hình suy luận dựa trên bộ não: khoảng <strong>86 tỷ</strong> nơ-ron, <strong>100–500 nghìn tỷ</strong> kết nối (synapse); hệ xử lý thông tin <strong>rất phức tạp, phi tuyến và song song</strong>.</li>
-<li><strong>ANN</strong> mô phỏng <strong>cơ chế học</strong> chứ không mô phỏng kiến trúc não. <strong>Học từ kinh nghiệm</strong> là đặc trưng cốt lõi; <strong>plasticity</strong>: kết nối dẫn tới &quot;đáp án đúng&quot; được tăng cường, kết nối dẫn tới đáp án sai bị làm yếu.</li>
-<li>ANN gồm nhiều nơ-ron xếp thành <strong>các tầng</strong>; mỗi nơ-ron là một đơn vị xử lý thông tin cơ bản, nhận <strong>nhiều tín hiệu vào</strong> và cho <strong>nhiều nhất một tín hiệu ra</strong>.</li>
-<li><strong>Tập trọng số là bộ nhớ dài hạn</strong> của ANN: học = <strong>điều chỉnh trọng số</strong> qua nhiều lần lặp. Trọng số biểu thị <strong>độ mạnh</strong> của mỗi tín hiệu vào.</li>
-</ul>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>Nơ-ron sinh học</th>
-  <th>Nơ-ron nhân tạo</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>Soma (thân)</td>
-  <td>Neuron</td>
-</tr>
-<tr>
-  <td>Dendrite (sợi nhánh)</td>
-  <td>Input</td>
-</tr>
-<tr>
-  <td>Axon (sợi trục)</td>
-  <td>Output</td>
-</tr>
-<tr>
-  <td>Synapse (khớp nối)</td>
-  <td>Weight</td>
-</tr>
-</tbody>
-</table></div>
-<p><strong>Dựng một ANN:</strong> (1) quyết định <strong>kiến trúc</strong>: bao nhiêu nơ-ron, nối thế nào; (2) chọn <strong>thuật toán học</strong> (supervised / semi-supervised / unsupervised / reinforcement); (3) <strong>huấn luyện</strong>: khởi tạo trọng số thế nào, cập nhật từ tập ví dụ thế nào.</p>
-<h4>b) Perceptron (Rosenblatt, 1958)</h4>
+<h3 id="m6-1">6.1. MLP và gradient descent (lý thuyết)</h3>
+<h4>a) Nơ-ron (perceptron): khối xây dựng của MLP</h4>
 <p>Perceptron = <strong>một nơ-ron</strong> với các trọng số điều chỉnh được và một <strong>hard limiter</strong> (hàm bước).</p>
 <figure><img src="img/s-mlp-perceptron.png" width="936" height="702" alt="Slide 14 (Lecture5-P3): perceptron một tầng hai đầu vào: bộ cộng tuyến tính, bias b và hard limiter" loading="lazy"><figcaption>Slide 14 (Lecture5-P3): perceptron một tầng hai đầu vào: bộ cộng tuyến tính, bias b và hard limiter</figcaption></figure>
 <ul>
-<li>Perceptron chia không gian n chiều thành <strong>hai vùng</strong> bằng <strong>siêu phẳng</strong> Σᵢ wᵢxᵢ + b = 0 (2 đầu vào: đường thẳng w₁x₁ + w₂x₂ + b = 0; 3 đầu vào: mặt phẳng).</li>
-<li><strong>Vai trò của bias:</strong> <strong>dịch</strong> ngưỡng kích hoạt / biên quyết định; cho phép nơ-ron ra giá trị khác 0 kể cả khi mọi input bằng 0 (với hàm kích hoạt phù hợp); tăng độ linh hoạt của mô hình.</li>
-<li><strong>Vai trò của hàm kích hoạt:</strong> đưa <strong>tính phi tuyến</strong> vào, giúp mạng học quan hệ và biên quyết định phức tạp; quyết định <strong>miền giá trị</strong> và hành vi của output.</li>
+<li><p>Perceptron chia không gian n chiều thành <strong>hai vùng</strong> bằng <strong>siêu phẳng</strong> Σᵢ wᵢxᵢ + b = 0 (2 đầu vào: đường thẳng w₁x₁ + w₂x₂ + b = 0; 3 đầu vào: mặt phẳng).</p>
+</li>
+<li><p><strong>Vai trò của bias:</strong> <strong>dịch</strong> ngưỡng kích hoạt / biên quyết định; cho phép nơ-ron ra giá trị khác 0 kể cả khi mọi input bằng 0 (với hàm kích hoạt phù hợp); tăng độ linh hoạt của mô hình.</p>
+</li>
+<li><p><strong>Vai trò của hàm kích hoạt:</strong> đưa <strong>tính phi tuyến</strong> vào, giúp mạng học quan hệ và biên quyết định phức tạp; quyết định <strong>miền giá trị</strong> và hành vi của output.</p>
+</li>
+<li><p>Perceptron một tầng học được <strong>AND, OR</strong> nhưng <strong>không học được XOR</strong>: perceptron chỉ phân lớp được <strong>mẫu khả tách tuyến tính</strong>, <strong>bất kể</strong> hàm kích hoạt nào (Shynk 1990; Shynk &amp; Bershad 1992). XOR cần ít nhất hai đường thẳng → cần <strong>tầng ẩn</strong>.</p>
+</li>
 </ul>
-<p><strong>Luật học perceptron (slide 18):</strong></p>
-<ol>
-<li><strong>Khởi tạo:</strong> w₁, …, wₙ và b ngẫu nhiên, nhỏ (thường trong [−0.5, 0.5]). <strong>Bias coi như trọng số w₀ của một input hằng bằng 1.</strong></li>
-<li><strong>Kích hoạt:</strong> ở lần lặp p, đưa ví dụ thứ p với input x₁(p), …, xₙ(p) và output mong muốn Y_d(p); tính <strong>Y(p) = step(Σᵢ wᵢ(p)·xᵢ(p) + b)</strong>, với step(x) = 1 nếu x ≥ 0, = 0 nếu x &lt; 0.</li>
-<li><strong>Cập nhật trọng số:</strong> <strong>wᵢ(p + 1) = wᵢ(p) − Δwᵢ(p)</strong>, với <strong>delta rule</strong> Δwᵢ(p) = <strong>η·xᵢ(p)·e(p)</strong>, <strong>e(p) = Y(p) − Y_d(p)</strong>, η là learning rate (0 &lt; η &lt; 1).</li>
-<li><strong>Lặp:</strong> tăng p, quay lại bước 2 cho tới khi hội tụ.</li>
-</ol>
-<p><span class="flag warn">Chú ý</span> Slide dùng <strong>e = Y − Y_d</strong> và <strong>w ← w − Δw</strong>. Sách Negnevitsky dùng e = Y_d − Y và w ← w + Δw: <strong>kết quả giống hệt</strong>. Đi thi theo quy ước đề cho.</p>
-<p><em>Học hàm AND (slide 19):</em> b = −0.2 (cố định), η = 0.1, w₁ = 0.3, w₂ = −0.1 ban đầu.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>Epoch</th>
-  <th>x₁</th>
-  <th>x₂</th>
-  <th>Y_d</th>
-  <th>w₁</th>
-  <th>w₂</th>
-  <th>Y</th>
-  <th>e</th>
-  <th>w₁ mới</th>
-  <th>w₂ mới</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.3</td>
-  <td>−0.1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.3</td>
-  <td>−0.1</td>
-</tr>
-<tr>
-  <td></td>
-  <td>0</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0.3</td>
-  <td>−0.1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.3</td>
-  <td>−0.1</td>
-</tr>
-<tr>
-  <td></td>
-  <td>1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.3</td>
-  <td>−0.1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0.2</td>
-  <td>−0.1</td>
-</tr>
-<tr>
-  <td></td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0.2</td>
-  <td>−0.1</td>
-  <td>0</td>
-  <td>−1</td>
-  <td>0.3</td>
-  <td>0.0</td>
-</tr>
-<tr>
-  <td>2</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.3</td>
-  <td>0.0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.3</td>
-  <td>0.0</td>
-</tr>
-<tr>
-  <td></td>
-  <td>0</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0.3</td>
-  <td>0.0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.3</td>
-  <td>0.0</td>
-</tr>
-<tr>
-  <td></td>
-  <td>1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.3</td>
-  <td>0.0</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0.2</td>
-  <td>0.0</td>
-</tr>
-<tr>
-  <td></td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0.2</td>
-  <td>0.0</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0.2</td>
-  <td>0.0</td>
-</tr>
-<tr>
-  <td>3</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.2</td>
-  <td>0.0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.2</td>
-  <td>0.0</td>
-</tr>
-<tr>
-  <td></td>
-  <td>0</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0.2</td>
-  <td>0.0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.2</td>
-  <td>0.0</td>
-</tr>
-<tr>
-  <td></td>
-  <td>1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.2</td>
-  <td>0.0</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0.1</td>
-  <td>0.0</td>
-</tr>
-<tr>
-  <td></td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0.1</td>
-  <td>0.0</td>
-  <td>0</td>
-  <td>−1</td>
-  <td>0.2</td>
-  <td>0.1</td>
-</tr>
-<tr>
-  <td>4</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.2</td>
-  <td>0.1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.2</td>
-  <td>0.1</td>
-</tr>
-<tr>
-  <td></td>
-  <td>0</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0.2</td>
-  <td>0.1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.2</td>
-  <td>0.1</td>
-</tr>
-<tr>
-  <td></td>
-  <td>1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.2</td>
-  <td>0.1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0.1</td>
-  <td>0.1</td>
-</tr>
-<tr>
-  <td></td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0.1</td>
-  <td>0.1</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0.1</td>
-  <td>0.1</td>
-</tr>
-<tr>
-  <td>5</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.1</td>
-  <td>0.1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.1</td>
-  <td>0.1</td>
-</tr>
-<tr>
-  <td></td>
-  <td>0</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0.1</td>
-  <td>0.1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.1</td>
-  <td>0.1</td>
-</tr>
-<tr>
-  <td></td>
-  <td>1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.1</td>
-  <td>0.1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0.1</td>
-  <td>0.1</td>
-</tr>
-<tr>
-  <td></td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0.1</td>
-  <td>0.1</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0.1</td>
-  <td>0.1</td>
-</tr>
-</tbody>
-</table></div>
-<p>Epoch 5 không còn lỗi → <strong>hội tụ</strong>, w₁ = w₂ = 0.1: Y = 1 chỉ khi 0.1x₁ + 0.1x₂ − 0.2 ≥ 0, tức x₁ = x₂ = 1. Cách tính một dòng: dòng (1, 0) epoch 1: tổng = 0.3·1 + (−0.1)·0 − 0.2 = 0.1 ≥ 0 → Y = 1, e = 1 − 0 = 1, w₁ = 0.3 − 0.1·1·1 = 0.2, w₂ = −0.1 − 0.1·0·1 = −0.1.</p>
-<figure><img src="img/s-mlp-and-table.png" width="936" height="702" alt="Slide 19 (Lecture5-P3): bảng học AND gốc trên slide; cột Error có ký tự bị che trước số 1, giá trị đúng là e = Y − Y_d = 1" loading="lazy"><figcaption>Slide 19 (Lecture5-P3): bảng học AND gốc trên slide; cột Error có ký tự bị che trước số 1, giá trị đúng là e = Y − Y_d = 1</figcaption></figure>
-<ul>
-<li>Perceptron một tầng học được <strong>AND, OR</strong> nhưng <strong>không học được XOR</strong>: perceptron chỉ phân lớp được <strong>mẫu khả tách tuyến tính</strong>, <strong>bất kể</strong> hàm kích hoạt nào (Shynk 1990; Shynk &amp; Bershad 1992). XOR cần ít nhất hai đường thẳng → cần <strong>tầng ẩn</strong>.</li>
-</ul>
-<p><em>Ví dụ trực giác (slide 21):</em> đi xem triển lãm công nghệ hay không, dựa vào x₁ = thời tiết tốt, x₂ = bạn muốn đi cùng, x₃ = gần phương tiện công cộng; w₁ = 6, w₂ = 2, w₃ = 2 (thời tiết quan trọng hơn nhiều).</p>
-<ul>
-<li><strong>b = −5:</strong> chỉ đi khi thời tiết tốt (6 − 5 ≥ 0; không có thời tiết thì tối đa 2 + 2 − 5 &lt; 0).</li>
-<li><strong>b = −3:</strong> đi khi thời tiết tốt, <strong>hoặc</strong> khi cả gần phương tiện công cộng và có bạn đi cùng (2 + 2 − 3 ≥ 0).</li>
-<li>Bias càng âm → nơ-ron càng &quot;khó tính&quot; (cần tổng lớn hơn mới kích hoạt).</li>
-</ul>
-<h4>c) Multi-layer perceptron (MLP)</h4>
+<h4>b) Multi-layer perceptron (MLP)</h4>
 <ul>
 <li><strong>Mạng feed-forward kết nối đầy đủ</strong> với <strong>ít nhất ba tầng</strong>: input – (một hoặc nhiều) hidden – output.</li>
 <li><strong>Ý tưởng:</strong> ánh xạ input tới giá trị đích bằng <strong>một chuỗi các phép biến đổi phi tuyến</strong>.</li>
@@ -6967,7 +5958,7 @@ P(a | ¬d, e) = 0.04/0.4112 = <strong>0.0973 &lt; 0.2</strong> → <strong>tin �
 </ul>
 </li>
 </ul>
-<h4>d) Gradient descent</h4>
+<h4>c) Gradient descent</h4>
 <ul>
 <li><strong>Gradient</strong> của hàm vô hướng khả vi f tại p: ∇f(p) = (∂f/∂x₁(p), …, ∂f/∂xₙ(p)), là <strong>hướng và tốc độ tăng nhanh nhất</strong> của f. &quot;Gradient đo output thay đổi bao nhiêu khi input thay đổi một chút&quot; (Lex Fridman).</li>
 <li><strong>Gradient descent:</strong> thuật toán tối ưu <strong>bậc một, lặp</strong>, tìm <strong>cực tiểu địa phương</strong> của hàm khả vi; đi theo hướng <strong>ngược gradient</strong> (dốc xuống nhanh nhất). Gốc: Cauchy (1847), Curry (1944). Hợp khi không giải được tham số bằng giải tích.</li>
@@ -6983,23 +5974,6 @@ P(a | ¬d, e) = 0.04/0.4112 = <strong>0.0973 &lt; 0.2</strong> → <strong>tin �
 <p>η là learning rate (step size), ε là độ chính xác mong muốn. Trong MLP: chọn ngẫu nhiên điểm θ₀ trên mặt lỗi (VD theo w₁, w₂), tính −∇f(θ₀), nhân η, bước tới θ₁, lặp lại tới cực tiểu.</p>
 <p><strong>Tính tối ưu:</strong> GD <strong>không đảm bảo cực tiểu toàn cục</strong>; điểm xuất phát khác → cực tiểu khác → kết quả khác.</p>
 <figure><img src="img/s-mlp-gd-issues.png" width="936" height="702" alt="Slide 52 (Lecture5-P3): GD rất chậm ở plateau (∇f ≈ 0), kẹt ở saddle point và local minimum (∇f = 0)" loading="lazy"><figcaption>Slide 52 (Lecture5-P3): GD rất chậm ở plateau (∇f ≈ 0), kẹt ở saddle point và local minimum (∇f = 0)</figcaption></figure>
-<p>Các optimizer cải tiến: momentum, AdaGrad, RMSProp, Adam.</p>
-<h4>e) Tăng tốc học MLP (slide 54–61)</h4>
-<ol>
-<li><p><strong>Dùng tanh thay sigmoid:</strong> Y = tanh(X) = 2a / (1 + e^(−bX)) − a, với a = 1.716, b = 0.667 (Guyon, 1991). Output đối xứng quanh 0 nên học nhanh hơn.</p>
-</li>
-<li><p><strong>Generalized delta rule (momentum)</strong> (Rumelhart et al., 1986):</p>
-<p><strong>Δwⱼₖ(p) = β·Δwⱼₖ(p − 1) + η·yⱼ(p)·δₖ(p)</strong>, β = 0.95 (0 ≤ β ≤ 1).</p>
-<p>Bước đi thật = <strong>ngược gradient + quán tính</strong> của bước trước: giúp vượt qua chỗ gradient = 0 (vẫn không đảm bảo tới cực tiểu toàn cục, &quot;nhưng cho chút hy vọng&quot;).</p>
-</li>
-<li><p><strong>Adaptive learning rate:</strong> η nhỏ → thay đổi nhỏ, đường học mượt; η lớn → học nhanh nhưng có thể dao động, mất ổn định. Heuristic:</p>
-<ul>
-<li>Dấu của <strong>thay đổi SSE giữ nguyên</strong> qua vài epoch liên tiếp → <strong>tăng η</strong>.</li>
-<li>Dấu <strong>đổi liên tục</strong> qua vài epoch → <strong>giảm η</strong>.</li>
-<li>Kết hợp <strong>cả momentum và adaptive η</strong> cho XOR học nhanh nhất (slide 59–61).</li>
-</ul>
-</li>
-</ol>
 <h3 id="m6-2">6.2. Back-propagation: ký hiệu, dẫn công thức, Quiz 01–03 slide</h3>
 <p><span class="flag tip">Mẹo</span> <strong>Công thức MLP có sẵn ở trang cuối đề</strong> (cô xác nhận). Việc cần làm trong phòng thi: lật trang cuối, xem đề dùng ký hiệu nào (δ định nghĩa với dấu gì, cập nhật w ← w − η·∂E/∂w hay w ← w + η·δ·a) rồi làm <strong>đúng theo quy ước đó</strong>. Phần dẫn công thức dưới đây giúp hiểu vì sao công thức như vậy, để không lắp nhầm chỉ số.</p>
 <h4>a) Ký hiệu (slide 26–27, MLP một tầng ẩn)</h4>
@@ -7175,90 +6149,7 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 </ul>
 </details>
 
-<h3 id="m6-5">6.5. Mạng ngưỡng (Câu 7 file 2021 &amp; Quiz 03 slide)</h3>
-<figure><img src="img/d21-q7-network.png" width="397" height="560" alt="Đề Câu 7 (file 2021): unit 3 nhận x₁, x₂; unit 4 nhận x₁, x₂ và output của unit 3" loading="lazy"><figcaption>Đề Câu 7 (file 2021): unit 3 nhận x₁, x₂; unit 4 nhận x₁, x₂ và output của unit 3</figcaption></figure>
-<p><strong>Câu 7:</strong> w₃₁ = w₃₂ = 1, ngưỡng unit 3 = 1.5 → unit 3 = AND(x₁,x₂). Unit 4: x₁ + x₂ − 2·out₃, ngưỡng 0.5.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>x₁</th>
-  <th>x₂</th>
-  <th>out₃ (x₁+x₂ ≥ 1.5)</th>
-  <th>net₄ = x₁+x₂−2·out₃</th>
-  <th>out₄ (≥0.5)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-</tr>
-<tr>
-  <td>0</td>
-  <td>1</td>
-  <td>0</td>
-  <td>1</td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>1</td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0</td>
-</tr>
-</tbody>
-</table></div>
-<p>→ <strong>XOR</strong>.</p>
-<figure><img src="img/s-mlp-quiz3-perceptron.png" width="936" height="702" alt="Slide 22 (Lecture5-P3): Quiz 03 perceptron, A và B nhận x₁, x₂ với bias −1.5 và −0.5; C nhận A (trọng số −1) và B (trọng số 1), bias −0.5" loading="lazy"><figcaption>Slide 22 (Lecture5-P3): Quiz 03 perceptron, A và B nhận x₁, x₂ với bias −1.5 và −0.5; C nhận A (trọng số −1) và B (trọng số 1), bias −0.5</figcaption></figure>
-<p><strong>Quiz 03 (slide MLP):</strong> A: x₁+x₂−1.5 ≥ 0 → <strong>AND</strong>; B: x₁+x₂−0.5 ≥ 0 → <strong>OR</strong>; C: −A + B − 0.5 ≥ 0 → <strong>B ∧ ¬A = XOR</strong>.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>(x₁,x₂)</th>
-  <th>A</th>
-  <th>B</th>
-  <th>C</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>(0,0)</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-</tr>
-<tr>
-  <td>(0,1)</td>
-  <td>0</td>
-  <td>1</td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>(1,0)</td>
-  <td>0</td>
-  <td>1</td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>(1,1)</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0</td>
-</tr>
-</tbody>
-</table></div>
-<h3 id="m6-6">6.6. CNN: vì sao dùng convolution, các tầng và vai trò</h3>
+<h3 id="m6-5">6.5. CNN: vì sao dùng convolution, các tầng và vai trò</h3>
 <h4>a) Tổng quan</h4>
 <ul>
 <li>CNN (ConvNet) là một trong những đột phá lớn nhất của thị giác máy tính (các đội thắng ImageNet ILSVRC từ 2012 đều dùng CNN, tỉ lệ lỗi giảm mạnh qua từng năm).</li>
@@ -7286,7 +6177,6 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 <ul>
 <li><strong>Nhiều filter:</strong> mỗi filter phát hiện <strong>một mẫu khác nhau</strong>, cho <strong>một kênh</strong> output. K filter → output có <strong>K kênh</strong>.</li>
 <li>Filter F×F trên input có C kênh thực chất là khối <strong>F×F×C</strong>; mỗi filter cho feature map <strong>O×O×1</strong>; K filter cho <strong>O×O×K</strong>.</li>
-<li><strong>Dilated convolution:</strong> filter &quot;giãn&quot; (bỏ cách pixel) để có <strong>receptive field lớn hơn</strong> mà <strong>số tham số gần như không đổi</strong>. Với dilation d, filter F×F phủ vùng (d(F − 1) + 1) × (d(F − 1) + 1).</li>
 <li><strong>1×1 convolution:</strong> đổi <strong>số chiều theo chiều sâu</strong> (filter space). Khối W×H×D qua conv có D₁ filter 1×1 (padding 0, stride 1) → <strong>W×H×D₁</strong>: D₁ &gt; D thì tăng chiều, D₁ &lt; D thì giảm chiều; kích thước không gian giữ nguyên.</li>
 </ul>
 <h4>c) Activation (slide 23)</h4>
@@ -7347,24 +6237,12 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 </tbody>
 </table></div>
 <figure><img src="img/s-cnn-pooling.png" width="936" height="702" alt="Slide 12 (Lecture5-P4): max pooling và average pooling" loading="lazy"><figcaption>Slide 12 (Lecture5-P4): max pooling và average pooling</figcaption></figure>
-<h4>e) Fully connected layer, softmax, loss</h4>
+<h4>e) Flatten, fully connected layer, softmax</h4>
 <ul>
 <li><strong>FC</strong> hoạt động trên input đã <strong>flatten</strong>; mỗi input nối với <strong>mọi</strong> nơ-ron. Thường nằm <strong>cuối</strong> CNN để tối ưu mục tiêu như <strong>điểm lớp</strong> (class score).</li>
 <li><strong>Softmax</strong> ở cuối kiến trúc: input vector điểm x ∈ ℝⁿ, output vector xác suất p: <strong>pᵢ = e^(xᵢ) / Σⱼ e^(xⱼ)</strong>. VD x = (2, 1, 0.1) → p ≈ (0.659, 0.242, 0.099).</li>
-<li><strong>Cross-entropy loss</strong> (log loss) đo chất lượng mô hình phân lớp có output là xác suất: <strong>H(p, q) = −Σₓ p(x)·log q(x)</strong> (p là phân phối thật, q là phân phối dự đoán). Phân lớp nhị phân: <strong>ℒ = −[y·log p + (1 − y)·log(1 − p)]</strong>. VD y = 1: p = 0.8 cho ℒ = −ln 0.8 ≈ 0.223; p = 0.2 cho ℒ ≈ 1.609 (đoán sai càng tự tin, phạt càng nặng).</li>
 </ul>
-<h4>f) Kiến trúc nổi tiếng và transfer learning (slide 29–36)</h4>
-<ul>
-<li><strong>AlexNet (2012)</strong>, Krizhevsky, Sutskever, Hinton: CNN sâu thắng ImageNet 2012.</li>
-<li><strong>VGG16 (2014)</strong>, Simonyan &amp; Zisserman: rất sâu, chỉ dùng conv 3×3.</li>
-<li><strong>ResNet (2016)</strong>, He et al.: sâu tới 34, 50, 101, 152 tầng. Mỗi <strong>residual block</strong> học <strong>phần dư</strong> so với ánh xạ đồng nhất: output = F(x) + x (đường tắt &quot;identity&quot; cộng thẳng input vào). Tối ưu tốt hơn. ResNet50 so với VGG: top-5 error <strong>5.25 %</strong> so với 7.1 %; tham số <strong>25M</strong> so với 138M; <strong>3.8B FLOPs</strong> so với 15.3B; <strong>fully convolutional</strong> tới tầng cuối.</li>
-</ul>
-<figure><img src="img/s-cnn-resnet.png" width="936" height="702" alt="Slide 33 (Lecture5-P4): residual block F(x) + x và so sánh ResNet50 với VGG" loading="lazy"><figcaption>Slide 33 (Lecture5-P4): residual block F(x) + x và so sánh ResNet50 với VGG</figcaption></figure>
-<ul>
-<li><strong>Transfer learning:</strong> huấn luyện từ đầu trên ImageNet mất nhiều ngày/tuần, trong khi có sẵn mô hình <strong>pretrained</strong>: dùng trọng số có sẵn, <strong>bỏ các tầng cuối</strong> để lấy đặc trưng.</li>
-<li><strong>Fine-tuning:</strong> (1) cắt tầng cuối của mạng pretrained; (2) <strong>đóng băng</strong> trọng số các tầng còn lại; (3) thêm bộ phân lớp (tuyến tính) lên trên, huấn luyện vài epoch; (4) rồi fine-tune cả mạng hoặc vài tầng sâu nhất (nếu đủ dữ liệu), dùng <strong>learning rate nhỏ hơn</strong>.</li>
-</ul>
-<h4>g) Ảnh hưởng của kernel size, stride, padding, số filter (đề cương Topic 6 hỏi trực tiếp)</h4>
+<h4>f) Ảnh hưởng của kernel size, stride, padding, số filter (đề cương Topic 6 hỏi trực tiếp)</h4>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -7460,7 +6338,7 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 <li><strong>Hai conv 3×3 thay cho một conv 5×5</strong> (ý tưởng VGG): cùng receptive field 5×5, nhưng với C = K = 64 chỉ cần 2·(9·64 + 1)·64 = <strong>73 856</strong> tham số thay vì (25·64 + 1)·64 = <strong>102 464</strong>, lại thêm một lần phi tuyến (ReLU).</li>
 <li><strong>Pooling</strong> giảm H, W nhưng <strong>giữ số kênh</strong> và <strong>không có tham số</strong>; <strong>flatten</strong> chỉ sắp lại thành vector H·W·C, cũng không có tham số.</li>
 </ul>
-<h3 id="m6-7">6.7. CNN: công thức kích thước, tham số, receptive field</h3>
+<h3 id="m6-6">6.6. CNN: công thức kích thước và số tham số</h3>
 <h4>a) Kích thước output</h4>
 <p>Ký hiệu (theo slide): <strong>I</strong> = cạnh input, <strong>F</strong> = cạnh filter, <strong>P</strong> = số ô zero-padding mỗi bên, <strong>S</strong> = stride.</p>
 <p><strong>O = ⌊(I − F + P_start + P_end) / S⌋ + 1</strong>; thường P_start = P_end = P nên <strong>O = ⌊(I − F + 2P) / S⌋ + 1</strong> (áp dụng riêng cho chiều cao và chiều rộng).</p>
@@ -7536,15 +6414,7 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 </table></div>
 <figure><img src="img/s-cnn-complexity.png" width="936" height="702" alt="Slide 20 (Lecture5-P4): bảng kích thước và số tham số của conv, pooling, FC" loading="lazy"><figcaption>Slide 20 (Lecture5-P4): bảng kích thước và số tham số của conv, pooling, FC</figcaption></figure>
 <p><span class="flag warn">Chú ý</span> Hay sai: quên <strong>+1 bias</strong> mỗi filter; quên nhân <strong>C (số kênh input)</strong> vào kích thước filter; tính tham số cho pooling (pooling <strong>không có</strong> tham số).</p>
-<h4>c) Receptive field</h4>
-<p>Receptive field ở tầng k là vùng <strong>R_k × R_k</strong> của <strong>input</strong> mà mỗi pixel của activation map thứ k &quot;nhìn thấy&quot;. Với F_j là cỡ filter tầng j, S_i là stride tầng i, quy ước S₀ = 1:</p>
-<p><strong>R_k = 1 + Σ_{j=1..k} (F_j − 1)·Π_{i=0..j−1} S_i</strong></p>
-<ul>
-<li><em>Ví dụ slide 22:</em> F₁ = F₂ = 3, S₁ = S₂ = 1 → R₂ = 1 + 2·1 + 2·1 = <strong>5</strong>.</li>
-<li><em>Ví dụ mạng ở 6.8</em> (conv 5 S1 → pool 2 S2 → conv 3 S1 → pool 2 S2): R₁ = 1 + 4 = 5; R₂ = 5 + 1·1 = 6; R₃ = 6 + 2·(1·1·2) = 10; R₄ = 10 + 1·(1·1·2·1) = <strong>12</strong>.</li>
-</ul>
-<figure><img src="img/s-cnn-receptive.png" width="936" height="702" alt="Slide 22 (Lecture5-P4): receptive field của hai tầng conv 3×3 stride 1 là 5×5" loading="lazy"><figcaption>Slide 22 (Lecture5-P4): receptive field của hai tầng conv 3×3 stride 1 là 5×5</figcaption></figure>
-<h4>d) Tóm tắt công thức CNN (phải tự nhớ: cô chỉ nói đề cho công thức ID3 và MLP)</h4>
+<h4>c) Tóm tắt công thức CNN (phải tự nhớ: cô chỉ nói đề cho công thức ID3 và MLP)</h4>
 <ul>
 <li>Conv: <strong>O = ⌊(I − F + 2P)/S⌋ + 1</strong>; output O×O×K; tham số <strong>(F·F·C + 1)·K</strong>.</li>
 <li>&quot;Same&quot; với S = 1: <strong>P = (F − 1)/2</strong>.</li>
@@ -7552,9 +6422,8 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 <li>Flatten H×W×C → vector <strong>H·W·C</strong>.</li>
 <li>FC: tham số <strong>(N_in + 1)·N_out</strong>.</li>
 <li>1×1 conv với D₁ filter trên W×H×D: output W×H×D₁; tham số (D + 1)·D₁.</li>
-<li>Dilated conv (dilation d): cỡ hiệu dụng d(F − 1) + 1.</li>
 </ul>
-<h3 id="m6-8">6.8. CNN: bài mẫu (tính tay convolution, pooling, kích thước, tham số)</h3>
+<h3 id="m6-7">6.7. CNN: bài mẫu (tính tay convolution, pooling, kích thước, tham số)</h3>
 <h4>a) Tính tay một phép convolution</h4>
 <p>Input 5×5, filter 3×3 (phát hiện cạnh dọc), stride 1, không padding, không bias → output (5 − 3)/1 + 1 = <strong>3×3</strong>.</p>
 <figure><img src="img/v-cnn-conv.svg" width="700" height="300" alt="Ví dụ convolution (mình vẽ): cửa sổ 3×3 ở góc trên trái nhân từng phần tử với filter rồi cộng, cho ô đầu tiên của feature map bằng −1" loading="lazy"><figcaption>Ví dụ convolution (mình vẽ): cửa sổ 3×3 ở góc trên trái nhân từng phần tử với filter rồi cộng, cho ô đầu tiên của feature map bằng −1</figcaption></figure>
@@ -7650,87 +6519,15 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 </tr>
 </tbody>
 </table></div>
-<p><span class="flag tip">Mẹo</span> Gần <strong>97 %</strong> tham số nằm ở FC đầu tiên: đó là lý do các kiến trúc hiện đại (ResNet) thay FC lớn bằng global pooling và chỉ giữ FC ở tầng cuối.</p>
+<p><span class="flag tip">Mẹo</span> Gần <strong>97 %</strong> tham số nằm ở FC đầu tiên: khi đếm tham số cả mạng, tầng FC ngay sau flatten thường chiếm phần lớn.</p>
 <h4>d) Tự luyện</h4>
 <ol>
 <li>Input 7×7×1, conv 3×3 stride 2, không padding, 4 filters → output? tham số? <details class="ans"><summary>Đáp án</summary>⌊(7 − 3)/2⌋ + 1 = 3 → 3×3×4; (9 + 1)·4 = 40.</details></li>
 <li>Input 224×224×3, conv 7×7, 64 filters, S = 2, P = 3 → output? tham số? <details class="ans"><summary>Đáp án</summary>⌊(224 − 7 + 6)/2⌋ + 1 = 112 → 112×112×64; (7·7·3 + 1)·64 = 9 472.</details></li>
 <li>Khối 56×56×256 qua conv 1×1 với 64 filters → output? tham số? <details class="ans"><summary>Đáp án</summary>56×56×64; (256 + 1)·64 = 16 448.</details></li>
-<li>Hai tầng conv 3×3 stride 1 liên tiếp có receptive field bao nhiêu? Ba tầng? <details class="ans"><summary>Đáp án</summary>5; 7.</details></li>
 </ol>
-<h3 id="m6-9">6.9. Review Exercise 06 (2026) – Q2–Q6: perceptron, mạng ngưỡng, đếm weight, MLP có bias</h3>
-<p><em>Nguồn: <code>2026-ReviewExercise06-ML-Solution.docx</code>. Q1 (ID3) ở mục 5.8. Mình đã tính lại bằng code.</em></p>
-<p><strong>Q2. Perceptron.</strong> 2 input, hàm bước step(z) = 1 nếu z ≥ 0, bằng 0 nếu z &lt; 0; w₁ = 0.2, w₂ = −0.5, b = 0.2 (b là weight của một input luôn bằng 1).<br />
-(a) Output với x = [1, 1]ᵀ? (b) Luật học Δw = η(d − y)x. Train một bước với x = [0, 1]ᵀ, d = 1, η = 0.2: w₁, w₂, b mới bằng bao nhiêu? (c) Phương trình đường quyết định trước khi train. (d) Sau khi train.</p>
-<details><summary>Đáp án và giải thích</summary>
-
-<p>(a) z = 0.2·1 − 0.5·1 + 0.2 = −0.1 &lt; 0 → <strong>y = 0</strong>.</p>
-<p>(b) Với x = [0, 1]: z = 0 − 0.5 + 0.2 = −0.3 &lt; 0 → <strong>y = 0</strong>, sai so với d = 1. Hệ số η(d − y) = 0.2·1 = 0.2:</p>
-<ul>
-<li>w₁ = 0.2 + 0.2·0 = <strong>0.2</strong> (x₁ = 0 nên không đổi)</li>
-<li>w₂ = −0.5 + 0.2·1 = <strong>−0.3</strong></li>
-<li>b = 0.2 + 0.2·1 = <strong>0.4</strong> (input của bias luôn bằng 1)</li>
-</ul>
-<p>(c) Trước: <strong>0.2x₁ − 0.5x₂ + 0.2 = 0</strong>. (d) Sau: <strong>0.2x₁ − 0.3x₂ + 0.4 = 0</strong>.</p>
-<ul>
-<li>Kiểm tra: sau khi train, x = [0, 1] cho z = −0.3 + 0.4 = 0.1 ≥ 0 nên y = 1, đúng. Đường quyết định đã dịch để điểm (0, 1) sang phía output 1.</li>
-<li><span class="flag warn">Chú ý</span> Luật perceptron ở đây là <strong>w ← w + η(d − y)x</strong> (dấu cộng, theo d − y). Luật MLP của môn là w ← w − η·δ·o với δ = (o − t)·o(1 − o). Đừng lẫn dấu giữa hai luật.</li>
-</ul>
-</details>
-
-<p><strong>Q3. Mạng ngưỡng.</strong> Input nhị phân, hàm bước cho output 0 hoặc 1. w₃₁ = w₃₂ = w₄₁ = w₄₂ = 1, w₄₃ = −2; bias của unit 3 là −1.5, của unit 4 là −0.5. Tính output của mọi neuron với 4 cặp input; mạng tính hàm Boolean nào?</p>
-<figure><img src="img/d21-q7-network.png" width="397" height="560" alt="Mạng Q3 (giống Câu 7 file 2021): unit 3 nhận x₁, x₂; unit 4 nhận x₁, x₂ và output của unit 3" loading="lazy"><figcaption>Mạng Q3 (giống Câu 7 file 2021): unit 3 nhận x₁, x₂; unit 4 nhận x₁, x₂ và output của unit 3</figcaption></figure>
-<details><summary>Đáp án và giải thích</summary>
-
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>x₁</th>
-  <th>x₂</th>
-  <th>Unit 1</th>
-  <th>Unit 2</th>
-  <th>Unit 3 = step(x₁ + x₂ − 1.5)</th>
-  <th>Unit 4 = step(x₁ + x₂ − 2·o₃ − 0.5)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-  <td>0</td>
-</tr>
-<tr>
-  <td>0</td>
-  <td>1</td>
-  <td>0</td>
-  <td>1</td>
-  <td>0</td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>1</td>
-  <td>0</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>1</td>
-</tr>
-<tr>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0</td>
-</tr>
-</tbody>
-</table></div>
-<p>→ <strong>XOR(x₁, x₂)</strong>. Unit 3 là AND. Unit 4 là OR, nhưng bị trừ 2 khi cả hai input bằng 1. Đây là <strong>Câu 7 file 2021 (mục 6.5)</strong>, chỉ khác ở chỗ ghi bias thay cho ngưỡng: bias −1.5 tương đương ngưỡng 1.5.</p>
-</details>
-
+<h3 id="m6-8">6.8. Review Exercise 06 (2026) – Q4–Q6: đếm weight, MLP có bias</h3>
+<p><em>Nguồn: <code>2026-ReviewExercise06-ML-Solution.docx</code>. Q1 (ID3) ở mục 5.8. Q2 (luật học perceptron) và Q3 (mạng ngưỡng) đã bỏ vì không thuộc đề cương MLP. Mình đã tính lại bằng code.</em></p>
 <p><strong>Q4.</strong> Mạng perceptron một tầng có 3 input, 3 output, không bias. Có bao nhiêu weight?</p>
 <p><strong>Q5.</strong> MLP có 5 input, hidden 1 có 4 unit, hidden 2 có 3 unit, 2 output. Bao nhiêu weight nếu (a) không có bias; (b) có bias?</p>
 <details><summary>Đáp án và giải thích</summary>
@@ -7833,17 +6630,16 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 
 <h3 class="todo" id="tu-lam-6">Tự làm cuối buổi 6</h3>
 <ol>
-<li>Làm lại bảng học AND của perceptron (6.1 b) cho 2 epoch đầu, không nhìn bảng.</li>
 <li>Làm lại Quiz 01 và Quiz 03 MLP (6.2 e): tính H₁, I₃, các δ output và δ_H₂.</li>
 <li>Tính lại Problem 06 bằng máy tính, so với 6.3 và hình mạng sau một vòng.</li>
-<li>Làm bài 6.4 trước khi mở đáp án.</li>
-<li>CNN: tính tay feature map 3×3 và hai kết quả pooling ở 6.8 a–b; làm 4 bài tự luyện cuối 6.8.</li>
+<li>Làm bài 6.4 và RE06 Q6 (6.8) trước khi mở đáp án.</li>
+<li>CNN: tính tay feature map 3×3 và hai kết quả pooling ở 6.7 a–b; làm 3 bài tự luyện cuối 6.7.</li>
 </ol>
 <h2 id="buoi-7"><span class="num">Buổi 7</span>GNN, RL &amp; đề tổng</h2>
 <blockquote>
 <p><strong>Trong đề:</strong> GNN <strong>0.5 điểm</strong>, RL <strong>0.5 điểm</strong>, chỉ hỏi lý thuyết. Cô dặn (22/12/2026): GNN học theo slide là đủ; RL <strong>chỉ cần khái niệm cơ bản</strong>, bỏ qua được các công thức và phần dẫn xuất phức tạp.</p>
 <p><strong>Phân bổ (~3 giờ):</strong> 7.1 GNN + graph embedding (50') · 7.2 RL, chỉ khái niệm (30') · 7.3 đề tổng (90', tính giờ) · 7.4 (20').</p>
-<p><strong>Học xong phải:</strong> giải thích message passing (gather–aggregate–update), aggregation permutation invariant, k tầng = k-hop, pooling, graph embedding (DeepWalk, node2vec); policy, return, reward vs value, exploration vs exploitation, ε-greedy, ý tưởng UCB/UCB1 (không cần dẫn từ Hoeffding).</p>
+<p><strong>Học xong phải:</strong> giải thích message passing (gather–aggregate–update), aggregation permutation invariant, k tầng = k-hop, pooling, graph embedding (DeepWalk, node2vec); agent–environment, state, action, reward, return (vai trò của γ), policy; reward vs value; exploration vs exploitation, ε-greedy, ý tưởng UCB.</p>
 </blockquote>
 <h3 id="m7-1">7.1. GNN: đồ thị, 3 loại bài toán, pooling, message passing, graph embedding</h3>
 <blockquote>
@@ -8282,40 +7078,11 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 <li>So sánh DeepWalk và node2vec. Vai trò của p, q?<details class="ans"><summary>Đáp án</summary>cả hai đều random walk rồi skip-gram. DeepWalk dùng walk đều; node2vec dùng walk có thiên hướng: quay về node trước với trọng số 1/p, đi tới node cách node trước 2 bước với trọng số 1/q. q lớn thì giống BFS (cục bộ), q nhỏ thì giống DFS (đi xa).</details></li>
 <li>So sánh convolution trong CNN và message passing.<details class="ans"><summary>Đáp án</summary>cả hai gộp thông tin láng giềng để cập nhật phần tử. CNN: pixel, số láng giềng cố định và có thứ tự. GNN: node, số láng giềng thay đổi, không có thứ tự.</details></li>
 </ol>
-<h3 id="m7-2">7.2. Reinforcement learning: khái niệm, value function, multi-armed bandit (ε-greedy, UCB, UCB1)</h3>
+<h3 id="m7-2">7.2. Reinforcement learning: khái niệm cơ bản, exploration vs exploitation</h3>
 <blockquote>
-<p>Bám theo slide <code>2026-CS420-Lecture6-ReinforcementLearning.pdf</code> (2 phần: <em>Basic concepts</em>, slide 3–39; <em>Multi-armed bandit</em>, slide 40–54). Phần này chỉ thi <strong>lý thuyết</strong> ở mức khái niệm cơ bản (xem lời cô dặn ngay dưới). Các ví dụ số bên dưới do mình đặt, chỉ để hiểu khái niệm.</p>
+<p>Bám theo slide <code>2026-CS420-Lecture6-ReinforcementLearning.pdf</code>. <strong>Cô dặn (22/12/2026):</strong> RL được <strong>0.5 điểm</strong>, chỉ cần nắm <strong>khái niệm cơ bản</strong>, bỏ qua các công thức toán và phần dẫn xuất. Đề cương (Topic 8) chỉ hỏi: agent, environment, state, action, reward, return, policy; agent tương tác và học từ kinh nghiệm để cực đại tổng reward; exploration vs exploitation.</p>
+<p>Bản này đã bỏ: expected return J(π), 4 value function và phương trình Bellman, model-free/model-based, công thức regret, dẫn UCB1 từ Hoeffding, Bayesian UCB, thí nghiệm bandit và các ví dụ tính tay.</p>
 </blockquote>
-<blockquote>
-<p><strong>Cô dặn (22/12/2026):</strong> RL được <strong>0.5 điểm</strong>. Chỉ cần nắm <strong>khái niệm cơ bản</strong>; có thể bỏ qua các công thức toán và phần dẫn xuất phức tạp. Dùng mục này như sau:</p>
-</blockquote>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>Mức</th>
-  <th>Mục</th>
-  <th>Cần nắm</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td><strong>Học kỹ</strong></td>
-  <td>a–e, g, i–m</td>
-  <td>RL là gì; agent, environment, state vs observation, action space; policy (deterministic, stochastic); trajectory; reward vs return và vai trò của γ; reward vs value; model-free vs model-based; exploration vs exploitation; multi-armed bandit, 3 nhóm chiến lược, ε-greedy</td>
-</tr>
-<tr>
-  <td><strong>Chỉ cần ý nghĩa</strong></td>
-  <td>h, n</td>
-  <td>Bảng 4 value function (đọc bằng lời) và câu &quot;value = reward nhận ngay + value của nơi tới tiếp&quot;; UCB chọn action có Q̂ + bonus lớn nhất, bonus giảm khi action đã được thử nhiều</td>
-</tr>
-<tr>
-  <td><strong>Đọc lướt hoặc bỏ qua</strong></td>
-  <td>f, công thức Bellman ở h, phần dẫn Hoeffding → UCB1 ở n, o, p</td>
-  <td>P(τ|π), J(π), các dạng Bellman, chứng minh UCB1, Bayesian UCB, thí nghiệm</td>
-</tr>
-</tbody>
-</table></div>
-<p><span class="flag tip">Mẹo</span> Công thức UCB1 vẫn nên nhớ vì <strong>MCTS ở buổi 1</strong> dùng nó (Vᵢ + C·√(ln N / nᵢ)); chỉ là không cần dẫn nó từ bất đẳng thức Hoeffding.</p>
 <h4>a) RL là gì (slide 4–6)</h4>
 <ul>
 <li><strong>Agent học cách tương tác với environment</strong> dựa trên <strong>tín hiệu phản hồi (feedback)</strong> mà nó nhận từ environment.</li>
@@ -8446,13 +7213,8 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 </ul>
 <h4>d) Trajectory (slide 19)</h4>
 <ul>
-<li><strong>Trajectory (episode, rollout) τ = (s₀, a₀, s₁, a₁, …)</strong> là dãy state và action.</li>
-<li><strong>State đầu</strong> lấy mẫu từ <strong>phân phối trạng thái đầu ρ₀</strong>: s₀ ~ ρ₀(·).</li>
-<li><strong>Chuyển trạng thái</strong> do luật tự nhiên của environment quyết định và <strong>chỉ phụ thuộc action gần nhất aₜ</strong> (tính Markov):<ul>
-<li>tất định: sₜ₊₁ = f(sₜ, aₜ);</li>
-<li>ngẫu nhiên: sₜ₊₁ ~ P(· | sₜ, aₜ).</li>
-</ul>
-</li>
+<li><strong>Trajectory (episode, rollout) τ = (s₀, a₀, s₁, a₁, …)</strong> là dãy state và action agent đi qua.</li>
+<li>State kế tiếp do environment quyết định, chỉ phụ thuộc state và action hiện tại (tính Markov); có thể tất định hoặc ngẫu nhiên.</li>
 </ul>
 <h4>e) Reward và return (slide 20–25)</h4>
 <ul>
@@ -8475,7 +7237,7 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 </ul>
 <figure><img src="img/s-rl-return.png" width="1296" height="806" alt="Slide 24 (RL): công thức finite-horizon undiscounted và infinite-horizon discounted return" loading="lazy"><figcaption>Slide 24 (RL): công thức finite-horizon undiscounted và infinite-horizon discounted return</figcaption></figure>
 <ul>
-<li><strong>Vì sao chiết khấu</strong> (bổ sung ngoài slide): reward ở xa <strong>kém chắc chắn</strong> hơn, và chiết khấu giúp tổng vô hạn <strong>hội tụ</strong>: nếu |r| ≤ r_max thì |R(τ)| ≤ r_max/(1 − γ).</li>
+<li><strong>Vì sao chiết khấu</strong> (bổ sung ngoài slide): reward ở xa <strong>kém chắc chắn</strong> hơn, và chiết khấu giúp tổng vô hạn <strong>hội tụ</strong>.</li>
 <li><em>Ví dụ:</em> r₀ = 1, r₁ = 0, r₂ = 2, sau đó bằng 0.</li>
 </ul>
 <div class="tbl"><table>
@@ -8508,16 +7270,7 @@ Output o: w(h₁→o)=0.5, w(h₂→o)=−0.4, b_o=0.1.</p>
 <ul>
 <li><strong>Mục tiêu duy nhất của agent (slide 25):</strong> <strong>cực đại tổng reward về lâu dài</strong> (trên cả trajectory), <strong>không phải</strong> reward tức thời. VD Pac-Man.</li>
 </ul>
-<h4>f) Expected return (slide 26–27) · bỏ qua được</h4>
-<ul>
-<li>Khi cả environment lẫn policy đều ngẫu nhiên, agent chọn policy <strong>cực đại return kỳ vọng</strong>.</li>
-<li><strong>Xác suất của trajectory T bước:</strong> <strong>P(τ | π) = ρ₀(s₀) · Π_{t=0..T−1} P(sₜ₊₁ | sₜ, aₜ) · π(aₜ | sₜ)</strong>.</li>
-<li><strong>Expected return:</strong> <strong>J(π) = ∫ P(τ | π)·R(τ) dτ = E_{τ~π}[R(τ)]</strong> (tích phân trên mọi trajectory τ).</li>
-<li><strong>Bài toán tối ưu trung tâm của RL:</strong> <strong>π* = arg max_π J(π)</strong>; π* là <strong>optimal policy</strong>.</li>
-<li><em>Ví dụ:</em> ρ₀(s₀) = 1, π(a₀|s₀) = 0.5, P(s₁|s₀, a₀) = 0.8, π(a₁|s₁) = 1, P(s₂|s₁, a₁) = 0.9. Khi đó P(τ|π) = 1·0.5·0.8·1·0.9 = <strong>0.36</strong>.<br />
-Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và return 4, 2, −1 thì J(π) = 0.5·4 + 0.3·2 + 0.2·(−1) = <strong>2.4</strong>.</li>
-</ul>
-<h4>g) Value (slide 28–30)</h4>
+<h4>f) Reward và value (slide 28–30)</h4>
 <ul>
 <li><strong>Value của một state</strong> là <strong>tổng reward agent kỳ vọng tích luỹ trong tương lai</strong>, bắt đầu từ state đó. Ta tìm action dẫn tới state có <strong>value cao nhất</strong>, tức nhiều reward nhất <strong>về lâu dài</strong>.</li>
 <li><strong>Ví dụ đường đua (slide 28):</strong> mỗi cách vào cua có quãng đường, tốc độ và lực lên lốp khác nhau. Value function tối ưu thời gian vòng đua sẽ chọn chuyển trạng thái giúp <strong>tổng thời gian qua cua nhỏ nhất</strong>.</li>
@@ -8555,106 +7308,7 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
 </tr>
 </tbody>
 </table></div>
-<h4>h) Bốn value function và phương trình Bellman (slide 31–33) · chỉ cần ý nghĩa</h4>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>Hàm</th>
-  <th>Định nghĩa</th>
-  <th>Ý nghĩa</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td><strong>V^π(s)</strong>, on-policy state value</td>
-  <td>E_{τ~π}[R(τ) | s₀ = s]</td>
-  <td>Bắt đầu ở s, <strong>luôn theo π</strong></td>
-</tr>
-<tr>
-  <td><strong>V*(s)</strong>, optimal state value</td>
-  <td>max_π E_{τ~π}[R(τ) | s₀ = s]</td>
-  <td>Bắt đầu ở s, theo <strong>policy tối ưu</strong></td>
-</tr>
-<tr>
-  <td><strong>Q^π(s, a)</strong>, on-policy action value</td>
-  <td>E_{τ~π}[R(τ) | s₀ = s, a₀ = a]</td>
-  <td>Ở s, làm <strong>a bất kỳ</strong> (có thể không theo π), <strong>sau đó</strong> theo π mãi</td>
-</tr>
-<tr>
-  <td><strong>Q*(s, a)</strong>, optimal action value</td>
-  <td>max_π E_{τ~π}[R(τ) | s₀ = s, a₀ = a]</td>
-  <td>Ở s, làm a, sau đó theo <strong>policy tối ưu</strong></td>
-</tr>
-</tbody>
-</table></div>
-<p><strong>Quan hệ V và Q (slide 32):</strong></p>
-<ul>
-<li><strong>V^π(s) = E_{a~π}[Q^π(s, a)]</strong>: trung bình Q theo xác suất chọn action của π.</li>
-<li><strong>V*(s) = max_a Q*(s, a)</strong>.</li>
-<li><strong>Action tối ưu:</strong> biết Q* thì có ngay <strong>a*(s) = arg max_a Q*(s, a)</strong>.</li>
-</ul>
-<p><span class="flag warn">Chú ý</span> Slide 32 viết &quot;a*(s) = max_a Q*(s, a)&quot;. Đúng phải là <strong>arg max</strong> (ta lấy <strong>action</strong>, không lấy giá trị).</p>
-<p><strong>Phương trình Bellman (slide 33):</strong> cả 4 value function thoả <strong>tính tự nhất quán (self-consistency)</strong>. &quot;Value của điểm xuất phát = reward kỳ vọng nhận được khi ở đó + value của nơi sẽ tới tiếp.&quot;</p>
-<p><strong>V^π(s) = E_{a~π, s′~P}[ r(s, a) + γ·V^π(s′) ]</strong></p>
-<p>với s′ ~ P(· | s, a) là state kế tiếp, lấy mẫu theo luật chuyển của environment.</p>
-<p><span class="flag warn">Chú ý</span> Slide 33 viết công thức <strong>không có γ</strong> (ứng với γ = 1, không chiết khấu). Dạng tổng quát cho discounted return có <strong>γ</strong> như trên. Khi làm bài, ghi rõ bạn dùng dạng nào.</p>
-<p>Các hàm còn lại &quot;tương tự&quot; (slide chỉ ghi &quot;Similarly for other value functions&quot;):</p>
-<ul>
-<li>Q^π(s, a) = E_{s′}[ r(s, a) + γ·E_{a′~π}[Q^π(s′, a′)] ]</li>
-<li>V*(s) = max_a E_{s′}[ r(s, a) + γ·V*(s′) ]</li>
-<li>Q*(s, a) = E_{s′}[ r(s, a) + γ·max_{a′} Q*(s′, a′) ]</li>
-</ul>
-<p><em>Ví dụ 1 (V từ Q):</em> ở s, π chọn a₁ với xác suất 0.7, a₂ với 0.3; Q^π(s, a₁) = 5, Q^π(s, a₂) = 2. Khi đó V^π(s) = 0.7·5 + 0.3·2 = <strong>4.1</strong>. Nếu Q*(s, a₁) = 6, Q*(s, a₂) = 3 thì V*(s) = <strong>6</strong> và a*(s) = <strong>a₁</strong>.</p>
-<p><em>Ví dụ 2 (Bellman):</em> π luôn chọn a₁ ở s; từ s làm a₁ thì tới s₁ với xác suất 0.8 (r = 1), tới s₂ với xác suất 0.2 (r = 0); V^π(s₁) = 10, V^π(s₂) = 0, γ = 0.9. Khi đó V^π(s) = 0.8·(1 + 0.9·10) + 0.2·(0 + 0.9·0) = <strong>8.0</strong>.</p>
-<h4>i) Model của environment; model-free và model-based (slide 34–36)</h4>
-<ul>
-<li><strong>Model</strong> cho phép <strong>suy luận environment sẽ phản ứng thế nào</strong>: cho state và action, model dự đoán <strong>state kế tiếp và reward kế tiếp</strong>.</li>
-<li>RL hiện đại trải từ <strong>học thử–sai mức thấp</strong> tới <strong>lập kế hoạch (planning) có suy tính</strong> mức cao:<ul>
-<li><strong>Model-free:</strong> học <strong>thử–sai</strong>, không cần model.</li>
-<li><strong>Model-based:</strong> <strong>dùng model và planning</strong>.</li>
-<li>Có hệ thống <strong>vừa học thử–sai, vừa học model, vừa dùng model để lập kế hoạch</strong>.</li>
-</ul>
-</li>
-</ul>
-<figure><img src="img/s-rl-taxonomy.png" width="1296" height="787" alt="Slide 36 (RL): cây phân loại thuật toán RL: model-free (policy optimization, Q-learning) và model-based (learn the model, given the model)" loading="lazy"><figcaption>Slide 36 (RL): cây phân loại thuật toán RL: model-free (policy optimization, Q-learning) và model-based (learn the model, given the model)</figcaption></figure>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>Nhánh</th>
-  <th>Nhóm</th>
-  <th>Thuật toán trên slide</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td><strong>Model-free</strong></td>
-  <td>Policy Optimization</td>
-  <td>Policy Gradient, A2C/A3C, PPO, TRPO</td>
-</tr>
-<tr>
-  <td></td>
-  <td>Lai giữa hai nhóm</td>
-  <td>DDPG, TD3, SAC</td>
-</tr>
-<tr>
-  <td></td>
-  <td>Q-Learning</td>
-  <td>DQN, C51, QR-DQN, HER</td>
-</tr>
-<tr>
-  <td><strong>Model-based</strong></td>
-  <td>Learn the Model</td>
-  <td>World Models, I2A, MBMF, MBVE</td>
-</tr>
-<tr>
-  <td></td>
-  <td>Given the Model</td>
-  <td>AlphaZero</td>
-</tr>
-</tbody>
-</table></div>
-<p><span class="flag tip">Mẹo</span> <em>Tham khảo, ngoài slide:</em> slide chỉ <strong>nêu tên</strong> Q-learning trong cây phân loại, <strong>không dạy</strong> công thức. Luật cập nhật Q-learning là Q(s, a) ← Q(s, a) + α·[r + γ·max_{a′} Q(s′, a′) − Q(s, a)], tức học dần Q* theo phương trình Bellman tối ưu ở mục h.</p>
-<h4>j) Exploration vs exploitation (slide 41–42)</h4>
+<h4>g) Exploration vs exploitation (slide 41–42)</h4>
 <ul>
 <li>Đây là một <strong>thách thức đặc trưng</strong> của RL.<ul>
 <li><strong>Exploitation (khai thác):</strong> ưu tiên action <strong>đã thử</strong> và <strong>thấy cho reward tốt</strong>.</li>
@@ -8668,21 +7322,14 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
 </li>
 <li>Agent phải <strong>thử nhiều action</strong> nhưng <strong>dần ưu tiên</strong> action có vẻ tốt nhất. Với bài toán <strong>ngẫu nhiên</strong>, mỗi action phải thử <strong>nhiều lần</strong> mới ước lượng tin cậy được reward kỳ vọng (VD robot Micromouse tìm đường trong mê cung).</li>
 </ul>
-<h4>k) Multi-armed bandit (slide 43–45)</h4>
+<h4>h) Multi-armed bandit (slide 43–45)</h4>
 <ul>
 <li><strong>Tình huống:</strong> trong casino có nhiều máy đánh bạc; mỗi máy có <strong>xác suất thắng chưa biết</strong>. Chiến lược nào cho <strong>tổng reward dài hạn cao nhất</strong>?</li>
-<li><strong>Định nghĩa:</strong> K máy với xác suất reward <strong>θ₁, …, θ_K</strong>. Mỗi bước t, agent chọn action a (kéo một máy) và nhận reward r <strong>ngẫu nhiên</strong>.</li>
-<li><strong>Bernoulli multi-armed bandit</strong> là bộ <strong>⟨𝒜, ℛ⟩</strong>:<ul>
-<li><strong>𝒜:</strong> tập action, mỗi action là một máy. <strong>Value của action a</strong> là reward kỳ vọng <strong>Q(a) = E[r | a] = θ</strong>. Nếu aᵢ là kéo máy i thì Q(aᵢ) = θᵢ.</li>
-<li><strong>ℛ:</strong> reward function. rₜ = ℛ(aₜ) bằng <strong>1 với xác suất Q(aₜ)</strong>, bằng <strong>0</strong> với xác suất còn lại.</li>
-<li>Đây là MDP <strong>đơn giản hoá</strong>: <strong>không có state 𝒮</strong>.</li>
+<li>K máy với xác suất reward θ₁, …, θ_K chưa biết. Mỗi bước agent kéo một máy (một action) và nhận reward ngẫu nhiên (1 hoặc 0). <strong>Value của một action</strong> là reward kỳ vọng của máy đó.</li>
+<li>Đây là bài toán RL <strong>đơn giản nhất</strong>: <strong>không có state</strong>, chỉ có action và reward. Vì vậy nó là ví dụ gọn nhất cho thế lưỡng nan exploration–exploitation: muốn biết máy nào tốt phải thử nhiều máy (explore), muốn nhiều reward thì phải kéo máy đang có vẻ tốt nhất (exploit).</li>
+<li><strong>Mục tiêu:</strong> cực đại tổng reward, tức là giảm <strong>regret</strong>: phần reward bị mất vì không luôn chọn máy tốt nhất.</li>
 </ul>
-</li>
-<li><strong>Mục tiêu:</strong> cực đại <strong>Σ_{t=1..T} rₜ</strong>.</li>
-<li><strong>Action tối ưu:</strong> <strong>θ* = Q(a*) = max_{a∈𝒜} Q(a) = max_{1≤i≤K} θᵢ</strong>.</li>
-<li><strong>Loss = regret tích luỹ</strong> (mức &quot;tiếc&quot; vì không chọn action tối ưu tới bước T): <strong>ℒ_T = E[ Σ_{t=1..T} (θ* − Q(aₜ)) ]</strong>.</li>
-</ul>
-<h4>l) Ba nhóm chiến lược (slide 46)</h4>
+<h4>i) Ba nhóm chiến lược (slide 46)</h4>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -8705,192 +7352,42 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
 <tr>
   <td><strong>Exploration smartly</strong></td>
   <td>Ưu tiên action <strong>còn bất định</strong> (có thể tốt)</td>
-  <td><strong>UCB, UCB1, Bayesian UCB</strong></td>
+  <td><strong>UCB, UCB1</strong></td>
 </tr>
 </tbody>
 </table></div>
-<h4>m) ε-greedy (slide 47–48)</h4>
+<h4>j) ε-greedy (slide 47–48)</h4>
 <ul>
-<li><p><strong>Ước lượng value từ kinh nghiệm:</strong> <strong>Q̂ₜ(a) = (1/Nₜ(a)) · Σ_{τ=1..t} r_τ·𝟏[a_τ = a]</strong>, với <strong>Nₜ(a) = Σ_{τ=1..t} 𝟏[a_τ = a]</strong> là số lần đã chọn a (𝟏 là hàm chỉ thị). Nói gọn: <strong>trung bình reward</strong> của a tới giờ.</p>
-</li>
-<li><p><strong>Luật chọn:</strong></p>
-<ul>
-<li>với xác suất <strong>ε</strong> chọn <strong>action ngẫu nhiên</strong>;</li>
-<li>còn lại (1 − ε) chọn action tốt nhất: <strong>âₜ* = arg max_{a∈𝒜} Q̂ₜ(a)</strong>.</li>
-</ul>
-<p>Slide viết &quot;max&quot;, ý là arg max.</p>
-</li>
-<li><p><strong>Nhược điểm (slide 48):</strong> khám phá ngẫu nhiên có thể <strong>chọn lại action đã biết là tệ</strong>. Hai cách khắc phục:</p>
-<ul>
+<li>Ước lượng value của mỗi action bằng <strong>trung bình reward</strong> action đó đã cho tới giờ, ký hiệu Q̂(a).</li>
+<li><strong>Luật chọn:</strong> với xác suất <strong>ε</strong> chọn <strong>action ngẫu nhiên</strong> (explore); còn lại (1 − ε) chọn action có Q̂ lớn nhất (exploit).</li>
+<li>ε lớn thì khám phá nhiều; ε = 0 là greedy thuần, dễ kẹt ở máy kém.</li>
+<li><strong>Nhược điểm (slide 48):</strong> khám phá ngẫu nhiên có thể <strong>chọn lại action đã biết là tệ</strong>. Hai cách khắc phục:<ul>
 <li><strong>giảm ε theo thời gian</strong>;</li>
 <li><strong>ưu tiên khám phá action có khả năng tối ưu</strong>, dẫn tới UCB.</li>
 </ul>
 </li>
 </ul>
-<p><strong>Ví dụ tính tay</strong> (3 máy, 10 lượt đã chơi):</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>t</th>
-  <th>1</th>
-  <th>2</th>
-  <th>3</th>
-  <th>4</th>
-  <th>5</th>
-  <th>6</th>
-  <th>7</th>
-  <th>8</th>
-  <th>9</th>
-  <th>10</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>aₜ</td>
-  <td>a₁</td>
-  <td>a₂</td>
-  <td>a₃</td>
-  <td>a₁</td>
-  <td>a₁</td>
-  <td>a₂</td>
-  <td>a₁</td>
-  <td>a₁</td>
-  <td>a₂</td>
-  <td>a₁</td>
-</tr>
-<tr>
-  <td>rₜ</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0</td>
-  <td>1</td>
-  <td>0</td>
-  <td>1</td>
-  <td>1</td>
-  <td>1</td>
-  <td>0</td>
-  <td>0</td>
-</tr>
-</tbody>
-</table></div>
+<h4>k) Upper Confidence Bound (UCB): chỉ cần ý tưởng (slide 49–52)</h4>
 <ul>
-<li>N₁₀(a₁) = 6, tổng reward 4, nên <strong>Q̂(a₁) = 0.667</strong>.</li>
-<li>N₁₀(a₂) = 3, tổng 1, nên <strong>Q̂(a₂) = 0.333</strong>.</li>
-<li>N₁₀(a₃) = 1, tổng 0, nên <strong>Q̂(a₃) = 0</strong>.</li>
+<li>Thay vì khám phá ngẫu nhiên, UCB chọn action có <strong>Q̂(a) + bonus</strong> lớn nhất. Bonus đo <strong>độ bất định</strong>: action <strong>càng ít được thử</strong> thì bonus <strong>càng lớn</strong>.</li>
+<li>Vế Q̂ là <strong>exploitation</strong>, vế bonus là <strong>exploration</strong>. Action tệ vẫn được thử lại nhưng ngày càng thưa, vì bonus giảm khi số lần thử tăng.</li>
+<li>Cùng ý tưởng với UCB1 trong <strong>MCTS</strong> (mục 1.4): mỗi node con giống một máy đánh bạc.</li>
 </ul>
-<p>Với ε = 0.1 (phần ngẫu nhiên chọn đều 3 máy, kể cả a₁):</p>
-<ul>
-<li>P(chọn a₁) = 0.9 + 0.1/3 ≈ <strong>0.933</strong>.</li>
-<li>P(a₂) = P(a₃) = 0.1/3 ≈ <strong>0.033</strong>.</li>
-</ul>
-<p>Nếu biết θ thật = (0.7, 0.4, 0.2) thì θ* = 0.7, và <strong>regret</strong> của 10 lượt trên = 6·0 + 3·(0.7 − 0.4) + 1·(0.7 − 0.2) = <strong>1.4</strong>.</p>
-<h4>n) Upper Confidence Bound: từ Hoeffding tới UCB1 (slide 49–52) · chỉ cần ý tưởng</h4>
-<ul>
-<li><p><strong>Ý tưởng UCB:</strong> đo &quot;tiềm năng&quot; của action bằng <strong>cận trên độ tin cậy</strong> Ûₜ(a) sao cho <strong>Q(a) ≤ Q̂ₜ(a) + Ûₜ(a)</strong> với xác suất cao.</p>
-<ul>
-<li>Ûₜ(a) là <strong>hàm của Nₜ(a)</strong>: thử <strong>càng nhiều</strong> thì cận <strong>càng hẹp</strong>.</li>
-<li>Luôn chọn action <strong>tham lam theo cận trên</strong>: <strong>aₜ^UCB = arg max_{a∈𝒜} [Q̂ₜ(a) + Ûₜ(a)]</strong>.</li>
-</ul>
-</li>
-<li><p><strong>Bất đẳng thức Hoeffding (slide 50):</strong> không cần biết dạng phân phối, chỉ cần <strong>bị chặn</strong>. Cho X₁, …, Xₜ <strong>i.i.d.</strong> trong [0, 1], trung bình mẫu X̄ₜ = (1/t)·Σ X_τ. Với mọi u &gt; 0:</p>
-<p><strong>P( E[X] &gt; X̄ₜ + u ) ≤ e^(−2tu²)</strong></p>
-</li>
-<li><p><strong>Áp dụng cho action a (slide 51):</strong> rₜ(a) là biến ngẫu nhiên; Q(a) là trung bình thật, Q̂ₜ(a) là trung bình mẫu; đặt u = Uₜ(a). Ta có P( Q(a) &gt; Q̂ₜ(a) + Uₜ(a) ) ≤ e^(−2·Nₜ(a)·Uₜ(a)²).</p>
-<ul>
-<li>Số mẫu của a là Nₜ(a); slide viết t ở số mũ, nhưng kết quả cuối dùng Nₜ(a).</li>
-<li>Muốn xác suất &quot;trung bình thật vượt cận&quot; <strong>rất nhỏ</strong>, đặt ngưỡng <strong>p = e^(−2·Nₜ(a)·Uₜ(a)²)</strong> rồi giải ra:</li>
-</ul>
-<p><strong>Uₜ(a) = √( −ln p / (2·Nₜ(a)) )</strong></p>
-</li>
-<li><p><strong>UCB1 (slide 52):</strong> giảm ngưỡng p theo thời gian (càng quan sát nhiều càng tự tin). Chọn <strong>p = t⁻⁴</strong> thì −ln p = 4·ln t, nên:</p>
-<p><strong>Uₜ(a) = √( 2·ln t / Nₜ(a) )</strong> và <strong>aₜ^UCB1 = arg max_{a∈𝒜} [ Q̂ₜ(a) + √( 2·ln t / Nₜ(a) ) ]</strong></p>
-</li>
-</ul>
-<p><strong>Ví dụ tính tay</strong>, cùng lịch sử ở mục m, t = 10 (2·ln 10 = 4.605):</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>Action</th>
-  <th>N₁₀(a)</th>
-  <th>Q̂(a)</th>
-  <th>2 ln t / N</th>
-  <th>Bonus √(·)</th>
-  <th><strong>Q̂ + bonus</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>a₁</td>
-  <td>6</td>
-  <td>0.667</td>
-  <td>0.768</td>
-  <td>0.876</td>
-  <td><strong>1.543</strong></td>
-</tr>
-<tr>
-  <td>a₂</td>
-  <td>3</td>
-  <td>0.333</td>
-  <td>1.535</td>
-  <td>1.239</td>
-  <td><strong>1.572</strong></td>
-</tr>
-<tr>
-  <td>a₃</td>
-  <td>1</td>
-  <td>0.000</td>
-  <td>4.605</td>
-  <td>2.146</td>
-  <td><strong>2.146</strong></td>
-</tr>
-</tbody>
-</table></div>
-<p>UCB1 chọn <strong>a₃</strong>: dù Q̂ = 0, nó mới được thử <strong>1 lần</strong> nên còn <strong>rất bất định</strong>. Trong khi đó ε-greedy chọn a₁ với xác suất 93%. Bonus <strong>giảm khi N tăng</strong> và chỉ <strong>tăng chậm theo ln t</strong>, nên action tệ vẫn được thử lại nhưng <strong>ngày càng thưa</strong>.</p>
-<p><span class="flag tip">Mẹo</span> <strong>Nối với Buổi 1:</strong> UCB1 trong <strong>MCTS</strong> (Vᵢ + C·√(ln N / nᵢ)) dùng cùng ý tưởng: vế 1 khai thác, vế 2 khám phá. Mỗi node con trong cây giống một &quot;máy đánh bạc&quot;.</p>
-<h4>o) Bayesian UCB (slide 53) · đọc lướt</h4>
-<ul>
-<li>Nếu <strong>biết trước dạng phân phối</strong> của reward thì ước lượng cận <strong>tốt hơn</strong> Hoeffding (vốn dùng cho mọi phân phối bị chặn).</li>
-<li>Giả sử reward kỳ vọng của mỗi action có <strong>phân phối Gauss</strong> với trung bình μ(aᵢ) và độ lệch chuẩn σ(aᵢ). <strong>Cận trên = c·σ(aᵢ)</strong>, với <strong>c là siêu tham số</strong> điều chỉnh được. Chọn action có <strong>μ(a) + c·σ(a)</strong> lớn nhất.</li>
-</ul>
-<figure><img src="img/s-rl-bayes-ucb.png" width="1296" height="647" alt="Slide 53 (RL): Bayesian UCB: ba phân phối Gauss Q(a₁), Q(a₂), Q(a₃) và cận trên cσ(aᵢ)" loading="lazy"><figcaption>Slide 53 (RL): Bayesian UCB: ba phân phối Gauss Q(a₁), Q(a₂), Q(a₃) và cận trên cσ(aᵢ)</figcaption></figure>
-<p>Đọc hình:</p>
-<ul>
-<li>a₃ có <strong>trung bình cao nhất</strong> nhưng <strong>σ nhỏ</strong> (đã chắc chắn).</li>
-<li>a₁ có trung bình <strong>thấp nhất</strong> nhưng <strong>σ lớn nhất</strong>, nên cận trên μ + cσ của nó <strong>xa nhất</strong>. Bayesian UCB vẫn sẽ <strong>thử a₁</strong> vì nó còn có khả năng là tốt nhất.</li>
-</ul>
-<h4>p) Thí nghiệm (slide 54) · đọc lướt</h4>
-<p>Bernoulli bandit <strong>K = 10</strong> máy với θ = {0.0, 0.1, …, 0.9}, mỗi thuật toán chạy <strong>10 000 bước</strong>. So sánh ε-greedy, UCB1, Bayesian UCB và Thompson Sampling.</p>
-<ul>
-<li><strong>Trái:</strong> regret tích luỹ theo thời gian.</li>
-<li><strong>Giữa:</strong> xác suất thật so với xác suất ước lượng.</li>
-<li><strong>Phải:</strong> tỉ lệ số lần chọn mỗi action.</li>
-</ul>
-<figure><img src="img/s-rl-experiment.png" width="1296" height="816" alt="Slide 54 (RL): thí nghiệm bandit 10 máy: regret tích luỹ, xác suất ước lượng, tỉ lệ chọn action" loading="lazy"><figcaption>Slide 54 (RL): thí nghiệm bandit 10 máy: regret tích luỹ, xác suất ước lượng, tỉ lệ chọn action</figcaption></figure>
-<p>Đọc hình:</p>
-<ul>
-<li>Regret của <strong>UCB1 lớn nhất</strong> (khám phá nhiều vì cận Hoeffding rộng).</li>
-<li>Regret của <strong>ε-greedy tăng đều</strong> vì nó luôn khám phá ngẫu nhiên với tỉ lệ ε cố định.</li>
-<li><strong>Bayesian UCB và Thompson Sampling</strong> có regret thấp.</li>
-<li>Ở biểu đồ phải, cả 4 thuật toán dồn <strong>gần hết lượt chọn vào máy tốt nhất (θ = 0.9)</strong>.</li>
-</ul>
-<p>Thompson Sampling chỉ xuất hiện trong thí nghiệm, slide không giảng.</p>
-<h4>q) Câu hỏi lý thuyết hay gặp</h4>
+<h4>l) Câu hỏi lý thuyết hay gặp</h4>
 <ol>
 <li>RL khác supervised learning ở điểm nào?<details class="ans"><summary>Đáp án</summary>không có nhãn hành động đúng, chỉ có reward; reward có thể trễ; dữ liệu do chính hành động của agent tạo ra; mục tiêu là cực đại tổng reward dài hạn; học bằng thử–sai.</details></li>
 <li>Phân biệt state và observation, fully và partially observable. Cho ví dụ.<details class="ans"><summary>Đáp án</summary>state mô tả đầy đủ, không ẩn gì; observation chỉ là một phần. Cờ vua là fully observable; poker là partially observable; Mario chỉ thấy một phần màn chơi.</details></li>
 <li>Phân biệt deterministic và stochastic policy; categorical và Gaussian policy.<details class="ans"><summary>Đáp án</summary>aₜ = μ_θ(sₜ) cho đúng một action; aₜ ~ π_θ(·|sₜ) cho phân phối. Categorical dùng cho action rời rạc (Up/Down/Left/Right); Gaussian dùng cho action liên tục (tốc độ 0–200).</details></li>
 <li>Reward khác value thế nào? Vì sao ra quyết định dựa vào value?<details class="ans"><summary>Đáp án</summary>reward là tín hiệu tức thời do environment cho; value là kỳ vọng tổng reward dài hạn từ một state. Action tốt trước mắt có thể dẫn tới state tệ, nên quyết định dựa vào value. Value khó xác định hơn và phải ước lượng.</details></li>
-<li>Viết 4 value function và quan hệ giữa V và Q. Phương trình Bellman nói gì?<details class="ans"><summary>Đáp án</summary>xem bảng mục h. V^π(s) = E_{a~π}[Q^π(s, a)]; V∗(s) = max_a Q∗(s, a); a∗ = arg max_a Q∗(s, a). Bellman: value hiện tại = reward kỳ vọng ngay + value (chiết khấu) của state kế tiếp.</details></li>
-<li>Exploration–exploitation là gì? Nêu 3 nhóm chiến lược cho multi-armed bandit.<details class="ans"><summary>Đáp án</summary>xem mục j–l. Không khám phá (greedy); khám phá ngẫu nhiên (ε-greedy); khám phá thông minh theo độ bất định (UCB, UCB1, Bayesian UCB).</details></li>
-<li>(Bỏ qua được theo lời cô) Dẫn công thức UCB1 từ bất đẳng thức Hoeffding.<details class="ans"><summary>Đáp án</summary>P(Q &gt; Q̂ + U) ≤ e^(−2NU²). Đặt p = e^(−2NU²) thì U = √(−ln p / (2N)). Chọn p = t⁻⁴ thì U = √(4 ln t / (2N)) = √(2 ln t / N).</details></li>
-<li>Với N = (5, 2), Q̂ = (0.6, 0.5), t = 7: UCB1 chọn máy nào?<details class="ans"><summary>Đáp án</summary>2 ln 7 = 3.892. Máy 1: 0.6 + √(3.892/5) = 0.6 + 0.882 = 1.482. Máy 2: 0.5 + √(3.892/2) = 0.5 + 1.395 = 1.895. Chọn máy 2.</details></li>
+<li>Exploration–exploitation là gì? Nêu 3 nhóm chiến lược cho multi-armed bandit.<details class="ans"><summary>Đáp án</summary>xem mục g–i. Không khám phá (greedy); khám phá ngẫu nhiên (ε-greedy); khám phá thông minh theo độ bất định (UCB, UCB1).</details></li>
+<li>Mỗi bước agent tương tác với environment thế nào? Agent học để đạt mục tiêu gì?<details class="ans"><summary>Đáp án</summary>agent nhận state/observation → chọn action theo policy → environment chuyển sang state mới và trả reward → agent dùng reward để chỉnh policy. Mục tiêu là cực đại tổng reward dài hạn (return), không phải reward tức thời.</details></li>
 </ol>
 <h3 id="m7-3">7.3. Đề tự luyện (tính giờ ~90 phút, không xem lời giải ở các buổi trước)</h3>
 <blockquote>
 <p>Cô <strong>không phát đề full</strong>: bài thật đã được cho làm rải rác trên lớp sau mỗi chủ đề. Đề dưới đây do mình <strong>tự soạn</strong> theo đề cương, cùng kiểu câu hỏi, để luyện phân bổ thời gian. Trước khi làm đề này, hãy làm lại hết các bài cô cho trên lớp.</p>
 </blockquote>
 <blockquote>
-<p><strong>Theo phân bố điểm ở mục 0.1:</strong> đề tự luyện này có nhiều câu lý thuyết search hơn tỉ lệ thật (search ngoài CSP chỉ 1 điểm). Câu 14 (b) về UCB1 vượt mức &quot;khái niệm cơ bản&quot; cô dặn cho RL, chỉ làm nếu còn thời gian.</p>
+<p><strong>Theo phân bố điểm ở mục 0.1:</strong> đề tự luyện này có nhiều câu lý thuyết search hơn tỉ lệ thật (search ngoài CSP chỉ 1 điểm). Câu 9 là resolution refutation (1 điểm trong đề thật).</p>
 </blockquote>
 <ol>
 <li>(Lý thuyết) So sánh BFS, UCS, IDS về completeness, optimality, time, space. Khi nào IDS tốt hơn BFS?<br />
@@ -8900,17 +7397,18 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
 <li>(Lý thuyết) Vì sao α-β không ảnh hưởng đến kết quả minimax? Độ phức tạp với thứ tự tối ưu?<br />
 <em>(Gợi ý: xem mục 1.4.)</em></li>
 <li>(Lý thuyết) Mô tả 4 bước MCTS và vai trò của UCB1.<br />
-<em>(Gợi ý: xem mục 1.4; so với UCB1 của bandit ở mục 7.2.)</em></li>
+<em>(Gợi ý: xem mục 1.4; so với UCB của bandit ở mục 7.2.)</em></li>
 <li>(CSP) Australia map: gán WA = red, Q = green; chạy FC rồi AC-3. Miền của SA sau mỗi phương pháp?<details class="ans"><summary>Đáp án</summary>FC → SA = {blue}, NT = {blue}, NSW = {red, blue}, V = {r, g, b}; AC-3 → phát hiện SA rỗng; xem slide 25–26 Lecture3.</details></li>
 <li>(Logic) Chuyển sang CNF: (A ∧ B) ⇒ (C ⇔ D).<details class="ans"><summary>Đáp án</summary>(¬A ∨ ¬B ∨ ¬C ∨ D) ∧ (¬A ∨ ¬B ∨ C ∨ ¬D).</details></li>
 <li>(Logic) Tìm MGU: P(x, F(x), z) và P(G(y), F(G(A)), y).<details class="ans"><summary>Đáp án</summary>{x/G(A), y/A, z/A}.</details></li>
 <li>(FOL) Biểu diễn &quot;Every student who takes AI passes some exam&quot; và Skolem hoá.<details class="ans"><summary>Đáp án</summary>∀x (Student(x) ∧ Takes(x, AI)) ⇒ ∃y Exam(y) ∧ Passes(x, y). CNF: (¬Student(x) ∨ ¬Takes(x, AI) ∨ Exam(F(x))) ∧ (¬Student(x) ∨ ¬Takes(x, AI) ∨ Passes(x, F(x))).</details></li>
+<li>(Resolution) KB: ∀x (Cat(x) ⇒ Mammal(x)); ∀x (Mammal(x) ⇒ Animal(x)); Cat(Tom). Dùng resolution refutation chứng minh Animal(Tom); đánh số mệnh đề và ghi unifier.<details class="ans"><summary>Đáp án</summary>1. ¬Cat(x) ∨ Mammal(x); 2. ¬Mammal(y) ∨ Animal(y); 3. Cat(Tom); 4. ¬Animal(Tom) (phủ định kết luận). 5 = 2 &amp; 4, {y/Tom}: ¬Mammal(Tom). 6 = 1 &amp; 5, {x/Tom}: ¬Cat(Tom). 7 = 3 &amp; 6: □. Nhớ đổi tên biến cho mỗi mệnh đề khác nhau.</details></li>
 <li>(BN) Trong mạng câu 8 file 2021, tính P(S | C).<details class="ans"><summary>Đáp án</summary>P(S, C) = 0.5·0.1·(0.8·0.95 + 0.2·0.9) + 0.5·0.5·(0.1·0.95 + 0.9·0.9) = 0.047 + 0.22625 = 0.27325, nên P(S|C) = 0.27325/0.65125 ≈ 0.420.</details></li>
 <li>(ID3) Dựng lại cây câu 1 file 2021 nhưng bỏ thuộc tính Green.</li>
 <li>(MLP) Làm lại Problem 06 với target t = 0.</li>
 <li>(CNN) Input 64×64×3 → Conv 3×3, 32 filters, S = 1, P = 1 → MaxPool 2×2 S = 2 → Conv 3×3, 64 filters, S = 2, P = 0. Kích thước mỗi tầng và tổng tham số?<details class="ans"><summary>Đáp án</summary>64×64×32 (896 tham số) → 32×32×32 (0) → 15×15×64 ((3·3·32 + 1)·64 = 18 496); tổng 19 392.</details></li>
 <li>(GNN) Đồ thị hình sao: tâm X nối với P, Q, R; đặc trưng X = 3, P = 1, Q = 2, R = 3. Một tầng với luật h′(v) = h(v) + <strong>mean</strong>{h(u) : u ∈ N(v)}. Tính h′ mọi node. Vì sao không dùng phép nối (concatenate) láng giềng làm aggregate?<details class="ans"><summary>Đáp án</summary>X = 3 + (1 + 2 + 3)/3 = 5; P = 1 + 3 = 4; Q = 2 + 3 = 5; R = 3 + 3 = 6. Phép nối phụ thuộc thứ tự láng giềng và cho vector dài khác nhau khi số láng giềng khác nhau, nên không permutation invariant và không dùng chung một hàm update được.</details></li>
-<li>(RL) (a) Rewards 2, 0, 1, 3 (từ t = 0), γ = 0.8: tính discounted return. (b) Bandit 3 máy tại t = 20: N = (10, 6, 4), Q̂ = (0.7, 0.5, 0.25). UCB1 chọn máy nào? ε-greedy với ε = 0.2 chọn máy 1 với xác suất bao nhiêu?<details class="ans"><summary>Đáp án</summary>(a) 2 + 0 + 0.64·1 + 0.512·3 = 4.176. (b) 2 ln 20 = 5.991. Máy 1: 0.7 + 0.774 = 1.474; máy 2: 0.5 + 0.999 = 1.499; máy 3: 0.25 + 1.224 = 1.474. UCB1 chọn máy 2. ε-greedy: P(máy 1) = 0.8 + 0.2/3 ≈ 0.867.</details></li>
+<li>(RL) (a) Rewards 2, 0, 1, 3 (từ t = 0), γ = 0.8: tính discounted return. (b) Giải thích thế lưỡng nan exploration–exploitation và cách ε-greedy cân bằng hai bên.<details class="ans"><summary>Đáp án</summary>(a) 2 + 0 + 0.64·1 + 0.512·3 = 4.176. (b) Exploit = chọn action tốt nhất đã biết; explore = thử action khác để tìm cái tốt hơn. Chỉ exploit thì dễ kẹt ở action chưa tối ưu, chỉ explore thì không tận dụng điều đã biết. ε-greedy: với xác suất ε chọn ngẫu nhiên, còn lại chọn action có Q̂ lớn nhất.</details></li>
 </ol>
 <h3 id="m7-4">7.4. Checklist trước khi thi</h3>
 <ul>
@@ -8924,22 +7422,23 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>BN: joint = tích CPT; enumeration; Bayes; 3 mẫu độc lập (chain, fork, v-structure)</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>ID3: bảng H–AE–IG; 2 trường hợp đặc biệt (PLURALITY-VALUE của cha / của mẫu còn lại)</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>MLP: δ output, δ hidden (dùng w cũ), cập nhật w và b; nhớ dấu theo công thức đề</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>CNN: O = ⌊(W−K+2P)/S⌋+1; params = (K·K·C_in+1)·C_out; pooling 0 tham số; receptive field</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>CNN: O = ⌊(W−K+2P)/S⌋+1; params = (K·K·C_in+1)·C_out; pooling 0 tham số</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>GNN: 3 cấp bài toán; GNN = graph-in graph-out, bảo toàn đối xứng; pooling ρ (E→V, V→E, V→U)</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>GNN: message passing 3 bước (gather, aggregate, update); aggregate sum/mean/max (permutation invariant); k tầng = k-hop; explosion / over-squashing / over-smoothing; master node</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Graph embedding: định nghĩa, d ≪ |V|, encoder–decoder, factorization, random walk + skip-gram, DeepWalk vs node2vec (p, q ↔ BFS/DFS), GNN end-to-end</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>RL: agent, environment, state vs observation, action space, policy (deterministic/stochastic, categorical/Gaussian), trajectory</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>RL: reward vs return (finite undiscounted, infinite discounted γ), vai trò của γ; reward vs value; ý nghĩa của V^π, V*, Q^π, Q* và ý chính của Bellman (không cần công thức); model-free vs model-based</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Bandit: bài toán, regret (ý nghĩa); 3 nhóm chiến lược; ε-greedy; ý tưởng UCB/UCB1: Q̂ + bonus, bonus giảm khi thử nhiều (không cần dẫn từ Hoeffding); chỉ cần ý của Bayesian UCB (μ + cσ)</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>RL: reward vs return (finite undiscounted, infinite discounted γ), vai trò của γ; reward vs value; agent học để cực đại tổng reward dài hạn</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Exploration vs exploitation: bandit, 3 nhóm chiến lược, ε-greedy, ý tưởng UCB (Q̂ + bonus, bonus giảm khi thử nhiều)</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Làm lại <strong>các bài cô cho trên lớp</strong> (CSP, Logic, BN, ID3, MLP) không nhìn lời giải</li>
 <li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Trong phòng thi: lật <strong>trang cuối đề</strong> xem công thức ID3, MLP và ký hiệu trước khi tính</li>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>HW01–HW03 (20TT): làm lại 1.8 a–d, 2.6, 3.6, 4.6, 5.6 không nhìn đáp án; xem lại các chỗ đáp án gốc sai (nhãn Chú ý)</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>HW01–HW03 (20TT): làm lại 1.5 a–d, 2.6, 3.6, 4.6, 5.6 không nhìn đáp án; xem lại các chỗ đáp án gốc sai (nhãn Chú ý)</li>
 </ul>
 <h2 id="de-2024"><span class="num">Đề năm trước</span>Đề cuối kỳ 2024–25 (22TT) giải theo đáp án</h2>
-<h3 id="m8-1">8.1. Đề thi (làm trước 100 phút, chưa xem lời giải)</h3>
+<h3 id="m8-1">8.1. Đề thi (làm trước khoảng 85 phút, chưa xem lời giải)</h3>
 <blockquote>
 <p><strong>Nguồn:</strong> <em>đề-Final-2024-25-22TT-1.pdf</em>: đề cuối kỳ CS420 học kỳ I 2024–2025 của lớp 22TT, bản &quot;FINAL SOLUTION&quot; có đáp án của cô viết ngay dưới mỗi câu. Hình trong phần này được <strong>vẽ lại</strong> vì bản PDF có watermark đè lên hình.</p>
 <p>Đây là đề <strong>năm trước</strong>, không phải đề năm nay. Cô đã nói không phát đề full; đề này chỉ giúp biết dạng câu, thang điểm và cách cô chấm.</p>
+<p><strong>Bản đã lọc:</strong> bỏ phần a của Q1 (chạy tay A* graph search) và Q6 (perceptron) vì năm nay không thi.</p>
 </blockquote>
 <p><strong>Hình thức năm ngoái:</strong> 100 phút, làm thẳng vào đề, được mang <strong>một tờ A4</strong> tài liệu. Tổng 10 điểm cộng 1 điểm bonus.</p>
 <div class="tbl"><table>
@@ -8955,9 +7454,9 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
 <tbody>
 <tr>
   <td>Q1</td>
-  <td>A* graph search: thứ tự mở rộng, đường đi; admissible; consistent</td>
+  <td>Admissible, consistent (đã bỏ phần a: chạy tay A*)</td>
   <td>1</td>
-  <td>Phần a là chạy tay search nên <strong>khó ra lại</strong>; phần b, c là lý thuyết, vẫn có thể gặp</td>
+  <td>Phần b, c là lý thuyết heuristic, <strong>có thể ra</strong></td>
   <td>1.2</td>
 </tr>
 <tr>
@@ -8987,13 +7486,6 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
   <td>1.5</td>
   <td>Có</td>
   <td>4.1, 4.5</td>
-</tr>
-<tr>
-  <td>Q6</td>
-  <td>Perceptron, tách tuyến tính</td>
-  <td>1</td>
-  <td>Có</td>
-  <td>6.1, 6.5</td>
 </tr>
 <tr>
   <td>Q7</td>
@@ -9026,11 +7518,10 @@ Nếu chỉ có 3 trajectory khả dĩ với xác suất 0.5, 0.3, 0.2 và retur
 </tbody>
 </table></div>
 <p><span class="flag warn">Chú ý</span> Đề năm ngoái <strong>không có CSP, CNN, GNN</strong>. Đừng vì thế mà bỏ: năm nay cô đã nói rõ CSP có trong đề và &quot;đòi hỏi tư duy hơn là chạy tay&quot;.</p>
-<p><strong>Cách dùng:</strong> bấm giờ 100 phút, làm hết các câu dưới đây ra giấy, rồi mới đọc 8.2 → 8.10. Câu nào sai thì quay lại mục ôn ở cột cuối bảng. Chỗ đáp án gốc của cô bị sai hoặc gõ nhầm được đánh dấu <strong>Chú ý</strong> trong từng câu và gom lại ở 8.11.</p>
-<p><strong>Q1 (1đ).</strong> Đồ thị có hướng dưới đây: số trên cung là chi phí, h ghi trong node. Start S, goal G.</p>
+<p><strong>Cách dùng:</strong> bấm giờ khoảng 85 phút, làm hết các câu dưới đây ra giấy, rồi mới đọc 8.2 → 8.9. Câu nào sai thì quay lại mục ôn ở cột cuối bảng. Chỗ đáp án gốc của cô bị sai hoặc gõ nhầm được đánh dấu <strong>Chú ý</strong> trong từng câu và gom lại ở 8.10.</p>
+<p><strong>Q1 (1đ, chỉ còn phần b, c).</strong> Đồ thị có hướng dưới đây: số trên cung là chi phí, h ghi trong node. Start S, goal G.</p>
 <figure><img src="img/v-de2425-q1-graph-plain.svg" width="720" height="270" alt="Đồ thị Q1 (đề 2024–25): số trên cung là chi phí, h ghi trong node" loading="lazy"><figcaption>Đồ thị Q1 (đề 2024–25): số trên cung là chi phí, h ghi trong node</figcaption></figure>
 <ul>
-<li>a) (0.5đ) Chạy <strong>A* graph search</strong>: ghi thứ tự các state được mở rộng (lấy ra khỏi frontier) và đường đi trả về. Hoà thì xét theo thứ tự chữ cái.</li>
 <li>b) (0.25đ) h có admissible không? Nếu có chỉ cần ghi Yes, nếu không thì chỉ ra chỗ vi phạm.</li>
 <li>c) (0.25đ) h có consistent không? Nếu có chỉ cần ghi Yes, nếu không thì chỉ ra chỗ vi phạm.</li>
 </ul>
@@ -9059,7 +7550,6 @@ a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
 <li>b) (0.5đ) Dịch sang FOL: &quot;Every president voted against someone.&quot; và &quot;Musk has not voted against anyone.&quot;</li>
 <li>c) (0.5đ) Từ các câu ở a), dùng <strong>resolution refutation</strong> chứng minh Republican(Trump) ∨ Democrat(Trump). Kẻ bảng: mỗi dòng một mệnh đề, ghi rõ được suy ra từ cặp mệnh đề nào.</li>
 </ul>
-<p><strong>Q6 (1đ).</strong> Hàm f(x1, x2) = ¬x1 ∨ x2 (bảng chân trị: 00 → 1, 01 → 1, 10 → 0, 11 → 1). Một perceptron y = σ(Σ wᵢxᵢ), i = 0..n, với x0 = 1 và σ là hàm step có biểu diễn được f không? Nếu được, vẽ perceptron và cho bộ trọng số; nếu không, giải thích.</p>
 <p><strong>Q7 (1.5đ).</strong> MLP dưới đây dùng sigmoid. Mọi input và mọi output mong muốn đều bằng 1. Mọi bias bằng 0.5 (mỗi neuron ẩn và output nhận thêm tín hiệu hằng 1 với trọng số 0.5). Chỉ điền số, không cần giải thích, làm tròn 3 chữ số thập phân.</p>
 <figure><img src="img/v-de2425-q7-mlp-plain.svg" width="760" height="360" alt="Mạng Q7: 3 input, 2 neuron ẩn (4, 5), 3 output (6, 7, 8); trọng số ghi trên cung" loading="lazy"><figcaption>Mạng Q7: 3 input, 2 neuron ẩn (4, 5), 3 output (6, 7, 8); trọng số ghi trên cung</figcaption></figure>
 <ul>
@@ -9122,59 +7612,8 @@ a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
 <p><strong>Q9 (bonus 0.5đ).</strong> Điền vào chỗ trống bằng các khái niệm: value, expected return, policy, reward signal, action space.<br />
 &quot;The ___ is the core component of any reinforcement learning agent. To adjust this factor, the agent relies on the ___ provided by the environment. The goal is to take actions that result in the most valuable states, maximizing long-term rewards by reaching states with the highest ___.&quot;</p>
 <p><strong>Q10 (bonus 0.5đ).</strong> Công thức UCT trong MCTS: UCT(vᵢ, v) = Q(vᵢ)/N(vᵢ) + C·√( ln N(v) / N(vᵢ) ), với v là node cha, vᵢ là node con đang xét, C là tham số (C = 1/√2 khi reward ∈ [0, 1]), Q là tổng reward mô phỏng, N là số lần thăm. Giải thích UCT thể hiện thế lưỡng nan <strong>exploitation – exploration</strong> thế nào; phải bám vào các đại lượng Q, N, ln N(v).</p>
-<h3 id="m8-2">8.2. Q1 – A* graph search, admissible, consistent (1đ)</h3>
-<figure><img src="img/v-de2425-q1-graph.svg" width="720" height="290" alt="Q1: đường A* graph search trả về S → D → C → G, chi phí 7" loading="lazy"><figcaption>Q1: đường A* graph search trả về S → D → C → G, chi phí 7</figcaption></figure>
-<p><strong>Đáp án của cô:</strong> a) Thứ tự mở rộng <strong>S A B D C G</strong>, đường đi <strong>S D C G</strong>. b) <strong>Yes</strong>. c) <strong>No</strong>: vi phạm ở S–A và S–B, chỉ cần chỉ ra một: h(S) = 6 &gt; h(A) + c(S, A) = 3 + 2 và h(S) = 6 &gt; h(B) + c(S, B) = 4 + 1.</p>
-<p><strong>Giải thích a)</strong> f = g + h. Graph search: mỗi state chỉ mở rộng một lần; nếu tìm được đường rẻ hơn tới một node <strong>còn trong frontier</strong> thì cập nhật g và parent của nó.</p>
-<div class="tbl"><table>
-<thead>
-<tr>
-  <th>Bước</th>
-  <th>Lấy ra (g, f)</th>
-  <th>Sinh / cập nhật</th>
-  <th>Frontier sau bước (g/f)</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-  <td>1</td>
-  <td>S (0, 6)</td>
-  <td>A: g = 2, f = 5; B: g = 1, f = 5; D: g = 4, f = 6</td>
-  <td>A 2/5, B 1/5, D 4/6</td>
-</tr>
-<tr>
-  <td>2</td>
-  <td>A (2, 5): hoà với B, A đứng trước theo chữ cái</td>
-  <td>C: g = 6, f = 7</td>
-  <td>B 1/5, D 4/6, C 6/7</td>
-</tr>
-<tr>
-  <td>3</td>
-  <td>B (1, 5)</td>
-  <td>D qua B: g = 6 &gt; 4, giữ nguyên</td>
-  <td>D 4/6, C 6/7</td>
-</tr>
-<tr>
-  <td>4</td>
-  <td>D (4, 6)</td>
-  <td>C qua D: g = 5 &lt; 6, <strong>cập nhật</strong> C 5/6; G: g = 9, f = 9</td>
-  <td>C 5/6, G 9/9</td>
-</tr>
-<tr>
-  <td>5</td>
-  <td>C (5, 6)</td>
-  <td>G qua C: g = 7 &lt; 9, <strong>cập nhật</strong> G 7/7</td>
-  <td>G 7/7</td>
-</tr>
-<tr>
-  <td>6</td>
-  <td>G (7, 7)</td>
-  <td>Goal, dừng</td>
-  <td></td>
-</tr>
-</tbody>
-</table></div>
-<p>Lần ngược parent G ← C ← D ← S: đường <strong>S → D → C → G</strong>, chi phí 4 + 1 + 2 = <strong>7</strong>. Đây cũng là đường tối ưu.</p>
+<h3 id="m8-2">8.2. Q1 – Admissible, consistent (phần b, c)</h3>
+<p><strong>Đáp án của cô:</strong> b) <strong>Yes</strong>. c) <strong>No</strong>: vi phạm ở S–A và S–B, chỉ cần chỉ ra một: h(S) = 6 &gt; h(A) + c(S, A) = 3 + 2 và h(S) = 6 &gt; h(B) + c(S, B) = 4 + 1.</p>
 <p><strong>Giải thích b)</strong> Admissible ⇔ h(n) ≤ h*(n) với <strong>mọi</strong> node, h*(n) là chi phí thật rẻ nhất từ n tới G.</p>
 <div class="tbl"><table>
 <thead>
@@ -9293,11 +7732,10 @@ a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
 </tbody>
 </table></div>
 <p><span class="flag tip">Mẹo</span> Đây là phản ví dụ chuẩn cho &quot;admissible chưa chắc consistent&quot;: h admissible ở mọi node nhưng vi phạm consistent ở hai cung ra từ S. Admissible kiểm <strong>từng node</strong>, consistent kiểm <strong>từng cung</strong>: hai bảng khác nhau, đừng lẫn.</p>
-<p>Lưu ý: graph search với h chỉ admissible (không consistent) <strong>không được đảm bảo</strong> tìm đường tối ưu. Ở bài này vẫn ra tối ưu vì C và G được cập nhật g trước khi bị lấy ra.</p>
+<p>Lưu ý: h không consistent nên A* graph search dùng h này <strong>không được đảm bảo</strong> tìm đường tối ưu (xem 1.2 a).</p>
 <p><strong>Tự kiểm tra:</strong></p>
 <ol>
 <li>Đổi h(S) thành giá trị lớn nhất bao nhiêu thì h vừa admissible vừa consistent?<details class="ans"><summary>Đáp án</summary>Consistent cần h(S) ≤ min(2 + 3, 1 + 4, 4 + 2) = 5. Admissible cần h(S) ≤ 7. Vậy lớn nhất là h(S) = 5.</details></li>
-<li>Không cần chạy hết, vì sao A-star chắc chắn lấy A ra trước B ở bước 2?<details class="ans"><summary>Đáp án</summary>f(A) = f(B) = 5 nhỏ nhất frontier, hoà nên xét theo chữ cái, A đứng trước B.</details></li>
 </ol>
 <h3 id="m8-3">8.3. Q2 – Kết hợp hai heuristic admissible (1đ)</h3>
 <p><strong>Đáp án của cô:</strong></p>
@@ -9498,25 +7936,7 @@ a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
 <ol>
 <li>Chứng minh ¬(Republican(Trump) ∧ Democrat(Trump)) bằng resolution refutation.<details class="ans"><summary>Đáp án</summary>Phủ định kết luận cho hai mệnh đề 4: Republican(Trump) và 5: Democrat(Trump). 6 = 1 &amp; 3, {x/Trump}: ¬Republican(Trump) ∨ ¬Democrat(Trump). 7 = 4 &amp; 6: ¬Democrat(Trump). 8 = 5 &amp; 7: mệnh đề rỗng. Lần này dùng mệnh đề 3, không dùng mệnh đề 2.</details></li>
 </ol>
-<h3 id="m8-7">8.7. Q6 – Perceptron cho ¬x1 ∨ x2 (1đ)</h3>
-<p><strong>Đáp án của cô:</strong> Được, vì dữ liệu <strong>tách được tuyến tính</strong> (linearly separable). Bộ trọng số nào cho đúng output đều được điểm. <strong>Quên ghi w0 (bias) chỉ được 0.5 điểm.</strong></p>
-<figure><img src="img/v-de2425-q6-perceptron.svg" width="760" height="300" alt="Q6: perceptron w0 = 0.5, w1 = −1, w2 = 1 và đường thẳng tách điểm (1, 0) khỏi ba điểm còn lại" loading="lazy"><figcaption>Q6: perceptron w0 = 0.5, w1 = −1, w2 = 1 và đường thẳng tách điểm (1, 0) khỏi ba điểm còn lại</figcaption></figure>
-<p><strong>Giải thích – tìm trọng số bằng hệ bất phương trình:</strong> z = w0 + w1·x1 + w2·x2, y = 1 khi z &gt; 0. Chỉ có (1, 0) cho output 0:</p>
-<ul>
-<li>(0, 0) → 1: w0 &gt; 0</li>
-<li>(0, 1) → 1: w0 + w2 &gt; 0</li>
-<li>(1, 0) → 0: w0 + w1 &lt; 0</li>
-<li>(1, 1) → 1: w0 + w1 + w2 &gt; 0</li>
-</ul>
-<p>Chọn <strong>w0 = 0.5, w1 = −1, w2 = 1</strong>: z = 0.5, 1.5, −0.5, 0.5 → output 1, 1, 0, 1. Đúng cả 4 dòng. Đường thẳng tách là −x1 + x2 + 0.5 = 0 (tức x2 = x1 − 0.5): chỉ điểm (1, 0) nằm dưới đường.</p>
-<p><span class="flag tip">Mẹo</span> Mẹo đoán nhanh: ¬x1 ∨ x2 = 0 chỉ khi x1 = 1, x2 = 0, tức &quot;x1 &gt; x2&quot;. Vậy lấy z = x2 − x1 + (một số dương nhỏ hơn 1).</p>
-<p><span class="flag warn">Chú ý</span> Hàm step có hai cách định nghĩa ở z = 0 (z ≥ 0 → 1 hoặc z &gt; 0 → 1). Chọn trọng số sao cho <strong>không mẫu nào có z = 0</strong> (như bộ trên) thì đúng với cả hai cách. Bài làm cần có đủ: hình perceptron (x0 = 1, x1, x2, Σ, step), ba trọng số kèm <strong>w0</strong>, và bảng kiểm 4 dòng.</p>
-<p><strong>Tự kiểm tra:</strong></p>
-<ol>
-<li>Một perceptron có biểu diễn được x1 XOR x2 không? Chứng minh.<details class="ans"><summary>Đáp án</summary>Không. Cần w0 ≤ 0 (00 → 0), w0 + w2 &gt; 0 (01 → 1), w0 + w1 &gt; 0 (10 → 1), w0 + w1 + w2 ≤ 0 (11 → 0). Cộng hai bất phương trình giữa: 2w0 + w1 + w2 &gt; 0. Cộng bất phương trình đầu và cuối: 2w0 + w1 + w2 ≤ 0. Mâu thuẫn, vì XOR không tách được tuyến tính.</details></li>
-<li>Cho bộ trọng số biểu diễn x1 ∧ ¬x2.<details class="ans"><summary>Đáp án</summary>Ví dụ w0 = −0.5, w1 = 1, w2 = −1: z = −0.5, −1.5, 0.5, −0.5 cho 0, 0, 1, 0.</details></li>
-</ol>
-<h3 id="m8-8">8.8. Q7 – MLP forward + backprop (1.5đ)</h3>
+<h3 id="m8-7">8.7. Q7 – MLP forward + backprop (1.5đ)</h3>
 <figure><img src="img/v-de2425-q7-mlp.svg" width="760" height="360" alt="Q7: kết quả forward, output 6, 7, 8 lần lượt 0.820, 0.745, 0.740" loading="lazy"><figcaption>Q7: kết quả forward, output 6, 7, 8 lần lượt 0.820, 0.745, 0.740</figcaption></figure>
 <p><strong>Đáp án của cô:</strong> output neuron 1–8: 1, 1, 1, <strong>0.862, 0.786, 0.820, 0.745, 0.740</strong>. Trọng số mới: w46 = <strong>0.471</strong>, w47 = &quot;0220&quot;, w48 = <strong>0.612</strong>, w14 = <strong>0.433</strong>.</p>
 <p><strong>Công thức</strong> (cùng quy ước với 6.2; năm nay công thức có ở trang cuối đề, nhớ đối chiếu dấu):</p>
@@ -9625,7 +8045,7 @@ a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
 <ol>
 <li>Tính w58 và w25 mới.<details class="ans"><summary>Đáp án</summary>w58 = 0.05 − 0.5·(−0.04992)·0.7858 = 0.0696, làm tròn 0.070. δ5 = 0.7858·0.2142·(0.79·δ6 + 0.51·δ7 + 0.05·δ8) = −0.00810, nên w25 = 0.29 − 0.5·(−0.00810)·1 = 0.294.</details></li>
 </ol>
-<h3 id="m8-9">8.9. Q8 – ID3 món ăn (1.5đ)</h3>
+<h3 id="m8-8">8.8. Q8 – ID3 món ăn (1.5đ)</h3>
 <p><strong>Đáp án của cô:</strong></p>
 <ul>
 <li>Gốc: H(dataset) = 0.971. Contains Meat: AE = 0.551, IG = 0.42. Spicy: AE = 0.649, IG = 0.322. Healthy: AE = 0.951, IG = 0.02. <strong>Chọn Contains Meat làm gốc.</strong></li>
@@ -9711,7 +8131,7 @@ H(S) = −2/5·log2(2/5) − 3/5·log2(3/5) = <strong>0.971</strong>.</p>
 <ol>
 <li>Hai cây ở hình có phân loại giống nhau với mọi món (mọi tổ hợp Yes/No của 3 thuộc tính) không?<details class="ans"><summary>Đáp án</summary>Có. Cả hai cây đều cho Yes khi Contains Meat = No và (Spicy = Yes hoặc Healthy = No), cho No trong mọi trường hợp còn lại. Cùng một hàm: Recommended = ¬Meat ∧ (Spicy ∨ ¬Healthy).</details></li>
 </ol>
-<h3 id="m8-10">8.10. Q9–Q10 – RL và UCT (bonus 1đ)</h3>
+<h3 id="m8-9">8.9. Q9–Q10 – RL và UCT (bonus 1đ)</h3>
 <p><strong>Q9 – đáp án của cô:</strong> <strong>policy</strong>, <strong>reward signal</strong>, <strong>value</strong>.</p>
 <p><strong>Giải thích:</strong></p>
 <ul>
@@ -9733,8 +8153,8 @@ H(S) = −2/5·log2(2/5) − 3/5·log2(3/5) = <strong>0.971</strong>.</p>
 <li><strong>C</strong> cân bằng hai vế: C lớn thì khám phá nhiều; C = 0 thì chỉ còn exploitation (tham lam thuần).</li>
 <li><strong>Kết:</strong> chọn con có UCT lớn nhất nghĩa là chọn con <strong>vừa có trung bình cao vừa còn ít thông tin</strong>. Đó chính là cách UCT giải thế lưỡng nan exploitation – exploration.</li>
 </ul>
-<p><span class="flag tip">Mẹo</span> Công thức trong đề dùng <strong>Q(vᵢ)/N(vᵢ) (trung bình)</strong>, khớp với định nghĩa Vᵢ = tᵢ/nᵢ của slide 28 mà mục 1.4 đã ghi chú (slide 37 và Review Exercise 02 lại thế tổng t). Đây là thêm một bằng chứng nên dùng <strong>trung bình</strong> khi đi thi, và vẫn nhớ ghi rõ công thức mình dùng.</p>
-<h3 id="m8-11">8.11. Tổng hợp chỗ đáp án gốc sai và bài học từ đề năm trước</h3>
+<p><span class="flag tip">Mẹo</span> Công thức trong đề dùng <strong>Q(vᵢ)/N(vᵢ) (trung bình)</strong>, khớp với định nghĩa Vᵢ = tᵢ/nᵢ của slide 28 (mục 1.4).</p>
+<h3 id="m8-10">8.10. Tổng hợp chỗ đáp án gốc sai và bài học từ đề năm trước</h3>
 <div class="tbl"><table>
 <thead>
 <tr>
@@ -9790,7 +8210,7 @@ H(S) = −2/5·log2(2/5) − 3/5·log2(3/5) = <strong>0.971</strong>.</p>
 <tr>
   <td>Q10</td>
   <td>không có lời giải</td>
-  <td>xem 8.10</td>
+  <td>xem 8.9</td>
   <td>thiếu</td>
 </tr>
 </tbody>
@@ -9798,12 +8218,12 @@ H(S) = −2/5·log2(2/5) − 3/5·log2(3/5) = <strong>0.971</strong>.</p>
 <p><strong>Bài học:</strong></p>
 <ol>
 <li><strong>Cấu trúc:</strong> mỗi chủ đề một câu, 1–1.5 điểm. Ba câu tính số (BN, MLP, ID3) chiếm 4.5 điểm; logic (BC, FOL) chiếm 2.5 điểm. Đây đúng là nhóm &quot;Rất cao&quot; trong bảng ưu tiên 0.1.</li>
-<li><strong>Bẫy đọc đề:</strong> thứ tự đối số của predicate (Q5b); &quot;ties in alphabetical order&quot; (Q1); &quot;chỉ cần chỉ ra một chỗ vi phạm&quot; (Q1c); &quot;không cần giải thích&quot; ở MLP nhưng &quot;phải thay số&quot; ở ID3.</li>
-<li><strong>Điểm dễ mất oan:</strong> quên w0 ở perceptron (mất một nửa); phủ định kết luận không ground (Q5c); làm tròn giữa chừng ở MLP.</li>
+<li><strong>Bẫy đọc đề:</strong> thứ tự đối số của predicate (Q5b); &quot;chỉ cần chỉ ra một chỗ vi phạm&quot; (Q1c); &quot;không cần giải thích&quot; ở MLP nhưng &quot;phải thay số&quot; ở ID3.</li>
+<li><strong>Điểm dễ mất oan:</strong> phủ định kết luận không ground (Q5c); làm tròn giữa chừng ở MLP.</li>
 <li><strong>Năm nay khác năm ngoái:</strong> search không có câu chạy tay (kiểu Q1a sẽ không ra, Q1b, Q1c và Q2 vẫn có thể); có CSP thiên về tư duy; công thức ID3, MLP cho sẵn ở trang cuối đề.</li>
 </ol>
 <ul>
-<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Đề 2024–25 (phần 8): làm đủ 10 câu trong 100 phút không nhìn lời giải, rồi so với 8.2–8.10</li>
+<li class="task-list-item"><input class="task-list-item-checkbox" type="checkbox"/>Đề 2024–25 (phần 8): làm các câu còn lại (Q1 b–c, Q2–Q5, Q7–Q10) trong khoảng 85 phút không nhìn lời giải, rồi so với 8.2–8.9</li>
 </ul>
 <h2 id="review-final"><span class="num">Bài cô gửi 2026</span>Review Exercises for Final 2026: đề, đáp án, giải thích song ngữ</h2>
 <h3 id="m9-1">9.1. Giới thiệu / Overview</h3>
@@ -9874,7 +8294,7 @@ H(S) = −2/5·log2(2/5) − 3/5·log2(3/5) = <strong>0.971</strong>.</p>
 <tr>
   <td>Q11</td>
   <td>CNN: kích thước output, số tham số</td>
-  <td>6.7, 6.8</td>
+  <td>6.6, 6.7</td>
 </tr>
 </tbody>
 </table></div>
@@ -11273,7 +9693,7 @@ MIDDLE = <strong>∀y ( Person(y) → ∃t (Time(t) ∧ Fool(x, y, t)) )</strong
 </li>
 <li class="task-list-item"><p><input class="task-list-item-checkbox" type="checkbox"/>Review Exercises for Final 2026 (phần 9): tự làm 11 câu trước, rồi so với đáp án và giải thích</p>
 </li>
-<li class="task-list-item"><p><input class="task-list-item-checkbox" type="checkbox"/>Review Exercise 01–06 bản 2026 (mục 0.3): tự làm bộ 04, 05, 06 (3.7, 4.7, 5.7, 5.8, 6.9) không nhìn đáp án; đọc phần thay đổi của bộ 01–03 (1.5, 1.6, 1.9, 2.3, 2.7)</p>
+<li class="task-list-item"><p><input class="task-list-item-checkbox" type="checkbox"/>Review Exercise 01–06 bản 2026 (mục 0.3): tự làm bộ 04, 05, 06 (3.7, 4.7, 5.7, 5.8, 6.8) không nhìn đáp án; đọc phần thay đổi của bộ 03 (2.3, 2.7); bộ 01–02 là chạy tay search nên bỏ qua</p>
 </li>
 </ul>
 
