@@ -7764,6 +7764,14 @@ a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
 &quot;The ___ is the core component of any reinforcement learning agent. To adjust this factor, the agent relies on the ___ provided by the environment. The goal is to take actions that result in the most valuable states, maximizing long-term rewards by reaching states with the highest ___.&quot;</p>
 <p><strong>Q10 (bonus 0.5đ).</strong> Công thức UCT trong MCTS: UCT(vᵢ, v) = Q(vᵢ)/N(vᵢ) + C·√( ln N(v) / N(vᵢ) ), với v là node cha, vᵢ là node con đang xét, C là tham số (C = 1/√2 khi reward ∈ [0, 1]), Q là tổng reward mô phỏng, N là số lần thăm. Giải thích UCT thể hiện thế lưỡng nan <strong>exploitation – exploration</strong> thế nào; phải bám vào các đại lượng Q, N, ln N(v).</p>
 <h3 id="m8-2">8.2. Q1 – Admissible, consistent (phần b, c)</h3>
+<p>📄 <strong>Đề bài</strong> (chép lại từ 8.1; tự làm ra giấy trước rồi mới đọc lời giải bên dưới):</p>
+<p><strong>Q1 (1đ, chỉ còn phần b, c).</strong> Đồ thị có hướng dưới đây: số trên cung là chi phí, h ghi trong node. Start S, goal G.</p>
+<figure><img src="img/v-de2425-q1-graph-plain.svg" width="720" height="270" alt="Đồ thị Q1 (đề 2024–25): số trên cung là chi phí, h ghi trong node" loading="lazy"><figcaption>Đồ thị Q1 (đề 2024–25): số trên cung là chi phí, h ghi trong node</figcaption></figure>
+<ul>
+<li>b) (0.25đ) h có admissible không? Nếu có chỉ cần ghi Yes, nếu không thì chỉ ra chỗ vi phạm.</li>
+<li>c) (0.25đ) h có consistent không? Nếu có chỉ cần ghi Yes, nếu không thì chỉ ra chỗ vi phạm.</li>
+</ul>
+<p><strong>Lời giải</strong></p>
 <p><strong>Đáp án của cô:</strong> b) <strong>Yes</strong>. c) <strong>No</strong>: vi phạm ở S–A và S–B, chỉ cần chỉ ra một: h(S) = 6 &gt; h(A) + c(S, A) = 3 + 2 và h(S) = 6 &gt; h(B) + c(S, B) = 4 + 1.</p>
 <p><strong>Giải thích b)</strong> Admissible ⇔ h(n) ≤ h*(n) với <strong>mọi</strong> node, h*(n) là chi phí thật rẻ nhất từ n tới G.</p>
 <div class="tbl"><table>
@@ -7889,6 +7897,10 @@ a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
 <li>Đổi h(S) thành giá trị lớn nhất bao nhiêu thì h vừa admissible vừa consistent?<details class="ans"><summary>Đáp án</summary>Consistent cần h(S) ≤ min(2 + 3, 1 + 4, 4 + 2) = 5. Admissible cần h(S) ≤ 7. Vậy lớn nhất là h(S) = 5.</details></li>
 </ol>
 <h3 id="m8-3">8.3. Q2 – Kết hợp hai heuristic admissible (1đ)</h3>
+<p>📄 <strong>Đề bài</strong> (chép lại từ 8.1; tự làm ra giấy trước rồi mới đọc lời giải bên dưới):</p>
+<p><strong>Q2 (1đ).</strong> h1, h2 là hai heuristic khác nhau, đều admissible. Mỗi heuristic sau có admissible không? Nếu có thì giải thích, nếu không thì giải thích hoặc cho phản ví dụ.<br />
+a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
+<p><strong>Lời giải</strong></p>
 <p><strong>Đáp án của cô:</strong></p>
 <ul>
 <li>a) |h1 − h2|: <strong>admissible</strong>. Nếu h1 &gt; h2 thì |h1 − h2| = h1 − h2 ≤ h1 ≤ h*; ngược lại |h1 − h2| = h2 − h1 ≤ h2 ≤ h*.</li>
@@ -7908,6 +7920,19 @@ a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
 <li>(h1 + h2)/2, h1 + h2, min(h1, h2): cái nào chắc chắn admissible?<details class="ans"><summary>Đáp án</summary>(h1 + h2)/2 admissible vì a + b = 1. min(h1, h2) admissible vì min ≤ h1 ≤ h⋆ (h⋆ là chi phí thật). h1 + h2 không chắc: tại node có h1 = h2 = h⋆ &gt; 0 thì tổng bằng 2h⋆ &gt; h⋆.</details></li>
 </ol>
 <h3 id="m8-4">8.4. Q3 – Backward chaining (1đ)</h3>
+<p>📄 <strong>Đề bài</strong> (chép lại từ 8.1; tự làm ra giấy trước rồi mới đọc lời giải bên dưới):</p>
+<p><strong>Q3 (1đ).</strong> Dùng <strong>backward chaining</strong> chứng minh H từ KB:</p>
+<ol>
+<li>G → A</li>
+<li>A ∧ B ∧ C → D</li>
+<li>E ∧ B → C</li>
+<li>D → H</li>
+<li>C ∧ H → F</li>
+<li>G → B</li>
+<li>G</li>
+<li>E</li>
+</ol>
+<p><strong>Lời giải</strong></p>
 <p><strong>Đáp án của cô (trình bày theo cấp subgoal):</strong> H cần subgoal cấp 1 là D (luật 4). D cần A, B, C (luật 2). A cần G (luật 1), G có trong KB (7) nên A được chứng minh. B cần G (luật 6), G có trong KB nên B được chứng minh. C cần E và B (luật 3); E có trong KB (8); B đã chứng minh ở trên. Vì A, B, C đều đúng nên D đúng; cuối cùng H đúng.</p>
 <p><strong>Cây chứng minh viết gọn:</strong></p>
 <pre><code>H                         ← luật 4: D → H
@@ -7932,6 +7957,14 @@ a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
 <li>Dùng forward chaining từ cùng KB: các ký hiệu được suy ra theo thứ tự nào tới khi có H? FC có suy ra F không?<details class="ans"><summary>Đáp án</summary>Fact ban đầu G, E. Từ G: A (luật 1), B (luật 6). E, B có đủ: C (luật 3). A, B, C đủ: D (luật 2). D: H (luật 4), dừng khi có H. Nếu cứ chạy tiếp thì C, H suy ra F (luật 5): FC suy ra cả những thứ không cần, BC thì không.</details></li>
 </ol>
 <h3 id="m8-5">8.5. Q4 – Bayesian network nông trại (1.5đ)</h3>
+<p>📄 <strong>Đề bài</strong> (chép lại từ 8.1; tự làm ra giấy trước rồi mới đọc lời giải bên dưới):</p>
+<p><strong>Q4 (1.5đ).</strong> Bạn là nông dân. Hàng xóm hay tổ chức tiệc buổi tối (<strong>G</strong>), hơn 50% số tối. Nếu tối trước không có tiệc thì sáng bạn <strong>luôn</strong> dậy đúng giờ (<strong>U</strong>); có tiệc thì bạn ngủ kém và chỉ dậy đúng giờ với xác suất 0.5. Ruộng bị cỏ dại mọc um (<strong>W</strong>) nếu hàng xóm có tiệc <strong>và</strong> bạn không dậy đúng giờ để dọn ruộng; mọi trường hợp khác ruộng vẫn sạch. Dậy đúng giờ quyết định việc chở nông sản ra chợ (<strong>P</strong>): chở được với xác suất 0.8 nếu dậy đúng giờ, 0.4 nếu không.</p>
+<ul>
+<li>a) (0.5đ) Vẽ Bayesian network với 4 biến Boolean G, P, U, W và ghi các CPT.</li>
+<li>b) (0.5đ) Xác suất ruộng bị cỏ dại là bao nhiêu? Chỉ ghi các bước chính.</li>
+<li>c) (0.5đ) Xác suất ruộng bị cỏ dại, biết bạn đã chở được nông sản ra chợ? Chỉ ghi các bước chính.</li>
+</ul>
+<p><strong>Lời giải</strong></p>
 <figure><img src="img/v-de2425-q4-bn.svg" width="760" height="315" alt="Q4: mạng G → U, G → W, U → W, U → P và các CPT" loading="lazy"><figcaption>Q4: mạng G → U, G → W, U → W, U → P và các CPT</figcaption></figure>
 <p><strong>Đáp án của cô:</strong></p>
 <ul>
@@ -7961,6 +7994,14 @@ a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
 <li>Tính P(+g | +p).<details class="ans"><summary>Đáp án</summary>P(+p | +g) = 0.8·0.5 + 0.4·0.5 = 0.6. P(+g | +p) = 0.6·0.5 / 0.7 = 0.429.</details></li>
 </ol>
 <h3 id="m8-6">8.6. Q5 – FOL: đọc, dịch câu và resolution refutation (1.5đ)</h3>
+<p>📄 <strong>Đề bài</strong> (chép lại từ 8.1; tự làm ra giấy trước rồi mới đọc lời giải bên dưới):</p>
+<p><strong>Q5 (1.5đ).</strong> Predicate: President(x): &quot;x là tổng thống&quot;; Republican(x): &quot;x là thành viên hoặc người ủng hộ đảng Cộng hoà&quot;; Democrat(x): &quot;x là thành viên hoặc người ủng hộ đảng Dân chủ&quot;; <strong>VotedAgainst(y, x): &quot;x bỏ phiếu chống y&quot;</strong>.</p>
+<ul>
+<li>a) (0.5đ) Giải thích bằng tiếng Anh: President(Trump) và ∀x President(x) → [(Republican(x) ∨ Democrat(x)) ∧ ¬(Republican(x) ∧ Democrat(x))].</li>
+<li>b) (0.5đ) Dịch sang FOL: &quot;Every president voted against someone.&quot; và &quot;Musk has not voted against anyone.&quot;</li>
+<li>c) (0.5đ) Từ các câu ở a), dùng <strong>resolution refutation</strong> chứng minh Republican(Trump) ∨ Democrat(Trump). Kẻ bảng: mỗi dòng một mệnh đề, ghi rõ được suy ra từ cặp mệnh đề nào.</li>
+</ul>
+<p><strong>Lời giải</strong></p>
 <p><strong>a) Đáp án của cô:</strong> &quot;Trump is the president.&quot; và &quot;Every president is either a Republican or a Democratician.&quot;</p>
 <p><strong>Giải thích:</strong> vế trong ngoặc vuông là (Republican ∨ Democrat) <strong>∧</strong> ¬(Republican ∧ Democrat) = &quot;ít nhất một đảng&quot; và &quot;không cả hai&quot; = <strong>đúng một đảng</strong> (XOR). Câu nên viết: <em>&quot;Every president is either a Republican or a Democrat, but not both.&quot;</em></p>
 <p><span class="flag warn">Chú ý</span> &quot;Democratician&quot; không phải từ tiếng Anh; viết &quot;Democrat&quot;. Đáp án cũng bỏ qua ý &quot;not both&quot;; khi làm bài nên ghi đủ, vì chính vế ¬(R ∧ D) là chỗ phân biệt &quot;or&quot; thường với &quot;either … or … but not both&quot;.</p>
@@ -8088,6 +8129,14 @@ a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
 <li>Chứng minh ¬(Republican(Trump) ∧ Democrat(Trump)) bằng resolution refutation.<details class="ans"><summary>Đáp án</summary>Phủ định kết luận cho hai mệnh đề 4: Republican(Trump) và 5: Democrat(Trump). 6 = 1 &amp; 3, {x/Trump}: ¬Republican(Trump) ∨ ¬Democrat(Trump). 7 = 4 &amp; 6: ¬Democrat(Trump). 8 = 5 &amp; 7: mệnh đề rỗng. Lần này dùng mệnh đề 3, không dùng mệnh đề 2.</details></li>
 </ol>
 <h3 id="m8-7">8.7. Q7 – MLP forward + backprop (1.5đ)</h3>
+<p>📄 <strong>Đề bài</strong> (chép lại từ 8.1; tự làm ra giấy trước rồi mới đọc lời giải bên dưới):</p>
+<p><strong>Q7 (1.5đ).</strong> MLP dưới đây dùng sigmoid. Mọi input và mọi output mong muốn đều bằng 1. Mọi bias bằng 0.5 (mỗi neuron ẩn và output nhận thêm tín hiệu hằng 1 với trọng số 0.5). Chỉ điền số, không cần giải thích, làm tròn 3 chữ số thập phân.</p>
+<figure><img src="img/v-de2425-q7-mlp-plain.svg" width="760" height="360" alt="Mạng Q7: 3 input, 2 neuron ẩn (4, 5), 3 output (6, 7, 8); trọng số ghi trên cung" loading="lazy"><figcaption>Mạng Q7: 3 input, 2 neuron ẩn (4, 5), 3 output (6, 7, 8); trọng số ghi trên cung</figcaption></figure>
+<ul>
+<li>a) (0.5đ) Forward: tính output của neuron 1 → 8.</li>
+<li>b) (1đ) Backward: cập nhật w46, w47, w48, w14 bằng back-propagation, learning rate 0.5.</li>
+</ul>
+<p><strong>Lời giải</strong></p>
 <figure><img src="img/v-de2425-q7-mlp.svg" width="760" height="360" alt="Q7: kết quả forward, output 6, 7, 8 lần lượt 0.820, 0.745, 0.740" loading="lazy"><figcaption>Q7: kết quả forward, output 6, 7, 8 lần lượt 0.820, 0.745, 0.740</figcaption></figure>
 <p><strong>Đáp án của cô:</strong> output neuron 1–8: 1, 1, 1, <strong>0.862, 0.786, 0.820, 0.745, 0.740</strong>. Trọng số mới: w46 = <strong>0.471</strong>, w47 = &quot;0220&quot;, w48 = <strong>0.612</strong>, w14 = <strong>0.433</strong>.</p>
 <p><strong>Công thức</strong> (cùng quy ước với 6.2; năm nay công thức có ở trang cuối đề, nhớ đối chiếu dấu):</p>
@@ -8197,6 +8246,61 @@ a) |h1 − h2|  b) max(h1, h2)  c) 0.9·h1 + 0.5·h2  d) 0.7·h1 + 0.3·h2</p>
 <li>Tính w58 và w25 mới.<details class="ans"><summary>Đáp án</summary>w58 = 0.05 − 0.5·(−0.04992)·0.7858 = 0.0696, làm tròn 0.070. δ5 = 0.7858·0.2142·(0.79·δ6 + 0.51·δ7 + 0.05·δ8) = −0.00810, nên w25 = 0.29 − 0.5·(−0.00810)·1 = 0.294.</details></li>
 </ol>
 <h3 id="m8-8">8.8. Q8 – ID3 món ăn (1.5đ)</h3>
+<p>📄 <strong>Đề bài</strong> (chép lại từ 8.1; tự làm ra giấy trước rồi mới đọc lời giải bên dưới):</p>
+<p><strong>Q8 (1.5đ).</strong> Bảng món ăn có được khuyên dùng hay không:</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+  <th>Món</th>
+  <th>Contains Meat?</th>
+  <th>Spicy?</th>
+  <th>Healthy?</th>
+  <th>Recommended?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>1</td>
+  <td>Yes</td>
+  <td>No</td>
+  <td>No</td>
+  <td>No</td>
+</tr>
+<tr>
+  <td>2</td>
+  <td>Yes</td>
+  <td>No</td>
+  <td>Yes</td>
+  <td>No</td>
+</tr>
+<tr>
+  <td>3</td>
+  <td>No</td>
+  <td>No</td>
+  <td>No</td>
+  <td>Yes</td>
+</tr>
+<tr>
+  <td>4</td>
+  <td>No</td>
+  <td>No</td>
+  <td>Yes</td>
+  <td>No</td>
+</tr>
+<tr>
+  <td>5</td>
+  <td>No</td>
+  <td>Yes</td>
+  <td>Yes</td>
+  <td>Yes</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>a) (1đ) Chạy ID3 từng bước. Mỗi phép tính ghi công thức đã thay số và kết quả, làm tròn 3 chữ số. Tính để chọn gốc, rồi tính tiếp tới khi cây mọc đủ.</li>
+<li>b) (0.5đ) Vẽ cây hoàn chỉnh.</li>
+</ul>
+<p><strong>Lời giải</strong></p>
 <p><strong>Đáp án của cô:</strong></p>
 <ul>
 <li>Gốc: H(dataset) = 0.971. Contains Meat: AE = 0.551, IG = 0.42. Spicy: AE = 0.649, IG = 0.322. Healthy: AE = 0.951, IG = 0.02. <strong>Chọn Contains Meat làm gốc.</strong></li>
@@ -8283,6 +8387,11 @@ H(S) = −2/5·log2(2/5) − 3/5·log2(3/5) = <strong>0.971</strong>.</p>
 <li>Hai cây ở hình có phân loại giống nhau với mọi món (mọi tổ hợp Yes/No của 3 thuộc tính) không?<details class="ans"><summary>Đáp án</summary>Có. Cả hai cây đều cho Yes khi Contains Meat = No và (Spicy = Yes hoặc Healthy = No), cho No trong mọi trường hợp còn lại. Cùng một hàm: Recommended = ¬Meat ∧ (Spicy ∨ ¬Healthy).</details></li>
 </ol>
 <h3 id="m8-9">8.9. Q9–Q10 – RL và UCT (bonus 1đ)</h3>
+<p>📄 <strong>Đề bài</strong> (chép lại từ 8.1; tự làm ra giấy trước rồi mới đọc lời giải bên dưới):</p>
+<p><strong>Q9 (bonus 0.5đ).</strong> Điền vào chỗ trống bằng các khái niệm: value, expected return, policy, reward signal, action space.<br />
+&quot;The ___ is the core component of any reinforcement learning agent. To adjust this factor, the agent relies on the ___ provided by the environment. The goal is to take actions that result in the most valuable states, maximizing long-term rewards by reaching states with the highest ___.&quot;</p>
+<p><strong>Q10 (bonus 0.5đ).</strong> Công thức UCT trong MCTS: UCT(vᵢ, v) = Q(vᵢ)/N(vᵢ) + C·√( ln N(v) / N(vᵢ) ), với v là node cha, vᵢ là node con đang xét, C là tham số (C = 1/√2 khi reward ∈ [0, 1]), Q là tổng reward mô phỏng, N là số lần thăm. Giải thích UCT thể hiện thế lưỡng nan <strong>exploitation – exploration</strong> thế nào; phải bám vào các đại lượng Q, N, ln N(v).</p>
+<p><strong>Lời giải</strong></p>
 <p><strong>Q9 – đáp án của cô:</strong> <strong>policy</strong>, <strong>reward signal</strong>, <strong>value</strong>.</p>
 <p><strong>Giải thích:</strong></p>
 <ul>
