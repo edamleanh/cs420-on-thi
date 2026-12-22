@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ôn cấp tốc CS420 – đêm trước ngày thi</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#07130d" media="(prefers-color-scheme: dark)">
+<script>
+try{var t=localStorage.getItem('cs420.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}
+</script>
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#ffffff,#07130d);
+  --ink:light-dark(#0b0b10,#e6f2ea);
+  --muted:light-dark(#4d5a55,#9db3a6);
+  --line:light-dark(#e2e8e4,#1c3227);
+  --mist:light-dark(#eafaf2,#0d2219);
+  --code:light-dark(#f5f8f6,#0a1b13);
+  --signal:light-dark(#00a862,#2fd08a);
+  --signal-ink:light-dark(#00774a,#5fe0a5);
+  --on-signal:light-dark(#ffffff,#04130b);
+  --warn:light-dark(#9a4a06,#f3b35a);
+  --warn-bg:light-dark(#fff3e2,#2a1c08);
+  --night:light-dark(#eef0fb,#10142a);
+  --night-ink:light-dark(#3b4290,#a9b1ff);
+}
+:root[data-theme="light"]{color-scheme:light}
+:root[data-theme="dark"]{color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-weight:600;line-height:1.25;letter-spacing:-.01em}
+a{color:var(--signal-ink)}
+strong{font-weight:600}
+code{font-family:Consolas,"Cascadia Mono",ui-monospace,monospace;font-size:.92em;background:var(--code);padding:.1em .35em;border-radius:5px}
+
+.band{background:var(--mist);border-bottom:1px solid var(--line);padding:22px 0 18px}
+.kicker{margin:0 0 4px;color:var(--signal-ink);font-weight:600;font-size:14px}
+.kicker a{text-decoration:none}
+.band h1{font-size:clamp(26px,6vw,36px);margin:0 0 8px}
+.lede{margin:0;color:var(--muted);font-size:15px}
+
+/* trạng thái hiện tại (dính trên cùng) */
+.now-bar{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.now-bar .wrap{display:flex;align-items:center;gap:10px;min-height:64px;padding-top:8px;padding-bottom:8px}
+.clock{font:600 26px/1 Consolas,"Cascadia Mono",ui-monospace,monospace;font-variant-numeric:tabular-nums;flex:none}
+.now-txt{flex:1;min-width:0;font-size:14px;line-height:1.35}
+.now-txt b{display:block;font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.now-txt .meter{height:5px;border-radius:99px;background:var(--line);margin-top:5px;overflow:hidden}
+.now-txt .meter i{display:block;height:100%;width:0;background:var(--signal);border-radius:99px}
+.btn{font:inherit;font-size:14px;line-height:1.2;padding:8px 12px;min-height:38px;border-radius:9px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center}
+.btn.primary{background:var(--signal);border-color:var(--signal);color:var(--on-signal)}
+.btn:focus-visible{outline:2px solid var(--signal);outline-offset:2px}
+
+main{padding:18px 0 40px}
+.rules{background:var(--mist);border-radius:12px;padding:12px 14px;margin:0 0 18px;font-size:15px}
+.rules p{margin:0 0 6px}
+.rules ul{margin:0;padding-left:20px}
+.rules li{margin:3px 0}
+.warnbox{background:var(--warn-bg);color:var(--ink);border-radius:12px;padding:12px 14px;margin:0 0 18px;font-size:15px}
+.warnbox b{color:var(--warn)}
+
+h2{font-size:22px;margin:34px 0 12px}
+
+/* các block theo giờ */
+.block{border:1px solid var(--line);border-radius:14px;padding:12px 14px 10px;margin:0 0 12px;position:relative}
+.block.now{border:2px solid var(--signal);box-shadow:0 0 0 4px color-mix(in srgb,var(--signal) 15%,transparent)}
+.block.past{opacity:.62}
+.block.sleep{background:var(--night)}
+.block.sleep .time,.block.sleep h3{color:var(--night-ink)}
+.bhead{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.time{font:600 14px/1.3 Consolas,"Cascadia Mono",ui-monospace,monospace;color:var(--signal-ink);font-variant-numeric:tabular-nums}
+.block h3{font-size:18px;margin:0;flex:1 1 100%}
+.pts{display:inline-block;font-size:12.5px;font-weight:600;padding:1px 9px;border-radius:999px;background:var(--mist);color:var(--signal-ink)}
+.tag-now{display:none;font-size:12px;font-weight:700;padding:1px 8px;border-radius:999px;background:var(--signal);color:var(--on-signal)}
+.block.now .tag-now{display:inline-block}
+.goal{margin:6px 0 8px;color:var(--muted);font-size:14.5px}
+.tasks{list-style:none;margin:0;padding:0}
+.tasks li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-top:1px solid var(--line)}
+.tasks li:first-child{border-top:0}
+.tasks input{flex:none;width:22px;height:22px;margin:1px 0 0;accent-color:var(--signal)}
+.tasks label{flex:1;min-width:0;cursor:pointer}
+.tasks .min{flex:none;font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:2px}
+.tasks li.done label{color:var(--muted);text-decoration:line-through;text-decoration-color:var(--line)}
+.tasks a{font-weight:600;white-space:nowrap}
+.skip{margin:8px 0 2px;font-size:13.5px;color:var(--muted)}
+.skip b{color:var(--ink)}
+
+/* tờ nhớ nhanh */
+.sheet-tools{display:flex;gap:8px;margin:0 0 10px}
+details{border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:0 0 10px}
+details>summary{cursor:pointer;font-weight:600;font-size:16px;padding:2px 0}
+details>summary .pts{margin-left:6px;vertical-align:1px}
+details[open]>summary{margin-bottom:8px}
+details ul{margin:0;padding-left:20px}
+details li{margin:4px 0}
+.f{display:block;font-family:Consolas,"Cascadia Mono",ui-monospace,monospace;font-size:14px;background:var(--code);border-radius:8px;padding:8px 10px;margin:6px 0;overflow-x:auto;white-space:pre-wrap}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:6px 0}
+th,td{border:1px solid var(--line);padding:5px 7px;text-align:left;vertical-align:top}
+th{background:var(--mist);font-weight:600}
+.tbl{overflow-x:auto}
+
+footer{color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding:16px 0 calc(28px + env(safe-area-inset-bottom))}
+
+@media (max-width:480px){
+  .clock{font-size:22px}
+  .now-bar .wrap{gap:8px}
+  #go-now{padding:8px 10px}
+}
+@media print{.now-bar,.sheet-tools{display:none}details{border:0}}
+</style>
+</head>
+<body>
+<header class="band">
+  <div class="wrap">
+    <p class="kicker"><a href="index.html">← Trang ôn chính</a> · CS420 · Ôn cấp tốc</p>
+    <h1>Đêm trước ngày thi: 23:00 → 07:00</h1>
+    <p class="lede">Học khoảng 4 tiếng, <b>ngủ đủ 3 tiếng</b>, sáng ôn 30 phút. Thứ tự đi theo điểm và độ dễ ăn điểm: <b>ID3 + MLP → Logic → BN → CSP → lý thuyết</b>. Bấm tên bài để mở đúng mục trên trang ôn chính; tick khi xong (lưu trên máy này).</p>
+  </div>
+</header>
+
+<div class="now-bar"><div class="wrap">
+  <div class="clock" id="clock">--:--</div>
+  <div class="now-txt"><b id="now-title">…</b><span id="now-sub"></span><div class="meter"><i id="now-meter"></i></div></div>
+  <a class="btn primary" id="go-now" href="#lich">Tới block</a>
+</div></div>
+
+<main class="wrap">
+  <div class="rules">
+    <p><strong>Quy tắc đêm nay</strong></p>
+    <ul>
+      <li><b>Làm bài, đừng đọc lý thuyết dài.</b> Mỗi bài: che lời giải, tự làm 2–3 phút ra giấy, rồi mới mở đáp án so.</li>
+      <li>Để sẵn <b>máy tính bỏ túi</b>, giấy nháp. Tắt thông báo điện thoại.</li>
+      <li>Đề cho sẵn công thức <b>ID3 và MLP</b> ở trang cuối, nên chỉ cần thạo cách trình bày và bấm máy.</li>
+      <li><b>Search chỉ hỏi lý thuyết</b>, không có câu chạy tay: đừng luyện trace A*, α-β.</li>
+    </ul>
+  </div>
+  <div class="warnbox"><b>Nếu bị trễ giờ:</b> cắt theo thứ tự GNN/RL → 9.9 → 2.3 → phần search. <b>Không cắt giấc ngủ</b> và không cắt Block 1–3 (ID3, MLP, logic, BN = 6.5 điểm).</div>
+
+  <h2 id="lich">Lịch theo giờ</h2>
+
+  <section class="block" data-s="0" data-e="10">
+    <div class="bhead"><span class="time">23:00–23:10</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Chuẩn bị</h3></div>
+    <ul class="tasks">
+      <li><input type="checkbox" id="t-prep1"><label for="t-prep1">Máy tính bỏ túi, giấy nháp, nước; tắt thông báo điện thoại</label><span class="min">3'</span></li>
+      <li><input type="checkbox" id="t-prep2"><label for="t-prep2">Xem bảng điểm và bảng lý thuyết/bài tập: <a href="index.html#m0-1">0.1</a></label><span class="min">7'</span></li>
+    </ul>
+  </section>
+
+  <section class="block" data-s="10" data-e="70">
+    <div class="bhead"><span class="time">23:10–00:10</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block 1 · ID3 + MLP</h3><span class="pts">2.5 điểm · công thức cho sẵn</span></div>
+    <p class="goal">Điểm dễ lấy nhất. Mục tiêu: trình bày bảng H–AE–IG trơn tru, làm một vòng forward + backprop có bias không sai dấu.</p>
+    <ul class="tasks">
+      <li><input type="checkbox" id="t-b1a"><label for="t-b1a">Lướt cách trình bày ID3 và 2 trường hợp đặc biệt (hết mẫu, hết thuộc tính): <a href="index.html#m5-3">5.3</a></label><span class="min">5'</span></li>
+      <li><input type="checkbox" id="t-b1b"><label for="t-b1b">ID3 món ăn, đề thật 2024–25: <a href="index.html#m8-8">8.8</a></label><span class="min">15'</span></li>
+      <li><input type="checkbox" id="t-b1c"><label for="t-b1c">ID3 ba lớp (trái cây), đúng dạng đề cương: <a href="index.html#m9-3">9.3</a></label><span class="min">20'</span></li>
+      <li><input type="checkbox" id="t-b1d"><label for="t-b1d">MLP forward + cập nhật cả weight và bias: <a href="index.html#m9-11">9.11</a></label><span class="min">20'</span></li>
+    </ul>
+    <p class="skip"><b>Dư giờ mới làm:</b> MLP đề thật <a href="index.html#m8-7">8.7</a>, ID3 Federer <a href="index.html#m5-8">5.8</a>.</p>
+  </section>
+
+  <section class="block" data-s="70" data-e="130">
+    <div class="bhead"><span class="time">00:10–01:10</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block 2 · Logic: CNF, resolution, FC/BC, MGU</h3><span class="pts">2.5 điểm</span></div>
+    <p class="goal">Resolution refutation chắc chắn có (1 điểm). Đánh số mọi mệnh đề, ghi "từ i &amp; j, θ = …".</p>
+    <ul class="tasks">
+      <li><input type="checkbox" id="t-b2a"><label for="t-b2a">Nhớ lại CNF: PL 4 bước <a href="index.html#m3-2">3.2</a>, FOL 6 bước + Skolem <a href="index.html#m4-5">4.5 a</a></label><span class="min">8'</span></li>
+      <li><input type="checkbox" id="t-b2b"><label for="t-b2b">Heads/Tails: biểu diễn, CNF, resolution: <a href="index.html#m9-4">9.4</a></label><span class="min">12'</span></li>
+      <li><input type="checkbox" id="t-b2c"><label for="t-b2c">"Scrooge": FOL → CNF → resolution có unifier: <a href="index.html#m9-5">9.5</a></label><span class="min">15'</span></li>
+      <li><input type="checkbox" id="t-b2d"><label for="t-b2d">FOL → CNF có Skolem function: <a href="index.html#m9-7">9.7</a></label><span class="min">8'</span></li>
+      <li><input type="checkbox" id="t-b2e"><label for="t-b2e">Forward &amp; backward chaining: <a href="index.html#m9-8">9.8</a></label><span class="min">10'</span></li>
+      <li><input type="checkbox" id="t-b2f"><label for="t-b2f">MGU + occurs check, Quiz 02: <a href="index.html#m4-2">4.2 d</a></label><span class="min">7'</span></li>
+    </ul>
+    <p class="skip"><b>Dư giờ:</b> FOL đề thật <a href="index.html#m8-6">8.6</a>, BC đề thật <a href="index.html#m8-4">8.4</a>. DPLL chỉ cần nhớ thứ tự trong tờ nhớ nhanh.</p>
+  </section>
+
+  <section class="block" data-s="130" data-e="140">
+    <div class="bhead"><span class="time">01:10–01:20</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Nghỉ 10 phút</h3></div>
+    <p class="goal">Đứng dậy, uống nước, rời màn hình. Không lướt mạng xã hội.</p>
+  </section>
+
+  <section class="block" data-s="140" data-e="180">
+    <div class="bhead"><span class="time">01:20–02:00</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block 3 · Bayesian network</h3><span class="pts">1.5 điểm</span></div>
+    <p class="goal">Joint = tích CPT; tính bằng enumeration + Bayes; nhận ra độc lập có điều kiện để rút gọn.</p>
+    <ul class="tasks">
+      <li><input type="checkbox" id="t-b3a"><label for="t-b3a">Đọc phần in đậm: định nghĩa, độc lập có điều kiện, enumeration: <a href="index.html#m5-1">5.1 b–d</a></label><span class="min">8'</span></li>
+      <li><input type="checkbox" id="t-b3b"><label for="t-b3b">BN nông trại, đề thật: dựng mạng, CPT, tính xác suất: <a href="index.html#m8-5">8.5</a></label><span class="min">15'</span></li>
+      <li><input type="checkbox" id="t-b3c"><label for="t-b3c">Causal và diagnostic inference: <a href="index.html#m9-10">9.10</a></label><span class="min">10'</span></li>
+      <li><input type="checkbox" id="t-b3d"><label for="t-b3d">Joint và số tham số CPT: <a href="index.html#m9-9">9.9</a></label><span class="min">7'</span></li>
+    </ul>
+  </section>
+
+  <section class="block" data-s="180" data-e="210">
+    <div class="bhead"><span class="time">02:00–02:30</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block 4 · CSP</h3><span class="pts">1 điểm · thiên về tư duy</span></div>
+    <p class="goal">Mô hình hoá (biến, miền, ràng buộc), giải thích vì sao MRV/Degree/LCV chọn vậy, FC bỏ sót gì so với AC-3.</p>
+    <ul class="tasks">
+      <li><input type="checkbox" id="t-b4a"><label for="t-b4a">Lướt phần in đậm lý thuyết CSP: <a href="index.html#m2-1">2.1</a></label><span class="min">10'</span></li>
+      <li><input type="checkbox" id="t-b4b"><label for="t-b4b">Câu hỏi tư duy CSP (đúng kiểu đề): <a href="index.html#m2-5">2.5</a></label><span class="min">15'</span></li>
+      <li><input type="checkbox" id="t-b4c"><label for="t-b4c">Xem lời giải bài tô màu: <a href="index.html#m2-3">2.3</a></label><span class="min">5'</span></li>
+    </ul>
+  </section>
+
+  <section class="block" data-s="210" data-e="245">
+    <div class="bhead"><span class="time">02:30–03:05</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Block 5 · Lý thuyết nhanh: search, CNN, GNN, RL</h3><span class="pts">1 + 1.5 điểm</span></div>
+    <ul class="tasks">
+      <li><input type="checkbox" id="t-b5a"><label for="t-b5a">Search: bảng tính chất <a href="index.html#m1-1">1.1 f</a> + admissible/consistent <a href="index.html#m1-2">1.2 a</a></label><span class="min">8'</span></li>
+      <li><input type="checkbox" id="t-b5b"><label for="t-b5b">α-β, expectimax, MCTS: đọc phần in đậm <a href="index.html#m1-4">1.4</a></label><span class="min">4'</span></li>
+      <li><input type="checkbox" id="t-b5c"><label for="t-b5c">Kết hợp hai heuristic admissible: <a href="index.html#m8-3">8.3</a></label><span class="min">3'</span></li>
+      <li><input type="checkbox" id="t-b5d"><label for="t-b5d">CNN: 2 công thức (tờ nhớ nhanh) rồi làm <a href="index.html#m9-12">9.12</a></label><span class="min">10'</span></li>
+      <li><input type="checkbox" id="t-b5e"><label for="t-b5e">GNN: câu hỏi cuối <a href="index.html#m7-1">7.1</a>; RL: câu hỏi cuối <a href="index.html#m7-2">7.2</a></label><span class="min">10'</span></li>
+    </ul>
+  </section>
+
+  <section class="block" data-s="245" data-e="255">
+    <div class="bhead"><span class="time">03:05–03:15</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Tự viết tờ nhớ nhanh</h3></div>
+    <ul class="tasks">
+      <li><input type="checkbox" id="t-sheet"><label for="t-sheet">Không nhìn, viết ra giấy: công thức CNN, các bước CNF, 3 mẫu độc lập BN, MRV/Degree/LCV, bảng search. Rồi so với <a href="#nho-nhanh">tờ nhớ nhanh</a> bên dưới</label><span class="min">10'</span></li>
+    </ul>
+  </section>
+
+  <section class="block sleep" data-s="255" data-e="435">
+    <div class="bhead"><span class="time">03:15–06:15</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Ngủ 3 tiếng (2 chu kỳ 90 phút)</h3></div>
+    <ul class="tasks">
+      <li><input type="checkbox" id="t-alarm"><label for="t-alarm">Đặt <b>2 báo thức</b>: 06:15 và 06:20. Để điện thoại xa giường</label><span class="min"></span></li>
+    </ul>
+    <p class="goal">Ngủ giúp não ghi nhớ phần vừa học. Thức thêm sẽ mất nhiều hơn được: đừng học tiếp.</p>
+  </section>
+
+  <section class="block" data-s="435" data-e="465">
+    <div class="bhead"><span class="time">06:15–06:45</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Sáng: ôn 15 phút rồi đi</h3></div>
+    <ul class="tasks">
+      <li><input type="checkbox" id="t-m1"><label for="t-m1">Rửa mặt, ăn nhẹ, uống nước</label><span class="min">10'</span></li>
+      <li><input type="checkbox" id="t-m2"><label for="t-m2">Đọc <a href="#nho-nhanh">tờ nhớ nhanh</a> + <a href="#bay">bẫy hay mất điểm</a></label><span class="min">15'</span></li>
+      <li><input type="checkbox" id="t-m3"><label for="t-m3">Mang: máy tính bỏ túi (còn pin), bút, thẻ sinh viên</label><span class="min">5'</span></li>
+    </ul>
+  </section>
+
+  <section class="block" data-s="465" data-e="480">
+    <div class="bhead"><span class="time">06:45–07:00</span><span class="tag-now">ĐANG Ở ĐÂY</span><h3>Vào phòng thi</h3></div>
+    <ul class="tasks">
+      <li><input type="checkbox" id="t-e1"><label for="t-e1">Lật <b>trang cuối đề</b> xem công thức ID3, MLP và ký hiệu (δ, dấu khi cập nhật) trước khi tính</label><span class="min"></span></li>
+      <li><input type="checkbox" id="t-e2"><label for="t-e2">Làm câu chắc điểm trước: ID3, MLP, BN, resolution. Search, GNN, RL trả lời ngắn, đúng ý</label><span class="min"></span></li>
+    </ul>
+    <p class="skip">Nếu đường đi thi xa hơn 15 phút: dời báo thức sớm hơn và cắt Block 5, đừng cắt giấc ngủ.</p>
+  </section>
+
+  <h2 id="nho-nhanh">Tờ nhớ nhanh (đọc lúc 6:15)</h2>
+  <div class="sheet-tools"><button class="btn" id="open-all" type="button">Mở tất cả</button><a class="btn" href="index.html">Trang ôn chính</a></div>
+
+  <details>
+    <summary>ID3 <span class="pts">1.5đ</span></summary>
+    <span class="f">H(S) = −Σ pᵢ·log₂ pᵢ
+AE(A) = Σᵥ |Sᵥ|/|S| · H(Sᵥ)
+IG(A) = H(S) − AE(A)   → chọn IG lớn nhất</span>
+    <ul>
+      <li>Trình bày bảng: <b>thuộc tính | nhánh (số mẫu mỗi lớp) | H từng nhánh | AE | IG</b>, mỗi số ghi <b>biểu thức đã thay số</b>.</li>
+      <li>Nhánh thuần một lớp → lá. <b>Hết mẫu</b> → lá = lớp đa số của <b>cha</b>. <b>Hết thuộc tính</b> → lá = lớp đa số của <b>mẫu còn lại</b>.</li>
+      <li>Giá trị hay gặp: H(1:1) = 1 · H(1:2) = 0.918 · H(1:3) = 0.811 · H(1:4) = 0.722 · H(2:3) = 0.971 · H(1:5) = 0.650 · H(3:5) = 0.954 · H(1:1:1) = 1.585 · H(1:1:2) = 1.5.</li>
+      <li>H = 0 khi thuần; k lớp chia đều thì H = log₂k; IG ≥ 0.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>MLP (sigmoid + SSE) <span class="pts">1đ</span></summary>
+    <span class="f">net_j = Σ wᵢⱼ·oᵢ + b_j      o_j = σ(net_j) = 1/(1+e^(−net_j))
+Output:  δ_k = (o_k − t_k)·o_k(1 − o_k)
+Hidden:  δ_j = o_j(1 − o_j)·Σ_k w_jk·δ_k     ← dùng w CŨ
+Cập nhật: w_ij ← w_ij − η·δ_j·o_i     b_j ← b_j − η·δ_j</span>
+    <ul>
+      <li>Nếu đề viết δ theo (t − o) thì cập nhật là <b>dấu +</b>: kết quả như nhau. Theo đúng ký hiệu ở trang cuối đề.</li>
+      <li>Input bằng 0 thì weight đi ra từ nó không đổi. Bias cập nhật như weight có input = 1.</li>
+      <li>Giữ 4–5 chữ số ở bước giữa, chỉ làm tròn kết quả cuối.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>Bayesian network <span class="pts">1.5đ</span></summary>
+    <span class="f">P(x₁,…,xₙ) = Π P(xᵢ | Parents(Xᵢ))
+P(X | e) = P(X, e) / P(e) = α·Σ_ẩn P(X, e, ẩn)
+Bayes: P(A | B) = P(B | A)·P(A) / P(B)</span>
+    <ul>
+      <li><b>Chain</b> A→B→C và <b>fork</b> A←B→C: A ⫫ C khi <b>biết</b> B.</li>
+      <li><b>V-structure</b> A→B←C: A ⫫ C khi <b>không biết</b> B; biết B (hoặc con của B) thì A, C <b>phụ thuộc</b>.</li>
+      <li>Số dòng CPT của node Boolean có k cha Boolean = 2ᵏ (mỗi dòng 1 số). Biến không phải tổ tiên của query/evidence thì bỏ được.</li>
+      <li>Dựng mạng: mỗi câu "X phụ thuộc trực tiếp Y" → cạnh Y → X; CPT tất định chỉ có 0 và 1.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>Logic: CNF, resolution, FC/BC, MGU, DPLL <span class="pts">2.5đ</span></summary>
+    <ul>
+      <li><b>CNF PL (4 bước):</b> khử ⇔ → khử ⇒ (α⇒β ≡ ¬α∨β) → đưa ¬ vào trong (De Morgan, ¬¬) → phân phối ∨ qua ∧.</li>
+      <li><b>CNF FOL (6 bước):</b> khử ⇔, ⇒ → đưa ¬ vào (¬∀x p ≡ ∃x ¬p; ¬∃x p ≡ ∀x ¬p) → đổi tên biến → <b>Skolem</b> → bỏ ∀ → phân phối.</li>
+      <li><b>Skolem:</b> ∃ không nằm trong ∀ nào → hằng mới (A); ∃y nằm trong ∀x → hàm mới F(x), đối số là <b>mọi</b> biến ∀ bao ngoài.</li>
+      <li><b>Viết câu FOL:</b> ∀ đi với ⇒, ∃ đi với ∧. Đọc kỹ thứ tự đối số của predicate.</li>
+      <li><b>Resolution refutation:</b> thêm <b>phủ định kết luận</b> (ground, VD ¬P(Tom)), đổi CNF, đánh số; mỗi bước ghi "i &amp; j, θ"; ra □ là chứng minh xong.</li>
+      <li><b>FC:</b> từ fact, luật nào đủ premise thì suy ra kết luận, tới khi có goal. <b>BC:</b> từ goal, chỉ dùng luật có kết luận là subgoal; subgoal đã chứng minh thì không làm lại.</li>
+      <li><b>MGU:</b> thế dần từng cặp; biến gặp hằng/hàm thì gán; <b>occurs check</b>: x với F(x) → thất bại; hai hằng khác nhau → thất bại.</li>
+      <li><b>DPLL:</b> early termination → pure symbol → unit clause → tách nhánh. KB ⊨ α ⇔ KB ∧ ¬α UNSAT.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>CSP <span class="pts">1đ</span></summary>
+    <ul>
+      <li><b>Formulation:</b> biến, miền, ràng buộc (unary/binary/global); vẽ constraint graph. Chọn biến sao cho nhiều ràng buộc tự thoả.</li>
+      <li><b>MRV:</b> chọn biến còn <b>ít giá trị</b> nhất. <b>Degree</b> (tie-breaker): biến có nhiều ràng buộc nhất với biến <b>chưa gán</b>. <b>LCV:</b> chọn giá trị loại ít giá trị của láng giềng nhất.</li>
+      <li><b>FC:</b> gán xong thì xoá giá trị không hợp ở láng giềng chưa gán. <b>Không</b> phát hiện mâu thuẫn giữa hai biến chưa gán (VD NT, SA cùng chỉ còn blue).</li>
+      <li><b>AC-3:</b> cung X→Y nhất quán nếu mọi x có ít nhất một y hợp. X mất giá trị → đưa lại các cung Z→X. O(c·d³). Xong AC-3 <b>chưa chắc</b> có nghiệm. MAC = backtracking + AC-3 sau mỗi lần gán.</li>
+      <li><b>Cấu trúc:</b> CSP dạng cây giải trong O(nd²); có chu trình thì gán trước một cycle cutset để phần còn lại thành cây. Min-conflicts: local search, không complete nhưng rất nhanh.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>Search (chỉ lý thuyết) <span class="pts">1đ</span></summary>
+    <div class="tbl"><table>
+      <tr><th></th><th>Complete</th><th>Optimal</th><th>Time</th><th>Space</th></tr>
+      <tr><td>BFS</td><td>Có</td><td>Bước đều</td><td>O(bᵈ)</td><td>O(bᵈ)</td></tr>
+      <tr><td>UCS</td><td>Có (cost ≥ ε)</td><td>Có</td><td colspan="2">O(b^(1+⌊C*/ε⌋))</td></tr>
+      <tr><td>DFS</td><td>Không (vô hạn, có vòng lặp)</td><td>Không</td><td>O(bᵐ)</td><td>O(bm)</td></tr>
+      <tr><td>IDS</td><td>Có</td><td>Bước đều</td><td>O(bᵈ)</td><td>O(bd)</td></tr>
+      <tr><td>Greedy</td><td>Không (graph search: có nếu hữu hạn)</td><td>Không</td><td>O(bᵐ)</td><td>O(bᵐ)</td></tr>
+      <tr><td>A*</td><td>Có</td><td>Tree: h admissible; graph: h consistent</td><td colspan="2">Mũ (tốn bộ nhớ)</td></tr>
+    </table></div>
+    <ul>
+      <li><b>Admissible:</b> h(n) ≤ h*(n). <b>Consistent:</b> h(n) ≤ c(n,a,n′) + h(n′), h(goal) = 0. Consistent ⇒ admissible, <b>ngược lại sai</b> (phản ví dụ: S –1→ A –1→ G, h(S) = 2, h(A) = 0).</li>
+      <li>h₂ ≥ h₁ (cả hai admissible) → h₂ dominate, A* mở không nhiều node hơn. max(h₁, h₂) admissible; a·h₁ + b·h₂ admissible khi a + b ≤ 1.</li>
+      <li>UCS/A* kiểm tra goal <b>khi lấy ra</b> khỏi frontier (mới đảm bảo tối ưu).</li>
+      <li>Hill climbing kẹt ở local max, ridge, plateau; random restart complete với xác suất → 1; simulated annealing nhận bước xấu với xác suất e^(ΔE/T).</li>
+      <li>α-β cho <b>cùng kết quả</b> minimax; thứ tự tốt nhất O(b^(m/2)). Expectimax: chance node = Σ p·v, nói chung không cắt được trừ khi biết cận giá trị.</li>
+      <li>MCTS: selection (UCB1) → expansion → simulation → backpropagation. UCB1 = t/n + C·√(ln N / n): vế 1 exploit, vế 2 explore; n = 0 → ∞.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>CNN <span class="pts">0.5đ</span></summary>
+    <span class="f">O = ⌊(I − F + 2P) / S⌋ + 1        (làm riêng cao, rộng)
+Conv:  output O×O×K,  tham số = (F·F·C_in + 1)·K
+Pool:  O = ⌊(I − F)/S⌋ + 1, giữ số kênh, 0 tham số
+FC:    tham số = (N_in + 1)·N_out      Flatten: H·W·C
+"Same", S = 1:  P = (F − 1)/2</span>
+    <ul>
+      <li>Stride lớn → output nhỏ, số tham số không đổi. Số filter K = số kênh output. Tham số không phụ thuộc kích thước ảnh.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>GNN <span class="pts">0.5đ</span></summary>
+    <ul>
+      <li>3 cấp bài toán: <b>node</b>, <b>edge</b>, <b>graph</b>. Thông tin lưu ở node, edge, global (U).</li>
+      <li><b>Message passing:</b> gather embedding láng giềng → aggregate (<b>sum/mean/max</b>, permutation invariant) → update bằng hàm học được. <b>k tầng = thông tin trong k bước</b>.</li>
+      <li>Pooling ρ chuyển thông tin giữa node, edge, global (VD gom mọi node để dự đoán cả đồ thị).</li>
+      <li>Quá nhiều tầng: neighborhood explosion, over-squashing, over-smoothing. Master node nối mọi node giúp truyền xa.</li>
+      <li>Graph embedding: vector d chiều (d ≪ |V|); DeepWalk (random walk đều) và node2vec (p, q: giống BFS hay DFS) + skip-gram.</li>
+    </ul>
+  </details>
+
+  <details>
+    <summary>RL (chỉ khái niệm) <span class="pts">0.5đ</span></summary>
+    <ul>
+      <li>Agent quan sát state → chọn action theo <b>policy</b> → environment trả state mới + <b>reward</b> → agent chỉnh policy. Mục tiêu: cực đại <b>tổng reward dài hạn</b> (return).</li>
+      <li>Return: Σ rₜ (hữu hạn) hoặc Σ γᵗ·rₜ (chiết khấu, 0 &lt; γ &lt; 1); γ nhỏ → "thiển cận".</li>
+      <li><b>Reward</b> tức thời, do environment cho; <b>value</b> là kỳ vọng tổng reward dài hạn từ một state.</li>
+      <li>Policy deterministic (một action) / stochastic (phân phối). State đầy đủ vs observation một phần.</li>
+      <li><b>Exploration</b> (thử cái mới) vs <b>exploitation</b> (chọn cái tốt nhất đã biết). Greedy → ε-greedy (xác suất ε chọn ngẫu nhiên) → UCB (Q̂ + bonus bất định).</li>
+    </ul>
+  </details>
+
+  <h2 id="bay">Bẫy hay mất điểm</h2>
+  <details open>
+    <summary>Đọc lại trước khi vào phòng</summary>
+    <ul>
+      <li>Resolution: phủ định kết luận phải <b>ground</b> (¬Republican(Trump), không phải ¬Republican(x)); ghi unifier ngay ở bước dùng nó.</li>
+      <li>FOL: đọc kỹ định nghĩa predicate, VD VotedAgainst(y, x) = "<b>x</b> bỏ phiếu chống y".</li>
+      <li>MLP: δ hidden dùng <b>w cũ</b>; không làm tròn giữa chừng; nhớ cập nhật cả <b>bias</b> nếu đề hỏi.</li>
+      <li>ID3: mỗi H, AE, IG phải có <b>biểu thức thay số</b>, không chỉ ghi kết quả.</li>
+      <li>CNN: quên <b>+1 bias</b> mỗi filter, quên nhân <b>C_in</b>, tính tham số cho pooling (pooling = 0).</li>
+      <li>CSP: Degree chỉ đếm ràng buộc với biến <b>chưa gán</b>; luôn viết <b>lý do</b> cho mỗi lựa chọn.</li>
+      <li>BN: đề cho số không chặt (VD "hơn 50%") thì ghi rõ giả thiết mình dùng.</li>
+    </ul>
+  </details>
+</main>
+
+<footer class="wrap">Lịch soạn từ đề cương RevisionTopics, phân bố điểm cô công bố 22/12 và các bài có lời giải trên <a href="index.html">trang ôn chính</a>. Chúc thi tốt!</footer>
+
+<script>
+(function(){
+  'use strict';
+  /* tick lưu trên máy */
+  var KEY='cs420.captoc',st={};
+  try{st=JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){}
+  [].forEach.call(document.querySelectorAll('.tasks input[type=checkbox]'),function(cb){
+    var li=cb.closest('li');
+    if(st[cb.id]){cb.checked=true;li.classList.add('done');}
+    cb.addEventListener('change',function(){
+      if(cb.checked)st[cb.id]=1;else delete st[cb.id];
+      li.classList.toggle('done',cb.checked);
+      try{localStorage.setItem(KEY,JSON.stringify(st));}catch(e){}
+    });
+  });
+
+  /* block hiện tại theo giờ máy: phút tính từ 23:00 */
+  var blocks=[].slice.call(document.querySelectorAll('.block'));
+  var clock=document.getElementById('clock'),title=document.getElementById('now-title'),sub=document.getElementById('now-sub'),meter=document.getElementById('now-meter'),go=document.getElementById('go-now');
+  function pad(n){return (n<10?'0':'')+n;}
+  function tick(){
+    var d=new Date(),h=d.getHours(),m=d.getMinutes();
+    clock.textContent=pad(h)+':'+pad(m);
+    var t=((h*60+m)-23*60+1440)%1440;   /* 0 = 23:00, 480 = 07:00 */
+    var cur=null;
+    blocks.forEach(function(b){
+      var s=+b.dataset.s,e=+b.dataset.e;
+      var on=t<480&&t>=s&&t<e;
+      b.classList.toggle('now',on);
+      b.classList.toggle('past',t<480&&t>=e);
+      if(on)cur=b;
+    });
+    if(cur){
+      var s=+cur.dataset.s,e=+cur.dataset.e,left=e-t;
+      title.textContent=cur.querySelector('h3').textContent;
+      sub.textContent='còn '+left+' phút';
+      meter.style.width=(100*(t-s)/(e-s))+'%';
+      go.hidden=false;go.onclick=function(ev){ev.preventDefault();cur.scrollIntoView({behavior:'smooth',block:'start'});};
+    }else{
+      var before=t>=480; /* từ 07:00 tới trước 23:00 */
+      var mins=(23*60-(h*60+m)+1440)%1440;
+      title.textContent=before?'Chưa tới giờ ôn':'';
+      sub.textContent=before?('Bắt đầu lúc 23:00 · còn '+Math.floor(mins/60)+' giờ '+(mins%60)+' phút'):'';
+      meter.style.width='0';
+      go.onclick=null;
+    }
+  }
+  tick();setInterval(tick,20000);
+
+  /* mở/đóng hết tờ nhớ nhanh */
+  var btn=document.getElementById('open-all');
+  var ds=[].slice.call(document.querySelectorAll('#nho-nhanh ~ details'));
+  btn.addEventListener('click',function(){
+    var open=ds.some(function(d){return !d.open;});
+    ds.forEach(function(d){d.open=open;});
+    btn.textContent=open?'Đóng tất cả':'Mở tất cả';
+  });
+})();
+</script>
+</body>
+</html>
